@@ -1,0 +1,194 @@
+{
+ "id": "slp_243_f1_resultado",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior, resultados provisionales (23:12, 95,5 % escrutado)"
+ },
+ "caption": "Resultado 29N: gana el PP, PP+Vox 185 👀\n\nYa es casi definitivo. Con el noventa y cinco por ciento escrutado, gana el PP. El PP, ciento treinta y tres escaños. Cuatro menos que en 2023. El PSOE, ciento quince. Pierde seis. Vox, cincuenta y dos. Diecinueve más. Es el que más sube. El Frente Amplio, diez escaños. PP y Vox suman ciento ochenta y cinco. Nueve por encima de la mayoría absoluta. ¿Lo esperabas? Comenta. Y síguenos: mañana, qué pasa ahora.\n\nFuente: Ministerio del Interior, resultados provisionales (23:12, 95,5 % escrutado)\n#elecciones #29N #espana #politica #29N #resultados #elecciones",
+ "portada": {
+  "titulo": "Gana el *PP*",
+  "who": [
+   "feijoo",
+   "sanchez",
+   "abascal"
+  ],
+  "sello": "95,5 % ESCRUTADO"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Ya es casi definitivo. Con el noventa y cinco por ciento escrutado, gana el PP.",
+     "show": [
+      {
+       "tx": "GANA EL PP",
+       "sub": "95,5 % ESCRUTADO",
+       "x": 50,
+       "y": 34,
+       "fs": 170,
+       "subfs": 58,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "pp",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PP, ciento treinta y tres escaños. Cuatro menos que en 2023.",
+     "show": [
+      {
+       "tx": "PP 133",
+       "sub": "−4 VS 2023",
+       "x": 50,
+       "y": 36,
+       "fs": 180,
+       "subfs": 60,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "pp",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PSOE, ciento quince. Pierde seis.",
+     "show": [
+      {
+       "tx": "PSOE 115",
+       "sub": "−6 VS 2023",
+       "x": 50,
+       "y": 36,
+       "fs": 180,
+       "subfs": 60,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "psoe",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Vox, cincuenta y dos. Diecinueve más. Es el que más sube.",
+     "show": [
+      {
+       "tx": "VOX 52",
+       "sub": "+19 VS 2023",
+       "x": 50,
+       "y": 36,
+       "fs": 180,
+       "subfs": 60,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "vox",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El Frente Amplio, diez escaños.",
+     "show": [
+      {
+       "tx": "FA 10",
+       "x": 50,
+       "y": 36,
+       "fs": 180,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "fa",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "PP y Vox suman ciento ochenta y cinco. Nueve por encima de la mayoría absoluta.",
+     "show": [
+      {
+       "x": 50,
+       "y": 42,
+       "k": "hemi",
+       "at": 0
+      },
+      {
+       "tx": "PP + VOX = 185",
+       "sub": "MAYORÍA: 176",
+       "x": 50,
+       "y": 62,
+       "w": 720,
+       "h": 220,
+       "fs": 96,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Lo esperabas? Comenta. Y síguenos: mañana, qué pasa ahora.",
+     "show": [
+      {
+       "tx": "¿LO ESPERABAS?",
+       "x": 50,
+       "y": 36,
+       "fs": 120,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T23:30:00+01:00",
+ "estilo": "f1"
+}

@@ -1,0 +1,262 @@
+{
+ "id": "slp_244_f5_2023_2026",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior, resultados provisionales (23:12, 95,5 % escrutado); 2023: Ministerio del Interior"
+ },
+ "caption": "2023 vs 2026: así ha cambiado el Congreso 👀\n\n2023 contra 2026. Así ha cambiado el Congreso. PP: de ciento treinta y siete a ciento treinta y tres. PSOE: de ciento veintiuno a ciento quince. Vox: de treinta y tres a cincuenta y dos. El gran salto de la noche. Participación: del sesenta y seis a casi el ochenta por ciento. Y la suma de PP y Vox: de ciento setenta a ciento ochenta y cinco. Esta vez, sí hay mayoría. ¿Qué cambio te ha sorprendido más? Comenta.\n\nFuente: Ministerio del Interior, resultados provisionales (23:12, 95,5 % escrutado); 2023: Ministerio del Interior\n#elecciones #29N #espana #politica #29N #resultados #congreso",
+ "portada": {
+  "titulo": "2023 vs *2026*",
+  "who": [
+   "feijoo",
+   "sanchez",
+   "abascal"
+  ],
+  "sello": "VOX +19"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "2023 contra 2026. Así ha cambiado el Congreso.",
+     "show": [
+      {
+       "x": 50,
+       "y": 58,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "2023",
+       "x": 25,
+       "y": 20,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "2026",
+       "x": 75,
+       "y": 20,
+       "bg": "#5b5fe0",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "PP: de ciento treinta y siete a ciento treinta y tres.",
+     "show": [
+      {
+       "who": "feijoo",
+       "label": "PP",
+       "x": 50,
+       "y": 36,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "137",
+       "x": 25,
+       "y": 66,
+       "w": 360,
+       "h": 190,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "133",
+       "x": 75,
+       "y": 66,
+       "w": 360,
+       "h": 190,
+       "fs": 110,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "PSOE: de ciento veintiuno a ciento quince.",
+     "show": [
+      {
+       "who": "sanchez",
+       "label": "PSOE",
+       "x": 50,
+       "y": 36,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "121",
+       "x": 25,
+       "y": 66,
+       "w": 360,
+       "h": 190,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "115",
+       "x": 75,
+       "y": 66,
+       "w": 360,
+       "h": 190,
+       "fs": 110,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Vox: de treinta y tres a cincuenta y dos. El gran salto de la noche.",
+     "show": [
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 36,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "33",
+       "x": 25,
+       "y": 66,
+       "w": 360,
+       "h": 190,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "52",
+       "x": 75,
+       "y": 66,
+       "w": 360,
+       "h": 190,
+       "fs": 110,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Participación: del sesenta y seis a casi el ochenta por ciento.",
+     "show": [
+      {
+       "tx": "66,6 %",
+       "sub": "PARTICIPACIÓN",
+       "x": 25,
+       "y": 50,
+       "w": 380,
+       "h": 220,
+       "fs": 96,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "79,6 %",
+       "sub": "PARTICIPACIÓN",
+       "x": 75,
+       "y": 50,
+       "w": 380,
+       "h": 220,
+       "fs": 96,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y la suma de PP y Vox: de ciento setenta a ciento ochenta y cinco. Esta vez, sí hay mayoría.",
+     "show": [
+      {
+       "who": "feijoo",
+       "label": "PP",
+       "x": 30,
+       "y": 36,
+       "w": 340,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 70,
+       "y": 36,
+       "w": 340,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "170 → 185",
+       "sub": "PP + VOX",
+       "x": 50,
+       "y": 68,
+       "w": 640,
+       "h": 230,
+       "fs": 120,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Qué cambio te ha sorprendido más? Comenta.",
+     "show": [
+      {
+       "tx": "¿QUÉ TE SORPRENDE?",
+       "x": 50,
+       "y": 44,
+       "fs": 90,
+       "clear": 1,
+       "k": "big",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-30T00:00:00+01:00",
+ "estilo": "f5"
+}

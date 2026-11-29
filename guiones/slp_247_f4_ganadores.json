@@ -1,0 +1,230 @@
+{
+ "id": "slp_247_f4_ganadores",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior, resultados provisionales (23:12, 95,5 % escrutado). Ilustraciones: IA"
+ },
+ "caption": "Ganadores y perdedores del 29N 👀\n\nGanadores y perdedores de la noche electoral. Gana el PP. Primera fuerza con ciento treinta y tres escaños. Aunque baja cuatro. El que más sube: Vox. Diecinueve escaños más, hasta cincuenta y dos. El PSOE pierde seis. Se queda en ciento quince. ERC sube cuatro, hasta once. Junts baja dos, a cinco. Y el PNV pierde dos. Y la gran ganadora: la participación, casi del ochenta por ciento. Para ti, ¿quién ha ganado la noche? Comenta.\n\nFuente: Ministerio del Interior, resultados provisionales (23:12, 95,5 % escrutado). Ilustraciones: IA\n#elecciones #29N #espana #politica #29N #ganadores #perdedores",
+ "portada": {
+  "titulo": "Ganadores y *perdedores*",
+  "who": [
+   "feijoo",
+   "abascal",
+   "sanchez"
+  ],
+  "sello": "29N"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Ganadores y perdedores de la noche electoral.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "tx": "29N",
+       "sub": "GANADORES Y PERDEDORES",
+       "x": 50,
+       "y": 28,
+       "w": 700,
+       "h": 240,
+       "fs": 130,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Gana el PP. Primera fuerza con ciento treinta y tres escaños. Aunque baja cuatro.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "label": "PP · 133",
+       "x": 50,
+       "y": 40,
+       "w": 480,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El que más sube: Vox. Diecinueve escaños más, hasta cincuenta y dos.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX · 52 (+19)",
+       "x": 50,
+       "y": 40,
+       "w": 480,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PSOE pierde seis. Se queda en ciento quince.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PSOE · 115 (−6)",
+       "x": 50,
+       "y": 40,
+       "w": 480,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "ERC sube cuatro, hasta once. Junts baja dos, a cinco. Y el PNV pierde dos.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "title": "OTROS",
+       "lines": [
+        {
+         "a": "ERC",
+         "b": "11 (+4)",
+         "hl": 1
+        },
+        {
+         "a": "Junts",
+         "b": "5 (−2)"
+        },
+        {
+         "a": "PNV",
+         "b": "3 (−2)"
+        },
+        {
+         "a": "Adelante Andalucía",
+         "b": "4 (+4)"
+        }
+       ],
+       "x": 50,
+       "y": 40,
+       "w": 860,
+       "h": 520,
+       "k": "card",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y la gran ganadora: la participación, casi del ochenta por ciento.",
+     "show": [
+      {
+       "img": "img/a_queue.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "tx": "79,6 %",
+       "sub": "PARTICIPACIÓN",
+       "x": 50,
+       "y": 30,
+       "w": 640,
+       "h": 240,
+       "fs": 140,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Para ti, ¿quién ha ganado la noche? Comenta.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "tx": "¿QUIÉN HA GANADO?",
+       "x": 50,
+       "y": 40,
+       "fs": 100,
+       "k": "big",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-30T11:00:00+01:00",
+ "estilo": "f4"
+}
