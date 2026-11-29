@@ -46,3 +46,23 @@ V3['slp_252_f6_trump']=fmt('slp_252_f6_trump','f6',[
  '2026-11-30T01:30:00+01:00','Trump sobre Sánchez: «Se merece perder»','Europa Press vía Periódico de Ibiza (29/11/2026, 23:04) y Telecinco; citas traducidas por esos medios. Fotos: retrato oficial (dominio público, D. Torok); Governo Italiano (CC BY 3.0 IT)','#29N #Trump #Sanchez',
  portada={'titulo':'Trump: «Se merece *perder*»','who':['trump','sanchez'],'sello':'REACCIÓN DE TRUMP'})
 for k,v in V3.items():print(k,'|',v)
+V4={}
+V4['slp_253_f2_feijoo']=fmt('slp_253_f2_feijoo','f2',[
+ ("Feijóo sale al balcón de Génova. Y dice: «Hoy España ha hablado, y ha hablado claro».",[E('step',n=0),E('por',who='feijoo',label='PP',x=50,y=30,w=420),E('stat',tx='«ESPAÑA HA HABLADO CLARO»',x=50,y=52,w=880,h=170,fs=64,at=1)]),
+ ("«El PP ha ganado las elecciones.» Y añade: «hemos conseguido derribar el muro».",[E('step',n=1),E('por',who='feijoo',x=50,y=30,w=380),E('stat',tx='«DERRIBAR EL MURO»',x=50,y=52,w=760,h=180,fs=90,at=1)]),
+ ("Promete: «Vamos a intentar gobernar para todos, voten a quien hayan votado».",[E('step',n=2),E('por',who='feijoo',x=50,y=30,w=380),E('stat',tx='«GOBERNAR PARA TODOS»',x=50,y=52,w=820,h=180,fs=84,at=1)]),
+ ("«No os prometo milagros, os prometo respeto y gestión.»",[E('step',n=3),E('por',who='feijoo',x=50,y=30,w=380),E('stat',tx='«NO OS PROMETO MILAGROS»',x=50,y=52,w=860,h=180,fs=74,at=1)]),
+ ("Ciento treinta y tres escaños. Para la mayoría necesitará a Vox: juntos suman ciento ochenta y cinco.",[E('step',n=4),E('por',who='feijoo',label='PP 133',x=30,y=32,w=320),E('por',who='abascal',label='VOX 52',x=70,y=32,w=320),E('stat',tx='185',sub='MAYORÍA: 176',x=50,y=54,w=480,h=200,fs=120,at=1)]),
+ ("¿Será Feijóo un buen presidente? Comenta.",[E('step',n=5),E('por',who='feijoo',x=50,y=30,w=380),E('big',tx='¿BUEN PRESIDENTE?',x=50,y=52,fs=100)])],
+ '2026-11-30T00:40:00+01:00','Feijóo: «Hemos conseguido derribar el muro»','Menorca.info y El Diario de Madrid (discurso en Génova, 29N); resultados: Ministerio del Interior','#29N #Feijoo #PP',
+ portada={'titulo':'Feijóo: «derribar el *muro*»','who':['feijoo'],'sello':'DISCURSO DE GÉNOVA'})
+V4['slp_254_f3_izquierda']=fmt('slp_254_f3_izquierda','f3',[
+ ("La noche más dura para la izquierda. Podemos se queda fuera del Congreso.",[E('stat',tx='PODEMOS: 0',sub='FUERA DEL CONGRESO',x=50,y=36,w=760,h=260,fs=130),E('por',who='montero',label='IRENE MONTERO',x=50,y=66,w=340)]),
+ ("Irene Montero lo resume así: «una noche de tristeza, de rabia, de miedo».",[E('por',who='montero',x=50,y=34,w=420),E('stat',tx='«TRISTEZA, RABIA, MIEDO»',x=50,y=62,w=860,h=180,fs=74,at=1)]),
+ ("Y anuncia que deja su escaño en el Parlamento Europeo y la política institucional.",[E('por',who='montero',x=50,y=34,w=420),E('stat',tx='DEJA LA POLÍTICA',sub='INSTITUCIONAL',x=50,y=62,w=760,h=220,fs=96,at=1)]),
+ ("El Frente Amplio de Ada Colau consigue diez escaños.",[E('por',who='colau',label='FRENTE AMPLIO',x=50,y=36,w=420),E('stat',tx='10 ESCAÑOS',x=50,y=64,w=560,h=180,fs=100,at=1)]),
+ ("Colau pide a la izquierda trabajar junta desde ya para ganar a lo que llama «la ola reaccionaria».",[E('por',who='colau',x=30,y=36,w=320),E('por',who='montero',x=70,y=36,w=320),E('stat',tx='«LA OLA REACCIONARIA»',x=50,y=64,w=820,h=180,fs=80,at=1)]),
+ ("¿Se unirá la izquierda? Comenta.",[E('stat',tx='¿SE UNIRÁ?',x=50,y=44,w=700,h=260,fs=140)])],
+ '2026-11-30T01:30:00+01:00','Podemos fuera del Congreso y Montero se va','El Cronista (29N) sobre Colau y Montero; resultados: Ministerio del Interior. Foto Montero: CC0','#29N #Podemos #FrenteAmplio',
+ portada={'titulo':'Podemos, *fuera*','who':['montero','colau'],'sello':'MONTERO SE VA'})
+for k,v in V4.items():print(k,'|',v)
