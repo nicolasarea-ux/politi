@@ -12,14 +12,15 @@ V['slp_249_f6_abascal']=fmt('slp_249_f6_abascal','f6',[
  '2026-11-30T00:00:00+01:00','Abascal: «Misión cumplida, se va»','La Gaceta de Salamanca (directo 29N, 23:22) y Telemadrid; resultados: Ministerio del Interior','#29N #Abascal #Vox',
  portada={'titulo':'«Misión *cumplida*»','who':['abascal'],'sello':'ABASCAL, ESTA NOCHE'})
 V['slp_250_f1_sanchez']=fmt('slp_250_f1_sanchez','f1',[
- ("Pedro Sánchez comparece en Ferraz. Y reconoce la derrota.",[E('por',who='sanchez',label='PSOE',x=50,y=38,w=460),POD('psoe')]),
+ ("En Ferraz, Sánchez comparece. Y reconoce la derrota.",[E('por',who='sanchez',label='PSOE',x=50,y=38,w=460),POD('psoe')]),
  ("«El resultado no es el que esperábamos.»",[E('big',tx='«NO ES EL QUE',sub='ESPERÁBAMOS»',x=50,y=34,fs=130,subfs=100,subc='#F7D23E'),POD('psoe')]),
  ("«Es una noche triste para nuestro país, pero quiero reivindicar la esperanza.»",[E('por',who='sanchez',x=50,y=30,w=380),E('stat',tx='«NOCHE TRISTE»',sub='«QUIERO REIVINDICAR LA ESPERANZA»',x=50,y=56,w=860,h=230,fs=90,at=1)]),
- ("El PSOE se queda en ciento quince escaños. Seis menos que en 2023.",[E('big',tx='PSOE 115',sub='−6 VS 2023',x=50,y=36,fs=180,subfs=60,subc='#F7D23E'),POD('psoe')]),
- ("Y PP y Vox suman ciento ochenta y cinco. Si se ponen de acuerdo, Sánchez pasaría a la oposición.",[E('hemi',x=50,y=40),E('stat',tx='PP + VOX = 185',sub='MAYORÍA: 176',x=50,y=60,w=700,h=220,fs=96,at=2)]),
- ("¿Qué crees que hará ahora Sánchez? Comenta.",[E('big',tx='¿Y AHORA QUÉ?',x=50,y=36,fs=130),POD()])],
- '2026-11-30T00:30:00+01:00','Sánchez: «El resultado no es el que esperábamos»','La Gaceta de Salamanca (directo 29N, 23:23); resultados: Ministerio del Interior','#29N #Sanchez #PSOE',
- portada={'titulo':'«No es lo que *esperábamos*»','who':['sanchez'],'sello':'SÁNCHEZ, ESTA NOCHE'})
+ ("Ha llamado a Feijóo para felicitarle.",[E('por',who='sanchez',x=30,y=38,w=360),E('por',who='feijoo',x=70,y=38,w=360,at=1),POD()]),
+ ("Y avisa: «Volveremos a gobernar antes de lo que creen».",[E('por',who='sanchez',x=50,y=30,w=380),E('stat',tx='«VOLVEREMOS A GOBERNAR»',sub='«ANTES DE LO QUE CREEN»',x=50,y=56,w=880,h=230,fs=78,at=1)]),
+ ("El PSOE se queda en ciento quince escaños, seis menos. Y PP y Vox suman ciento ochenta y cinco.",[E('hemi',x=50,y=40),E('stat',tx='PSOE 115 · PP + VOX 185',x=50,y=60,w=860,h=200,fs=72,at=2)]),
+ ("¿Volverá Sánchez a gobernar? Comenta.",[E('big',tx='¿VOLVERÁ?',x=50,y=36,fs=150),POD()])],
+ '2026-11-30T00:30:00+01:00','Sánchez: «Volveremos a gobernar antes de lo que creen»','Telecinco y OKDiario (directo 29N, 23:20-23:29); resultados: Ministerio del Interior','#29N #Sanchez #PSOE',
+ portada={'titulo':'«Volveremos a *gobernar*»','who':['sanchez'],'sello':'SÁNCHEZ, ESTA NOCHE'})
 json.dump(V,open('/tmp/claude-0/scr/vdis.json','w'),ensure_ascii=False)
 for k,v in V.items():print(k,'|',v)
 V2={}
