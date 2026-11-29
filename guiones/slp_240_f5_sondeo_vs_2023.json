@@ -1,0 +1,277 @@
+{
+ "id": "slp_240_f5_sondeo_vs_2023",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Sondeo de SocioMétrica para El Español al cierre de las urnas, vía Demócrata; 2023: Ministerio del Interior"
+ },
+ "caption": "Sondeo 29N vs 2023: Vox +20 👀\n\nAsí cambiaría el Congreso según el sondeo de SocioMétrica. Comparado con 2023. El PP: en 2023 sacó ciento treinta y siete. El sondeo le da los mismos, ciento treinta y siete. El PSOE: de ciento veintiuno a ciento quince. Perdería seis. Vox: el gran salto. De treinta y tres a cincuenta y tres. Veinte más. El Frente Amplio, entre cuatro y ocho escaños. PP y Vox sumarían ciento noventa. Catorce por encima de la mayoría absoluta. Pero es un sondeo, no un resultado. Los votos reales, aquí, en directo. Síguenos.\n\nFuente: Sondeo de SocioMétrica para El Español al cierre de las urnas, vía Demócrata; 2023: Ministerio del Interior\n#elecciones #29N #espana #politica #29N #sondeo #elecciones",
+ "portada": {
+  "titulo": "Vox *+20* según el sondeo",
+  "who": [
+   "feijoo",
+   "sanchez",
+   "abascal"
+  ],
+  "sello": "SONDEO VS 2023"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Así cambiaría el Congreso según el sondeo de SocioMétrica. Comparado con 2023.",
+     "show": [
+      {
+       "x": 50,
+       "y": 58,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "2023",
+       "x": 25,
+       "y": 20,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "SONDEO",
+       "x": 75,
+       "y": 20,
+       "bg": "#5b5fe0",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PP: en 2023 sacó ciento treinta y siete. El sondeo le da los mismos, ciento treinta y siete.",
+     "show": [
+      {
+       "who": "feijoo",
+       "label": "PP",
+       "x": 50,
+       "y": 36,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "137",
+       "x": 25,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "137",
+       "x": 75,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PSOE: de ciento veintiuno a ciento quince. Perdería seis.",
+     "show": [
+      {
+       "who": "sanchez",
+       "label": "PSOE",
+       "x": 50,
+       "y": 36,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "121",
+       "x": 25,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "115",
+       "x": 75,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Vox: el gran salto. De treinta y tres a cincuenta y tres. Veinte más.",
+     "show": [
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 36,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "33",
+       "x": 25,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "53",
+       "x": 75,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El Frente Amplio, entre cuatro y ocho escaños.",
+     "show": [
+      {
+       "who": "colau",
+       "label": "FRENTE AMPLIO",
+       "x": 50,
+       "y": 36,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "—",
+       "x": 25,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "4–8",
+       "x": 75,
+       "y": 66,
+       "w": 380,
+       "h": 190,
+       "fs": 110,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "PP y Vox sumarían ciento noventa. Catorce por encima de la mayoría absoluta.",
+     "show": [
+      {
+       "who": "feijoo",
+       "label": "PP",
+       "x": 30,
+       "y": 36,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 70,
+       "y": 36,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "190",
+       "sub": "PP + VOX (SONDEO)",
+       "x": 50,
+       "y": 68,
+       "w": 560,
+       "h": 240,
+       "fs": 140,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Pero es un sondeo, no un resultado. Los votos reales, aquí, en directo. Síguenos.",
+     "show": [
+      {
+       "tx": "SONDEO ≠ RESULTADO",
+       "x": 50,
+       "y": 40,
+       "fs": 90,
+       "clear": 1,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "SÍGUENOS",
+       "x": 50,
+       "y": 54,
+       "fs": 110,
+       "at": 3,
+       "k": "big"
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T21:20:00+01:00",
+ "estilo": "f5"
+}
