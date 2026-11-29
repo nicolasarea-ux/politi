@@ -1,0 +1,206 @@
+{
+ "id": "slp_249_f6_abascal",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "La Gaceta de Salamanca (directo 29N, 23:22) y Telemadrid; resultados: Ministerio del Interior"
+ },
+ "caption": "Abascal: «Misión cumplida, se va» 👀\n\nAbascal sale a hablar tras el resultado. Y lo primero que dice es esto. «Misión cumplida: se va, se va.» «Se va porque le hemos echado todos juntos.» Y presume: «Solo el avance de Vox ha podido echar a Pedro Sánchez». Vox saca cincuenta y dos escaños. Diecinueve más que en 2023. Y el PP le necesita: juntos suman ciento ochenta y cinco. ¿Entrará Vox en el Gobierno? Comenta.\n\nFuente: La Gaceta de Salamanca (directo 29N, 23:22) y Telemadrid; resultados: Ministerio del Interior\n#elecciones #29N #espana #politica #29N #Abascal #Vox",
+ "portada": {
+  "titulo": "«Misión *cumplida*»",
+  "who": [
+   "abascal"
+  ],
+  "sello": "ABASCAL, ESTA NOCHE"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Abascal sale a hablar tras el resultado. Y lo primero que dice es esto.",
+     "show": [
+      {
+       "tx": "ABASCAL, ESTA NOCHE",
+       "x": 50,
+       "y": 17,
+       "fs": 90,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 46,
+       "w": 520,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "«Misión cumplida: se va, se va.»",
+     "show": [
+      {
+       "who": "abascal",
+       "x": 50,
+       "y": 34,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«MISIÓN CUMPLIDA:",
+       "x": 50,
+       "y": 58,
+       "fs": 80,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "SE VA, SE VA»",
+       "x": 50,
+       "y": 68,
+       "fs": 80,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "«Se va porque le hemos echado todos juntos.»",
+     "show": [
+      {
+       "who": "abascal",
+       "x": 50,
+       "y": 34,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«LE HEMOS ECHADO",
+       "x": 50,
+       "y": 58,
+       "fs": 80,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "TODOS JUNTOS»",
+       "x": 50,
+       "y": 68,
+       "fs": 80,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y presume: «Solo el avance de Vox ha podido echar a Pedro Sánchez».",
+     "show": [
+      {
+       "who": "abascal",
+       "x": 30,
+       "y": 36,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 70,
+       "y": 36,
+       "w": 360,
+       "at": 1,
+       "k": "por"
+      },
+      {
+       "tx": "«SOLO EL AVANCE DE VOX»",
+       "x": 50,
+       "y": 64,
+       "fs": 70,
+       "rot": -2,
+       "at": 2,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Vox saca cincuenta y dos escaños. Diecinueve más que en 2023.",
+     "show": [
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 38,
+       "w": 440,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "52 ESCAÑOS (+19)",
+       "x": 50,
+       "y": 66,
+       "fs": 90,
+       "rot": -2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y el PP le necesita: juntos suman ciento ochenta y cinco. ¿Entrará Vox en el Gobierno? Comenta.",
+     "show": [
+      {
+       "who": "feijoo",
+       "label": "PP 133",
+       "x": 30,
+       "y": 38,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX 52",
+       "x": 70,
+       "y": 38,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "¿VOX EN EL GOBIERNO?",
+       "x": 50,
+       "y": 66,
+       "fs": 76,
+       "rot": -2,
+       "at": 2,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-30T00:00:00+01:00",
+ "estilo": "f6"
+}
