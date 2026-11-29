@@ -22,3 +22,14 @@ V['slp_250_f1_sanchez']=fmt('slp_250_f1_sanchez','f1',[
  portada={'titulo':'«No es lo que *esperábamos*»','who':['sanchez'],'sello':'SÁNCHEZ, ESTA NOCHE'})
 json.dump(V,open('/tmp/claude-0/scr/vdis.json','w'),ensure_ascii=False)
 for k,v in V.items():print(k,'|',v)
+V2={}
+V2['slp_251_f2_rufian']=fmt('slp_251_f2_rufian','f2',[
+ ("Rufián sube con ERC. Pero no lo celebra.",[E('step',n=0),E('por',who='rufian',label='ERC',x=50,y=32,w=440),E('stat',tx='11 ESCAÑOS',sub='+4 VS 2023',x=50,y=54,w=520,h=200,fs=100,at=1)]),
+ ("Dice que es «una mala noche».",[E('step',n=1),E('por',who='rufian',x=50,y=30,w=380),E('stat',tx='«UNA MALA NOCHE»',x=50,y=52,w=760,h=180,fs=90,at=1)]),
+ ("Y suelta esto: «Seríamos extraterrestres si celebramos demasiado».",[E('step',n=2),E('por',who='rufian',x=50,y=30,w=380),E('stat',tx='«SERÍAMOS EXTRATERRESTRES»',x=50,y=52,w=880,h=180,fs=70,at=1)]),
+ ("Sobre Abascal avisa: «puede llegar a ser vicepresidente».",[E('step',n=3),E('por',who='rufian',x=30,y=32,w=320),E('por',who='abascal',x=70,y=32,w=320,at=1),E('stat',tx='«PUEDE LLEGAR A SER VICEPRESIDENTE»',x=50,y=54,w=900,h=180,fs=56,at=2)]),
+ ("Un Gobierno de PP y Vox, dice, sería «un reto mayúsculo».",[E('step',n=4),E('por',who='feijoo',label='PP 133',x=30,y=32,w=320),E('por',who='abascal',label='VOX 52',x=70,y=32,w=320),E('stat',tx='«UN RETO MAYÚSCULO»',x=50,y=54,w=760,h=180,fs=84,at=1)]),
+ ("¿Tiene razón Rufián? Comenta.",[E('step',n=5),E('por',who='rufian',x=50,y=30,w=380),E('big',tx='¿TIENE RAZÓN?',x=50,y=52,fs=120)])],
+ '2026-11-30T01:00:00+01:00','Rufián: «Seríamos extraterrestres si celebramos demasiado»','Telecinco y La Gaceta de Salamanca (directo 29N); resultados: Ministerio del Interior. Foto: Marcpuigperez, CC BY-SA 4.0','#29N #Rufian #ERC',
+ portada={'titulo':'Rufián: «una *mala noche*»','who':['rufian'],'sello':'ERC 11 ESCAÑOS'})
+for k,v in V2.items():print(k,'|',v)
