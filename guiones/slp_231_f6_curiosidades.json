@@ -1,0 +1,267 @@
+{
+ "id": "slp_231_f6_curiosidades",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»; LOREG art. 143"
+ },
+ "caption": "5 cosas que no sabías del 29N 👀\n\nCinco cosas que no sabías del día de hoy. La tercera casi nadie la sabe. Uno: hoy pueden votar treinta y ocho millones setecientas mil personas. Dos: casi dos millones ochocientas mil viven fuera de España. Tres: si te tocó estar en la mesa y no vas sin causa justificada, te puede caer de tres meses a un año de prisión. Cuatro: los que sí van cobran una dieta y al día siguiente trabajan cinco horas menos. Cinco: un millón seiscientos mil jóvenes votan hoy por primera vez en unas generales. ¿Tú votas hoy por primera vez? Dímelo en comentarios. Y síguenos: esta noche, resultados en directo.\n\nFuente: Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»; LOREG art. 143\n#elecciones #29N #espana #politica #29N #elecciones #curiosidades",
+ "portada": {
+  "titulo": "5 cosas que no sabías del *29N*",
+  "emo": "🗳️",
+  "sello": "LA 3ª NADIE LA SABE"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Cinco cosas que no sabías del día de hoy. La tercera casi nadie la sabe.",
+     "show": [
+      {
+       "tx": "HOY 29N",
+       "x": 50,
+       "y": 17,
+       "fs": 110,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "e": "🗳️",
+       "x": 50,
+       "y": 40,
+       "fs": 320,
+       "k": "emo",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Uno: hoy pueden votar treinta y ocho millones setecientas mil personas.",
+     "show": [
+      {
+       "tx": "UNO",
+       "x": 50,
+       "y": 16,
+       "fs": 70,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "38.728.356",
+       "x": 50,
+       "y": 24,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "e": "👥",
+       "x": 50,
+       "y": 45,
+       "fs": 300,
+       "at": 3,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Dos: casi dos millones ochocientas mil viven fuera de España.",
+     "show": [
+      {
+       "tx": "DOS",
+       "x": 50,
+       "y": 16,
+       "fs": 70,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "2.769.645",
+       "x": 50,
+       "y": 24,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "e": "✈️",
+       "x": 50,
+       "y": 45,
+       "fs": 300,
+       "at": 3,
+       "k": "emo"
+      },
+      {
+       "tx": "DESDE EL EXTRANJERO",
+       "x": 50,
+       "y": 62,
+       "fs": 56,
+       "rot": 2,
+       "at": 4,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Tres: si te tocó estar en la mesa y no vas sin causa justificada, te puede caer de tres meses a un año de prisión.",
+     "show": [
+      {
+       "tx": "TRES",
+       "x": 50,
+       "y": 16,
+       "fs": 70,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "MESA ELECTORAL",
+       "x": 50,
+       "y": 24,
+       "fs": 96,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "e": "⛓️",
+       "x": 50,
+       "y": 44,
+       "fs": 280,
+       "at": 3,
+       "k": "emo"
+      },
+      {
+       "tx": "3 MESES – 1 AÑO",
+       "x": 50,
+       "y": 62,
+       "fs": 64,
+       "rot": -2,
+       "at": 6,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Cuatro: los que sí van cobran una dieta y al día siguiente trabajan cinco horas menos.",
+     "show": [
+      {
+       "tx": "CUATRO",
+       "x": 50,
+       "y": 16,
+       "fs": 70,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "DIETA + 5 HORAS",
+       "x": 50,
+       "y": 24,
+       "fs": 96,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "e": "💶",
+       "x": 38,
+       "y": 44,
+       "fs": 240,
+       "k": "emo",
+       "at": 0
+      },
+      {
+       "e": "😴",
+       "x": 66,
+       "y": 46,
+       "fs": 200,
+       "at": 4,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Cinco: un millón seiscientos mil jóvenes votan hoy por primera vez en unas generales.",
+     "show": [
+      {
+       "tx": "CINCO",
+       "x": 50,
+       "y": 16,
+       "fs": 70,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "1.615.127",
+       "x": 50,
+       "y": 24,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "e": "🧑‍🎓",
+       "x": 50,
+       "y": 45,
+       "fs": 300,
+       "at": 3,
+       "k": "emo"
+      },
+      {
+       "tx": "PRIMERA VEZ",
+       "x": 50,
+       "y": 62,
+       "fs": 64,
+       "rot": 2,
+       "at": 4,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Tú votas hoy por primera vez? Dímelo en comentarios. Y síguenos: esta noche, resultados en directo.",
+     "show": [
+      {
+       "tx": "¿Y TÚ?",
+       "x": 50,
+       "y": 17,
+       "fs": 110,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "e": "🙋",
+       "x": 50,
+       "y": 42,
+       "fs": 320,
+       "k": "emo",
+       "at": 0
+      },
+      {
+       "tx": "RESULTADOS ESTA NOCHE",
+       "x": 50,
+       "y": 62,
+       "fs": 60,
+       "rot": -2,
+       "at": 4,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T13:30:00+01:00",
+ "estilo": "f6"
+}

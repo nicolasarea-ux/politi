@@ -1,0 +1,206 @@
+{
+ "id": "slp_236_f1_noche",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»; LOREG art. 69.7"
+ },
+ "caption": "Cómo seguir la noche electoral 👀\n\nEn media hora cierran los colegios. Así va a ser la noche electoral. A las ocho: cierran las urnas. Y se pueden publicar los primeros sondeos a pie de urna. Ojo: un sondeo no es un resultado. Es una estimación. A partir de las nueve: resultados provisionales del Ministerio del Interior, mesa a mesa. El número mágico: ciento setenta y seis. Es la mayoría absoluta en el Congreso. Si nadie llega, toca pactar. Y eso puede tardar semanas. Estos cuatro se juegan hoy la Moncloa. ¿Quién crees que gana? Te leo en comentarios. Desde las ocho, resultados aquí cada hora. Activa las notificaciones.\n\nFuente: Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»; LOREG art. 69.7\n#elecciones #29N #espana #politica #29N #nocheelectoral #elecciones",
+ "portada": {
+  "titulo": "La noche *electoral*",
+  "who": [
+   "feijoo",
+   "sanchez",
+   "abascal",
+   "colau"
+  ],
+  "sello": "176 ESCAÑOS"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "En media hora cierran los colegios. Así va a ser la noche electoral.",
+     "show": [
+      {
+       "x": 50,
+       "y": 45,
+       "k": "hemi",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "A las ocho: cierran las urnas. Y se pueden publicar los primeros sondeos a pie de urna.",
+     "show": [
+      {
+       "tx": "20:00",
+       "sub": "CIERRE Y SONDEOS",
+       "x": 50,
+       "y": 36,
+       "fs": 200,
+       "subfs": 64,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Ojo: un sondeo no es un resultado. Es una estimación.",
+     "show": [
+      {
+       "tx": "SONDEO ≠ RESULTADO",
+       "x": 50,
+       "y": 40,
+       "w": 820,
+       "h": 220,
+       "fs": 76,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "A partir de las nueve: resultados provisionales del Ministerio del Interior, mesa a mesa.",
+     "show": [
+      {
+       "tx": "21:00",
+       "sub": "RESULTADOS PROVISIONALES",
+       "x": 50,
+       "y": 36,
+       "fs": 200,
+       "subfs": 60,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El número mágico: ciento setenta y seis. Es la mayoría absoluta en el Congreso.",
+     "show": [
+      {
+       "x": 50,
+       "y": 45,
+       "k": "hemi",
+       "at": 0
+      },
+      {
+       "tx": "176",
+       "sub": "MAYORÍA ABSOLUTA",
+       "x": 50,
+       "y": 62,
+       "w": 560,
+       "h": 220,
+       "fs": 120,
+       "at": 3,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Si nadie llega, toca pactar. Y eso puede tardar semanas.",
+     "show": [
+      {
+       "e": "🤝",
+       "x": 50,
+       "y": 40,
+       "fs": 320,
+       "k": "emo",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Estos cuatro se juegan hoy la Moncloa. ¿Quién crees que gana? Te leo en comentarios.",
+     "show": [
+      {
+       "tx": "¿QUIÉN GANA?",
+       "x": 50,
+       "y": 36,
+       "fs": 130,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Desde las ocho, resultados aquí cada hora. Activa las notificaciones.",
+     "show": [
+      {
+       "tx": "RESULTADOS AQUÍ",
+       "sub": "CADA HORA",
+       "x": 50,
+       "y": 36,
+       "fs": 110,
+       "subfs": 70,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T19:30:00+01:00",
+ "estilo": "f1"
+}

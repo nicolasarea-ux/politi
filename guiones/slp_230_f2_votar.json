@@ -1,0 +1,309 @@
+{
+ "id": "slp_230_f2_votar",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»"
+ },
+ "caption": "Cómo votar hoy en 4 pasos 👀\n\nHoy se vota hasta las ocho de la tarde. Si no sabes cómo, te lo explico en cuatro pasos. Uno: lleva tu documento. Vale el DNI, también el digital en la app MiDNI, el pasaporte o el carné de conducir con foto. Ojo: el resguardo del DNI en trámite no sirve. Dos: el Congreso. Papeleta blanca. Coges la del partido que quieras y la metes en su sobre. Tres: el Senado. Papeleta sepia. Aquí marcas con una cruz a las personas, no al partido. En casi toda España, hasta tres. En Gran Canaria, Tenerife, Mallorca, Ceuta y Melilla, hasta dos. Y en las islas menores, uno. Cuatro: das tu nombre a la mesa, comprueban el censo y metes cada sobre en su urna. ¿Trabajas hoy? Tienes hasta cuatro horas libres y pagadas para ir a votar. Guárdalo y mándaselo a quien vote por primera vez. Hoy son más de un millón y medio.\n\nFuente: Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»\n#elecciones #29N #espana #politica #29N #elecciones #votar",
+ "portada": {
+  "titulo": "Cómo votar *hoy*",
+  "emo": "🗳️",
+  "sello": "EN 4 PASOS"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Hoy se vota hasta las ocho de la tarde. Si no sabes cómo, te lo explico en cuatro pasos.",
+     "show": [
+      {
+       "n": 0,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "HASTA LAS 20:00",
+       "x": 50,
+       "y": 30,
+       "fs": 120,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "e": "🗳️",
+       "x": 50,
+       "y": 48,
+       "fs": 280,
+       "at": 4,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Uno: lleva tu documento. Vale el DNI, también el digital en la app MiDNI, el pasaporte o el carné de conducir con foto.",
+     "show": [
+      {
+       "n": 1,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "title": "DOCUMENTOS VÁLIDOS",
+       "lines": [
+        {
+         "a": "DNI físico",
+         "b": "✔"
+        },
+        {
+         "a": "DNI en la app MiDNI",
+         "b": "✔",
+         "hl": 1
+        },
+        {
+         "a": "Pasaporte con foto",
+         "b": "✔"
+        },
+        {
+         "a": "Carné de conducir con foto",
+         "b": "✔"
+        }
+       ],
+       "x": 50,
+       "y": 34,
+       "w": 840,
+       "h": 480,
+       "k": "card",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Ojo: el resguardo del DNI en trámite no sirve.",
+     "show": [
+      {
+       "n": 1,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "RESGUARDO DNI",
+       "sub": "NO SIRVE",
+       "x": 50,
+       "y": 32,
+       "w": 700,
+       "h": 240,
+       "fs": 86,
+       "c": "#E30613",
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "e": "❌",
+       "x": 50,
+       "y": 50,
+       "fs": 220,
+       "at": 2,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Dos: el Congreso. Papeleta blanca. Coges la del partido que quieras y la metes en su sobre.",
+     "show": [
+      {
+       "n": 2,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "CONGRESO",
+       "sub": "PAPELETA BLANCA",
+       "x": 50,
+       "y": 30,
+       "w": 700,
+       "h": 240,
+       "fs": 100,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "e": "📄",
+       "x": 50,
+       "y": 48,
+       "fs": 260,
+       "at": 4,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Tres: el Senado. Papeleta sepia. Aquí marcas con una cruz a las personas, no al partido.",
+     "show": [
+      {
+       "n": 3,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "SENADO",
+       "sub": "PAPELETA SEPIA",
+       "x": 50,
+       "y": 30,
+       "w": 700,
+       "h": 240,
+       "fs": 100,
+       "c": "#B08D57",
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "e": "✍️",
+       "x": 50,
+       "y": 48,
+       "fs": 260,
+       "at": 4,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "En casi toda España, hasta tres. En Gran Canaria, Tenerife, Mallorca, Ceuta y Melilla, hasta dos. Y en las islas menores, uno.",
+     "show": [
+      {
+       "n": 3,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "title": "¿CUÁNTOS MARCO?",
+       "lines": [
+        {
+         "a": "Casi toda España",
+         "b": "3",
+         "hl": 1
+        },
+        {
+         "a": "Gran Canaria, Tenerife, Mallorca, Ceuta, Melilla",
+         "b": "2"
+        },
+        {
+         "a": "Islas menores",
+         "b": "1"
+        }
+       ],
+       "x": 50,
+       "y": 34,
+       "w": 880,
+       "h": 440,
+       "k": "card",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Cuatro: das tu nombre a la mesa, comprueban el censo y metes cada sobre en su urna.",
+     "show": [
+      {
+       "n": 4,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "e": "🪪",
+       "x": 32,
+       "y": 34,
+       "fs": 240,
+       "k": "emo",
+       "at": 0
+      },
+      {
+       "e": "🗳️",
+       "x": 68,
+       "y": 34,
+       "fs": 240,
+       "at": 5,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Trabajas hoy? Tienes hasta cuatro horas libres y pagadas para ir a votar.",
+     "show": [
+      {
+       "n": 5,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "4 HORAS",
+       "sub": "LIBRES Y PAGADAS",
+       "x": 50,
+       "y": 32,
+       "w": 700,
+       "h": 240,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "e": "⏰",
+       "x": 50,
+       "y": 50,
+       "fs": 200,
+       "at": 3,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Guárdalo y mándaselo a quien vote por primera vez. Hoy son más de un millón y medio.",
+     "show": [
+      {
+       "n": 5,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "¿Y TÚ?",
+       "x": 50,
+       "y": 34,
+       "fs": 150,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "1.615.127",
+       "sub": "VOTAN POR PRIMERA VEZ",
+       "x": 50,
+       "y": 52,
+       "w": 700,
+       "h": 220,
+       "fs": 100,
+       "at": 3,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T12:30:00+01:00",
+ "estilo": "f2"
+}

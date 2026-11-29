@@ -1,0 +1,286 @@
+{
+ "id": "slp_234_f5_1977",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Última Hora, «Diez claves para recordar las primeras elecciones democráticas» (15-6-2017); Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N». Ilustraciones: IA"
+ },
+ "caption": "1977 vs 2026: así se votaba 👀\n\nLas primeras elecciones contra las de hoy. Mil novecientos setenta y siete contra dos mil veintiséis. Hoy, mismo horario que entonces: de nueve de la mañana a ocho de la tarde. Edad para votar: en 1977, veintiún años. Hoy, dieciocho. Quién podía votar: en 1977, unos veintitrés millones y medio. Hoy, más de treinta y ocho millones. Y en 1977 fue a votar casi el setenta y nueve por ciento. ¿Hoy? A las dos se sabe el primer dato. Te lo traemos aquí. En 1977, el recuento tardó dos días. Hoy, los primeros resultados llegan a partir de las nueve de la noche. Lo que no ha cambiado: trescientos cincuenta diputados. ¿Vas a votar hoy? Comenta sí o no.\n\nFuente: Última Hora, «Diez claves para recordar las primeras elecciones democráticas» (15-6-2017); Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N». Ilustraciones: IA\n#elecciones #29N #espana #politica #29N #1977 #elecciones",
+ "portada": {
+  "titulo": "1977 vs *2026*",
+  "emo": "🗳️",
+  "sello": "ASÍ SE VOTABA"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Las primeras elecciones contra las de hoy. Mil novecientos setenta y siete contra dos mil veintiséis.",
+     "show": [
+      {
+       "img": "img/b_man.jpg",
+       "x": 25,
+       "y": 50,
+       "w": 540,
+       "h": 1920,
+       "nob": 1,
+       "keep": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "img": "img/b_woman.jpg",
+       "x": 75,
+       "y": 50,
+       "w": 540,
+       "h": 1920,
+       "nob": 1,
+       "keep": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 56,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "1977",
+       "x": 25,
+       "y": 24,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "2026",
+       "x": 75,
+       "y": 24,
+       "bg": "#5b5fe0",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Hoy, mismo horario que entonces: de nueve de la mañana a ocho de la tarde.",
+     "show": [
+      {
+       "img": "img/b_man.jpg",
+       "x": 25,
+       "y": 50,
+       "w": 540,
+       "h": 1920,
+       "nob": 1,
+       "keep": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "img": "img/b_woman.jpg",
+       "x": 75,
+       "y": 50,
+       "w": 540,
+       "h": 1920,
+       "nob": 1,
+       "keep": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 56,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "1977",
+       "x": 25,
+       "y": 24,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "2026",
+       "x": 75,
+       "y": 24,
+       "bg": "#5b5fe0",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "9:00 – 20:00",
+       "x": 50,
+       "y": 40,
+       "w": 560,
+       "h": 170,
+       "fs": 84,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Edad para votar: en 1977, veintiún años. Hoy, dieciocho.",
+     "show": [
+      {
+       "tx": "21 años",
+       "x": 25,
+       "y": 40,
+       "w": 420,
+       "h": 170,
+       "fs": 84,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "18 años",
+       "x": 75,
+       "y": 40,
+       "w": 420,
+       "h": 170,
+       "fs": 84,
+       "at": 5,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Quién podía votar: en 1977, unos veintitrés millones y medio. Hoy, más de treinta y ocho millones.",
+     "show": [
+      {
+       "tx": "23,5 M",
+       "x": 25,
+       "y": 40,
+       "w": 420,
+       "h": 170,
+       "fs": 84,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "38,7 M",
+       "x": 75,
+       "y": 40,
+       "w": 420,
+       "h": 170,
+       "fs": 84,
+       "at": 7,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y en 1977 fue a votar casi el setenta y nueve por ciento.",
+     "show": [
+      {
+       "tx": "78,8 %",
+       "sub": "PARTICIPACIÓN",
+       "x": 25,
+       "y": 40,
+       "w": 440,
+       "h": 200,
+       "fs": 84,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Hoy? A las dos se sabe el primer dato. Te lo traemos aquí.",
+     "show": [
+      {
+       "tx": "¿ ? %",
+       "sub": "HOY 14:00",
+       "x": 75,
+       "y": 40,
+       "w": 440,
+       "h": 200,
+       "fs": 84,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "e": "⏳",
+       "x": 75,
+       "y": 64,
+       "fs": 170,
+       "at": 3,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "En 1977, el recuento tardó dos días. Hoy, los primeros resultados llegan a partir de las nueve de la noche.",
+     "show": [
+      {
+       "tx": "2 DÍAS",
+       "x": 25,
+       "y": 40,
+       "w": 420,
+       "h": 170,
+       "fs": 84,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "21:00",
+       "x": 75,
+       "y": 40,
+       "w": 420,
+       "h": 170,
+       "fs": 84,
+       "at": 8,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Lo que no ha cambiado: trescientos cincuenta diputados. ¿Vas a votar hoy? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "350 DIPUTADOS",
+       "x": 50,
+       "y": 36,
+       "fs": 110,
+       "clear": 1,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "tx": "¿VAS A VOTAR?",
+       "x": 50,
+       "y": 48,
+       "fs": 90,
+       "at": 6,
+       "k": "big"
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T16:30:00+01:00",
+ "estilo": "f5"
+}

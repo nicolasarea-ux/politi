@@ -1,0 +1,231 @@
+{
+ "id": "slp_235_f4_recuento",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»; LOREG arts. 88 y 95. Ilustraciones: IA"
+ },
+ "caption": "Qué pasa con tu papeleta a las 20:00 👀\n\nEsto es lo que pasa con tu papeleta cuando cierran los colegios. A las ocho, el presidente de la mesa anuncia que se acaba la votación. Votan los que ya estaban dentro. Y los últimos en votar son los miembros de la mesa. Se abre la urna. Y el presidente saca las papeletas una a una y las lee en voz alta. Cualquiera puede quedarse a mirar. El recuento es público. Se firma el acta, y los datos van al Ministerio del Interior. Los primeros resultados provisionales llegan a partir de las nueve de la noche. Pero el oficial es el escrutinio del cuatro al siete de diciembre. Y las Cortes se constituyen el veintitrés. Esta noche te traemos los resultados aquí, en directo. Síguenos para no perdértelos.\n\nFuente: Ministerio del Interior / La Moncloa, «Guía básica sobre las elecciones generales del 29N»; LOREG arts. 88 y 95. Ilustraciones: IA\n#elecciones #29N #espana #politica #29N #recuento #elecciones",
+ "portada": {
+  "titulo": "Qué pasa con tu *papeleta*",
+  "emo": "🗳️",
+  "sello": "A LAS 20:00"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Esto es lo que pasa con tu papeleta cuando cierran los colegios.",
+     "show": [
+      {
+       "img": "img/a_queue.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "e": "🗳️",
+       "x": 50,
+       "y": 30,
+       "fs": 260,
+       "at": 2,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "A las ocho, el presidente de la mesa anuncia que se acaba la votación.",
+     "show": [
+      {
+       "img": "img/a_queue.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "tx": "20:00",
+       "x": 50,
+       "y": 30,
+       "w": 520,
+       "h": 220,
+       "fs": 120,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Votan los que ya estaban dentro. Y los últimos en votar son los miembros de la mesa.",
+     "show": [
+      {
+       "img": "img/a_queue.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Se abre la urna. Y el presidente saca las papeletas una a una y las lee en voz alta.",
+     "show": [
+      {
+       "img": "img/a_queue.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "e": "📣",
+       "x": 50,
+       "y": 30,
+       "fs": 220,
+       "at": 3,
+       "k": "emo"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Cualquiera puede quedarse a mirar. El recuento es público.",
+     "show": [
+      {
+       "img": "img/a_queue.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "tx": "RECUENTO PÚBLICO",
+       "x": 50,
+       "y": 30,
+       "w": 700,
+       "h": 200,
+       "fs": 80,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Se firma el acta, y los datos van al Ministerio del Interior.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Los primeros resultados provisionales llegan a partir de las nueve de la noche.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "tx": "21:00",
+       "sub": "RESULTADOS PROVISIONALES",
+       "x": 50,
+       "y": 30,
+       "w": 700,
+       "h": 240,
+       "fs": 120,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Pero el oficial es el escrutinio del cuatro al siete de diciembre. Y las Cortes se constituyen el veintitrés.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      },
+      {
+       "tx": "4–7 DIC",
+       "sub": "ESCRUTINIO · CORTES 23 DIC",
+       "x": 50,
+       "y": 30,
+       "w": 700,
+       "h": 240,
+       "fs": 110,
+       "at": 4,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Esta noche te traemos los resultados aquí, en directo. Síguenos para no perdértelos.",
+     "show": [
+      {
+       "img": "img/a_congreso.jpg",
+       "x": 50,
+       "y": 50,
+       "w": 1080,
+       "h": 1920,
+       "nob": 1,
+       "k": "pan",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T17:30:00+01:00",
+ "estilo": "f4"
+}
