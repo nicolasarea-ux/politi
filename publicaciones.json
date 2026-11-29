@@ -1678,8 +1678,9 @@
   {
    "id": "slp_221_dni_movil",
    "fecha": "2026-11-28T14:00",
-   "estado": "pendiente",
-   "copy": "¿Votar con el móvil? 👀\n\n¿Puedes ir a votar mañana solo con el móvil? Sí. Pero ojo. La Junta Electoral Central aceptó el DNI digital de la app MiDNI el cinco de noviembre. Hubo un recurso. Y el Tribunal Supremo lo avaló el veinticuatro de noviembre. En la mesa enseñas un código QR temporal y lo comprueban con un lector. También valen el DNI físico, el pasaporte o el carné de conducir, con tu foto. Fotocopias, no. ¿Y si el móvil se queda sin batería? Llévate también el físico.\n\n👇 ¿Votarás con el móvil? Comenta sí o no.\n🗳️ Mañana, 29-N, se vota de 9:00 a 20:00. Síguenos: te lo contamos todo.\n\nFuente: Ministerio del Interior; Maldita.es (11-11-2026); Público y elEconomista (24-11-2026, Supremo); LOREG art. 85\n#elecciones #29N #espana #politica #dnidigital #midni #votar"
+   "estado": "saltado",
+   "copy": "¿Votar con el móvil? 👀\n\n¿Puedes ir a votar mañana solo con el móvil? Sí. Pero ojo. La Junta Electoral Central aceptó el DNI digital de la app MiDNI el cinco de noviembre. Hubo un recurso. Y el Tribunal Supremo lo avaló el veinticuatro de noviembre. En la mesa enseñas un código QR temporal y lo comprueban con un lector. También valen el DNI físico, el pasaporte o el carné de conducir, con tu foto. Fotocopias, no. ¿Y si el móvil se queda sin batería? Llévate también el físico.\n\n👇 ¿Votarás con el móvil? Comenta sí o no.\n🗳️ Mañana, 29-N, se vota de 9:00 a 20:00. Síguenos: te lo contamos todo.\n\nFuente: Ministerio del Interior; Maldita.es (11-11-2026); Público y elEconomista (24-11-2026, Supremo); LOREG art. 85\n#elecciones #29N #espana #politica #dnidigital #midni #votar",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "slp_222_mesa_manana",
