@@ -1,0 +1,197 @@
+{
+ "id": "slp_241_f1_res1",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior, resultados provisionales (21:00, 4,21 % escrutado)"
+ },
+ "caption": "4,21 % escrutado: PP 118, PSOE 116, Vox 49 👀\n\nCon el 4,21 por ciento escrutado, así va el Congreso. El PP, 118 escaños. Baja 19 respecto a 2023. El PSOE, 116. Baja 5. Vox, 49. Sube 16. Frente Amplio, 11. PP y Vox suman 167. Se quedan por debajo de la mayoría absoluta de ciento setenta y seis. Aún queda mucho por contar. Síguenos: actualizamos cada veinte minutos.\n\nFuente: Ministerio del Interior, resultados provisionales (21:00, 4,21 % escrutado)\n#elecciones #29N #espana #politica #29N #resultados #elecciones",
+ "portada": {
+  "titulo": "PP *118* · PSOE 116 · Vox 49",
+  "who": [
+   "feijoo",
+   "sanchez",
+   "abascal"
+  ],
+  "sello": "4,21 % ESCRUTADO"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Con el 4,21 por ciento escrutado, así va el Congreso.",
+     "show": [
+      {
+       "tx": "4,21 %",
+       "sub": "ESCRUTADO · 21:00",
+       "x": 50,
+       "y": 34,
+       "fs": 200,
+       "subfs": 56,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PP, 118 escaños. Baja 19 respecto a 2023.",
+     "show": [
+      {
+       "tx": "PP 118",
+       "sub": "-19 VS 2023",
+       "x": 50,
+       "y": 36,
+       "fs": 170,
+       "subfs": 60,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "pp",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PSOE, 116. Baja 5.",
+     "show": [
+      {
+       "tx": "PSOE 116",
+       "sub": "-5 VS 2023",
+       "x": 50,
+       "y": 36,
+       "fs": 170,
+       "subfs": 60,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "psoe",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Vox, 49. Sube 16.",
+     "show": [
+      {
+       "tx": "VOX 49",
+       "sub": "+16 VS 2023",
+       "x": 50,
+       "y": 36,
+       "fs": 170,
+       "subfs": 60,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "vox",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Frente Amplio, 11.",
+     "show": [
+      {
+       "tx": "FA 11",
+       "x": 50,
+       "y": 36,
+       "fs": 170,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": "fa",
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "PP y Vox suman 167. Se quedan por debajo de la mayoría absoluta de ciento setenta y seis.",
+     "show": [
+      {
+       "x": 50,
+       "y": 42,
+       "k": "hemi",
+       "at": 0
+      },
+      {
+       "tx": "PP + VOX = 167",
+       "sub": "MAYORÍA: 176",
+       "x": 50,
+       "y": 62,
+       "w": 700,
+       "h": 220,
+       "fs": 90,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Aún queda mucho por contar. Síguenos: actualizamos cada veinte minutos.",
+     "show": [
+      {
+       "tx": "SÍGUENOS",
+       "sub": "ACTUALIZAMOS CADA 20 MIN",
+       "x": 50,
+       "y": 36,
+       "fs": 140,
+       "subfs": 56,
+       "subc": "#F7D23E",
+       "k": "big",
+       "at": 0
+      },
+      {
+       "x": 50,
+       "y": 80,
+       "hl": null,
+       "k": "podios",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T21:05:00+01:00",
+ "estilo": "f1"
+}
