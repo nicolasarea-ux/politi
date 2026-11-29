@@ -16,6 +16,8 @@ USER = os.environ["IG_USER_ID"]
 
 # Línea "sígueme" que se añade al final del copy (cambiar tras el 14-N; vacío = nada)
 CTA = "🔔 Síguenos: cada día lo más fuerte de la campaña hasta el 29-N. Si te lo pierdes, te lo contamos aquí."
+if datetime.now(TZ).date() > datetime(2026, 11, 29).date():  # tras la noche electoral
+    CTA = "🔔 Síguenos: cada día, lo que pasa después del 29-N (pactos, investidura, Gobierno) explicado en 30 s."
 
 def con_cta(c):
     if not CTA or CTA in c:
