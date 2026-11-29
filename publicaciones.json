@@ -1692,8 +1692,9 @@
   {
    "id": "slp_223_blanco_nulo",
    "fecha": "2026-11-28T23:00",
-   "estado": "pendiente",
-   "copy": "¿Blanco o nulo? 👀\n\nBlanco, nulo o quedarte en casa. Mañana no es lo mismo. Y casi nadie sabe por qué. Voto en blanco: el sobre del Congreso, vacío. Cuenta como voto válido. Y por eso sube el listón del tres por ciento que necesita cada partido en tu provincia. Voto nulo: papeleta tachada o con algo escrito, o dos de partidos distintos en el sobre. No cuenta para nada. ¿Y la abstención? Ni entra en el recuento. Mañana se vota de nueve de la mañana a ocho de la tarde.\n\n👇 ¿Has votado alguna vez en blanco? Comenta sí o no.\n🗳️ Mañana, 29-N, se vota de 9:00 a 20:00. Síguenos: te lo contamos todo.\n\nFuente: LOREG (arts. 84, 96 y 163)\n#elecciones #29N #espana #politica #votoenblanco #votonulo #votar"
+   "estado": "saltado",
+   "copy": "¿Blanco o nulo? 👀\n\nBlanco, nulo o quedarte en casa. Mañana no es lo mismo. Y casi nadie sabe por qué. Voto en blanco: el sobre del Congreso, vacío. Cuenta como voto válido. Y por eso sube el listón del tres por ciento que necesita cada partido en tu provincia. Voto nulo: papeleta tachada o con algo escrito, o dos de partidos distintos en el sobre. No cuenta para nada. ¿Y la abstención? Ni entra en el recuento. Mañana se vota de nueve de la mañana a ocho de la tarde.\n\n👇 ¿Has votado alguna vez en blanco? Comenta sí o no.\n🗳️ Mañana, 29-N, se vota de 9:00 a 20:00. Síguenos: te lo contamos todo.\n\nFuente: LOREG (arts. 84, 96 y 163)\n#elecciones #29N #espana #politica #votoenblanco #votonulo #votar",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   }
  ]
 }
