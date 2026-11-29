@@ -22,12 +22,12 @@ if F=='f1':
        (txt_may,[E('hemi',x=50,y=42),E('stat',tx='PP + VOX = %d'%suma,sub='MAYORÍA: 176',x=50,y=62,w=700,h=220,fs=90,at=2)]),
        ("Aún queda mucho por contar. Síguenos: actualizamos cada veinte minutos.",[E('big',tx='SÍGUENOS',sub='ACTUALIZAMOS CADA 20 MIN',x=50,y=36,fs=140,subfs=56,subc='#F7D23E'),POD()])]
 elif F=='f2':
-    S=[("Así van las elecciones. %s por ciento escrutado."%escv,[E('step',n=0),E('big',tx=escv+' %',x=50,y=26,fs=170),E('por',who='feijoo',x=30,y=50,w=300),E('por',who='sanchez',x=70,y=50,w=300)]),
-       ("Uno: el PP, %d escaños."%pp,[E('step',n=1),E('por',who='feijoo',label='PP',x=50,y=36,w=420),E('stat',tx='%d'%pp,sub='%+d VS 2023'%dpp,x=50,y=62,w=480,h=200,fs=120,at=1)]),
-       ("Dos: el PSOE, %d."%ps,[E('step',n=2),E('por',who='sanchez',label='PSOE',x=50,y=36,w=420),E('stat',tx='%d'%ps,sub='%+d VS 2023'%dps,x=50,y=62,w=480,h=200,fs=120,at=1)]),
-       ("Tres: Vox, %d."%vx,[E('step',n=3),E('por',who='abascal',label='VOX',x=50,y=36,w=420),E('stat',tx='%d'%vx,sub='%+d VS 2023'%dvx,x=50,y=62,w=480,h=200,fs=120,at=1)]),
-       ("Cuatro: Frente Amplio, %d."%fa,[E('step',n=4),E('por',who='colau',label='FRENTE AMPLIO',x=50,y=36,w=420),E('stat',tx='%d'%fa,x=50,y=62,w=480,h=200,fs=120,at=1)]),
-       (txt_may+" ¿Y tú? Comenta qué esperas.",[E('step',n=5),E('stat',tx='PP + VOX = %d'%suma,sub='MAYORÍA: 176',x=50,y=34,w=760,h=240,fs=100),E('por',who='feijoo',x=30,y=60,w=280),E('por',who='abascal',x=70,y=60,w=280)])]
+    S=[("Así van las elecciones. %s por ciento escrutado."%escv,[E('step',n=0),E('big',tx=escv+' %',x=50,y=22,fs=170),E('por',who='feijoo',x=30,y=42,w=280),E('por',who='sanchez',x=70,y=42,w=280)]),
+       ("Uno: el PP, %d escaños."%pp,[E('step',n=1),E('por',who='feijoo',label='PP',x=50,y=30,w=380),E('stat',tx='%d'%pp,sub='%+d VS 2023'%dpp,x=50,y=50,w=480,h=200,fs=120,at=1)]),
+       ("Dos: el PSOE, %d."%ps,[E('step',n=2),E('por',who='sanchez',label='PSOE',x=50,y=30,w=380),E('stat',tx='%d'%ps,sub='%+d VS 2023'%dps,x=50,y=50,w=480,h=200,fs=120,at=1)]),
+       ("Tres: Vox, %d."%vx,[E('step',n=3),E('por',who='abascal',label='VOX',x=50,y=30,w=380),E('stat',tx='%d'%vx,sub='%+d VS 2023'%dvx,x=50,y=50,w=480,h=200,fs=120,at=1)]),
+       ("Cuatro: Frente Amplio, %d."%fa,[E('step',n=4),E('por',who='colau',label='FRENTE AMPLIO',x=50,y=30,w=380),E('stat',tx='%d'%fa,x=50,y=50,w=480,h=200,fs=120,at=1)]),
+       (txt_may+" ¿Y tú? Comenta qué esperas.",[E('step',n=5),E('stat',tx='PP + VOX = %d'%suma,sub='MAYORÍA: 176',x=50,y=26,w=760,h=240,fs=100),E('por',who='feijoo',x=30,y=45,w=260),E('por',who='abascal',x=70,y=45,w=260)])]
 elif F=='f6':
     S=[("Última hora. %s por ciento escrutado."%escv,[E('tape',tx='ÚLTIMA HORA',x=50,y=16,fs=100),E('tape',tx=escv+' % ESCRUTADO',x=50,y=26,fs=80,rot=-2),E('por',who='feijoo',x=28,y=50,w=360),E('por',who='sanchez',x=72,y=50,w=360,at=1)]),
        ("PP: %d. PSOE: %d."%(pp,ps),[E('por',who='feijoo',label='PP',x=28,y=40,w=380),E('por',who='sanchez',label='PSOE',x=72,y=40,w=380),E('tape',tx='%d'%pp,x=28,y=64,fs=130,rot=-3,at=1),E('tape',tx='%d'%ps,x=72,y=64,fs=130,rot=3,at=2)]),
