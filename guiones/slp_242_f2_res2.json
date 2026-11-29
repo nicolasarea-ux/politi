@@ -1,0 +1,229 @@
+{
+ "id": "slp_242_f2_res2",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior, resultados provisionales (21:06, 6,79 % escrutado)"
+ },
+ "caption": "6,79 % escrutado: PP 121, PSOE 115, Vox 50 👀\n\nAsí van las elecciones. 6,79 por ciento escrutado. Uno: el PP, 121 escaños. Dos: el PSOE, 115. Tres: Vox, 50. Cuatro: Frente Amplio, 10. PP y Vox suman 171. Se quedan por debajo de la mayoría absoluta de ciento setenta y seis. ¿Y tú? Comenta qué esperas.\n\nFuente: Ministerio del Interior, resultados provisionales (21:06, 6,79 % escrutado)\n#elecciones #29N #espana #politica #29N #resultados #elecciones",
+ "portada": {
+  "titulo": "PP *121* · PSOE 115 · Vox 50",
+  "who": [
+   "feijoo",
+   "sanchez",
+   "abascal"
+  ],
+  "sello": "6,79 % ESCRUTADO"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Así van las elecciones. 6,79 por ciento escrutado.",
+     "show": [
+      {
+       "n": 0,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "6,79 %",
+       "x": 50,
+       "y": 26,
+       "fs": 170,
+       "k": "big",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 30,
+       "y": 50,
+       "w": 300,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 70,
+       "y": 50,
+       "w": 300,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Uno: el PP, 121 escaños.",
+     "show": [
+      {
+       "n": 1,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "label": "PP",
+       "x": 50,
+       "y": 36,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "121",
+       "sub": "-16 VS 2023",
+       "x": 50,
+       "y": 62,
+       "w": 480,
+       "h": 200,
+       "fs": 120,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Dos: el PSOE, 115.",
+     "show": [
+      {
+       "n": 2,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PSOE",
+       "x": 50,
+       "y": 36,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "115",
+       "sub": "-6 VS 2023",
+       "x": 50,
+       "y": 62,
+       "w": 480,
+       "h": 200,
+       "fs": 120,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Tres: Vox, 50.",
+     "show": [
+      {
+       "n": 3,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 36,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "50",
+       "sub": "+17 VS 2023",
+       "x": 50,
+       "y": 62,
+       "w": 480,
+       "h": 200,
+       "fs": 120,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Cuatro: Frente Amplio, 10.",
+     "show": [
+      {
+       "n": 4,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "who": "colau",
+       "label": "FRENTE AMPLIO",
+       "x": 50,
+       "y": 36,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "10",
+       "x": 50,
+       "y": 62,
+       "w": 480,
+       "h": 200,
+       "fs": 120,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "PP y Vox suman 171. Se quedan por debajo de la mayoría absoluta de ciento setenta y seis. ¿Y tú? Comenta qué esperas.",
+     "show": [
+      {
+       "n": 5,
+       "k": "step",
+       "at": 0
+      },
+      {
+       "tx": "PP + VOX = 171",
+       "sub": "MAYORÍA: 176",
+       "x": 50,
+       "y": 34,
+       "w": 760,
+       "h": 240,
+       "fs": 100,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 30,
+       "y": 60,
+       "w": 280,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "x": 70,
+       "y": 60,
+       "w": 280,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-29T21:40:00+01:00",
+ "estilo": "f2"
+}
