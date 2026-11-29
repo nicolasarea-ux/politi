@@ -1,0 +1,210 @@
+{
+ "id": "slp_252_f6_trump",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Europa Press vía Periódico de Ibiza (29/11/2026, 23:04) y Telecinco; citas traducidas por esos medios. Fotos: retrato oficial (dominio público, D. Torok); Governo Italiano (CC BY 3.0 IT)"
+ },
+ "caption": "Trump sobre Sánchez: «Se merece perder» 👀\n\nTrump ya ha reaccionado al resultado en España. Y se ha reído. Un periodista le cuenta que Sánchez ha perdido. Y responde: «Oh, eso es bueno». «Ha hecho un trabajo terrible. Se merece perder.» Y remata: «Es una noticia magnífica». Trump llevaba tiempo criticando a Sánchez por negarse a gastar el cinco por ciento del PIB en defensa. Meloni también felicita a Feijóo y Abascal. Habla de «una buena señal para toda Europa». ¿Qué te parece la reacción de Trump? Comenta.\n\nFuente: Europa Press vía Periódico de Ibiza (29/11/2026, 23:04) y Telecinco; citas traducidas por esos medios. Fotos: retrato oficial (dominio público, D. Torok); Governo Italiano (CC BY 3.0 IT)\n#elecciones #29N #espana #politica #29N #Trump #Sanchez",
+ "portada": {
+  "titulo": "Trump: «Se merece *perder*»",
+  "who": [
+   "trump",
+   "sanchez"
+  ],
+  "sello": "REACCIÓN DE TRUMP"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Trump ya ha reaccionado al resultado en España. Y se ha reído.",
+     "show": [
+      {
+       "tx": "TRUMP REACCIONA",
+       "x": 50,
+       "y": 17,
+       "fs": 96,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "trump",
+       "label": "DONALD TRUMP",
+       "x": 50,
+       "y": 46,
+       "w": 520,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Un periodista le cuenta que Sánchez ha perdido. Y responde: «Oh, eso es bueno».",
+     "show": [
+      {
+       "who": "trump",
+       "x": 30,
+       "y": 36,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 70,
+       "y": 36,
+       "w": 360,
+       "at": 1,
+       "k": "por"
+      },
+      {
+       "tx": "«OH, ESO ES BUENO»",
+       "x": 50,
+       "y": 64,
+       "fs": 84,
+       "rot": -2,
+       "at": 2,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "«Ha hecho un trabajo terrible. Se merece perder.»",
+     "show": [
+      {
+       "who": "trump",
+       "x": 50,
+       "y": 34,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«SE MERECE PERDER»",
+       "x": 50,
+       "y": 62,
+       "fs": 90,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y remata: «Es una noticia magnífica».",
+     "show": [
+      {
+       "who": "trump",
+       "x": 50,
+       "y": 34,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«NOTICIA MAGNÍFICA»",
+       "x": 50,
+       "y": 62,
+       "fs": 90,
+       "rot": -2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Trump llevaba tiempo criticando a Sánchez por negarse a gastar el cinco por ciento del PIB en defensa.",
+     "show": [
+      {
+       "who": "trump",
+       "x": 30,
+       "y": 38,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 70,
+       "y": 38,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "5 % DEL PIB EN DEFENSA",
+       "x": 50,
+       "y": 64,
+       "fs": 76,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Meloni también felicita a Feijóo y Abascal. Habla de «una buena señal para toda Europa».",
+     "show": [
+      {
+       "who": "meloni",
+       "label": "MELONI",
+       "x": 50,
+       "y": 34,
+       "w": 400,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«BUENA SEÑAL PARA EUROPA»",
+       "x": 50,
+       "y": 62,
+       "fs": 76,
+       "rot": -2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Qué te parece la reacción de Trump? Comenta.",
+     "show": [
+      {
+       "who": "trump",
+       "x": 50,
+       "y": 36,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "¿QUÉ TE PARECE?",
+       "x": 50,
+       "y": 64,
+       "fs": 96,
+       "rot": 2,
+       "k": "tape",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-30T01:30:00+01:00",
+ "estilo": "f6"
+}

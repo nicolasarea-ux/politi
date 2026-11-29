@@ -33,3 +33,15 @@ V2['slp_251_f2_rufian']=fmt('slp_251_f2_rufian','f2',[
  '2026-11-30T01:00:00+01:00','Rufián: «Seríamos extraterrestres si celebramos demasiado»','Telecinco y La Gaceta de Salamanca (directo 29N); resultados: Ministerio del Interior. Foto: Marcpuigperez, CC BY-SA 4.0','#29N #Rufian #ERC',
  portada={'titulo':'Rufián: «una *mala noche*»','who':['rufian'],'sello':'ERC 11 ESCAÑOS'})
 for k,v in V2.items():print(k,'|',v)
+V3={}
+V3['slp_252_f6_trump']=fmt('slp_252_f6_trump','f6',[
+ ("Trump ya ha reaccionado al resultado en España. Y se ha reído.",[E('tape',tx='TRUMP REACCIONA',x=50,y=17,fs=96),E('por',who='trump',label='DONALD TRUMP',x=50,y=46,w=520)]),
+ ("Un periodista le cuenta que Sánchez ha perdido. Y responde: «Oh, eso es bueno».",[E('por',who='trump',x=30,y=36,w=360),E('por',who='sanchez',x=70,y=36,w=360,at=1),E('tape',tx='«OH, ESO ES BUENO»',x=50,y=64,fs=84,rot=-2,at=2)]),
+ ("«Ha hecho un trabajo terrible. Se merece perder.»",[E('por',who='trump',x=50,y=34,w=420),E('tape',tx='«SE MERECE PERDER»',x=50,y=62,fs=90,rot=2,at=1)]),
+ ("Y remata: «Es una noticia magnífica».",[E('por',who='trump',x=50,y=34,w=420),E('tape',tx='«NOTICIA MAGNÍFICA»',x=50,y=62,fs=90,rot=-2,at=1)]),
+ ("Trump llevaba tiempo criticando a Sánchez por negarse a gastar el cinco por ciento del PIB en defensa.",[E('por',who='trump',x=30,y=38,w=360),E('por',who='sanchez',x=70,y=38,w=360),E('tape',tx='5 % DEL PIB EN DEFENSA',x=50,y=64,fs=76,rot=2,at=1)]),
+ ("Meloni también felicita a Feijóo y Abascal. Habla de «una buena señal para toda Europa».",[E('por',who='meloni',label='MELONI',x=50,y=34,w=400),E('tape',tx='«BUENA SEÑAL PARA EUROPA»',x=50,y=62,fs=76,rot=-2,at=1)]),
+ ("¿Qué te parece la reacción de Trump? Comenta.",[E('por',who='trump',x=50,y=36,w=420),E('tape',tx='¿QUÉ TE PARECE?',x=50,y=64,fs=96,rot=2)])],
+ '2026-11-30T01:30:00+01:00','Trump sobre Sánchez: «Se merece perder»','Europa Press vía Periódico de Ibiza (29/11/2026, 23:04) y Telecinco; citas traducidas por esos medios. Fotos: retrato oficial (dominio público, D. Torok); Governo Italiano (CC BY 3.0 IT)','#29N #Trump #Sanchez',
+ portada={'titulo':'Trump: «Se merece *perder*»','who':['trump','sanchez'],'sello':'REACCIÓN DE TRUMP'})
+for k,v in V3.items():print(k,'|',v)

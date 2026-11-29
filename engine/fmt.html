@@ -79,7 +79,7 @@ const PC={pp:'#1E6FD9',psoe:'#E30613',vox:'#5BC236',fa:'#F28C28',podemos:'#7B3FA
 const WHO2P={feijoo:'pp',sanchez:'psoe',abascal:'vox',colau:'fa',montero:'podemos',alvise:'salf'};
 const ease=x=>1-Math.pow(1-x,3), back=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
-const PHOTO={feijoo:'img/feijoo.jpg',sanchez:'img/sanchez.jpg',abascal:'img/abascal.jpg',colau:'img/colau.jpg',puigdemont:'img/puigdemont.jpg',alvise:'img/alvise.jpg',franco:'img/franco.jpg',parlament:'img/parlament.jpg',rufian:'img/rufian.jpg'};
+const PHOTO={feijoo:'img/feijoo.jpg',sanchez:'img/sanchez.jpg',abascal:'img/abascal.jpg',colau:'img/colau.jpg',puigdemont:'img/puigdemont.jpg',alvise:'img/alvise.jpg',franco:'img/franco.jpg',parlament:'img/parlament.jpg',rufian:'img/rufian.jpg',trump:'img/trump.jpg',meloni:'img/meloni.jpg'};
 const PPOS={colau:'50% 12%',feijoo:'40% 8%',puigdemont:'50% 10%',alvise:'50% 12%',franco:'50% 8%',sanchez:'50% 8%',abascal:'50% 10%'};
 function bust(who,cara){if(PHOTO[who])return `<div style="position:absolute;inset:0;background:url(${PHOTO[who]}) ${PPOS[who]||'50% 10%'}/cover no-repeat"></div>`;let s=monoSVG(who,{});return s.replace('viewBox="40 20 224 450"','viewBox="62 -6 180 250" preserveAspectRatio="xMidYMin slice"').replace('style="overflow:visible;width:100%;height:100%"','style="width:100%;height:100%"')}
 function full(who){return monoSVG(who,{})}
