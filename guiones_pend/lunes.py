@@ -54,3 +54,23 @@ V['slp_259_f5_mapa']=fmt('slp_259_f5_mapa','f5',[
  '2026-11-30T16:00:00+01:00','PP vs PSOE: dónde gana cada uno','Infobae (directo 30/11) y Infodefensa (porcentajes); '+INT,'#29N #mapa #PP',
  portada={'titulo':'¿Dónde ganó el *PSOE*?','who':['feijoo','sanchez'],'sello':'PP VS PSOE'})
 for k in ['slp_256_f5_vox','slp_257_f6_pequenos','slp_258_f3_senado','slp_259_f5_mapa']:print(k,'|',V[k])
+V['slp_260_f3_negociacion']=fmt('slp_260_f3_negociacion','f3',[
+ ("PP y Vox suman ciento ochenta y cuatro. Ahora empieza lo difícil: ponerse de acuerdo.",[E('stat',tx='PP + VOX = 184',x=50,y=36,w=800,h=240,fs=100),E('por',who='feijoo',label='PP',x=30,y=66,w=300),E('por',who='abascal',label='VOX',x=70,y=66,w=300)]),
+ ("¿Entrará Vox en el Gobierno? De momento, nadie lo ha confirmado.",[E('stat',tx='¿VOX EN EL GOBIERNO?',sub='SIN CONFIRMAR',x=50,y=44,w=860,h=260,fs=90)]),
+ ("Vox, preguntado por los ministerios, responde: «no estamos en la conversación de reparto de sillones ni de ministerios».",[E('por',who='abascal',x=50,y=32,w=380),E('stat',tx='«NO ESTAMOS EN EL REPARTO',sub='DE SILLONES NI DE MINISTERIOS»',x=50,y=62,w=880,h=230,fs=70,at=1)]),
+ ("Su prioridad, dice, era «echar a Sánchez de La Moncloa».",[E('por',who='sanchez',x=50,y=32,w=380),E('stat',tx='«ECHAR A SÁNCHEZ',sub='DE LA MONCLOA»',x=50,y=62,w=820,h=230,fs=84,at=1)]),
+ ("Y el programa del PP marca líneas rojas: «no habrá cesiones» en Hacienda, Seguridad Social o Defensa.",[E('por',who='feijoo',x=50,y=32,w=380),E('card',title='«NO HABRÁ CESIONES»',lines=[{'a':'Hacienda general'},{'a':'Seguridad Social'},{'a':'Defensa y FFAA','hl':1}],x=50,y=64,w=820,h=380,at=1)]),
+ ("El calendario: escrutinio oficial del cuatro al siete de diciembre, y las Cortes, el veintitrés.",[E('card',title='CALENDARIO',lines=[{'a':'Escrutinio oficial','b':'4–7 dic'},{'a':'Cortes','b':'23 dic','hl':1},{'a':'Investidura','b':'después'}],x=50,y=46,w=860,h=440)]),
+ ("¿Gobierno de coalición o PP en solitario? Comenta.",[E('stat',tx='¿COALICIÓN O EN SOLITARIO?',x=50,y=44,w=880,h=240,fs=76)])],
+ '2026-11-30T17:30:00+01:00','PP y Vox: ¿gobierno juntos?','Infodefensa (30/11/2026, 09:04); La Moncloa (calendario); Ministerio del Interior','#29N #PP #Vox',
+ portada={'titulo':'¿Gobierno *juntos*?','who':['feijoo','abascal'],'sello':'PP + VOX = 184'})
+V['slp_261_f5_feijoo_sanchez']=fmt('slp_261_f5_feijoo_sanchez','f5',[
+ ("Feijóo contra Sánchez. Así les ha ido respecto a 2023.",[E('vs',x=50,y=58,keep=1),E('pill',tx='FEIJÓO',x=25,y=20,keep=1),E('pill',tx='SÁNCHEZ',x=75,y=20,bg='#E30613',keep=1),E('por',who='feijoo',x=25,y=40,w=360),E('por',who='sanchez',x=75,y=40,w=360)]),
+ ("Escaños: el PP pierde cinco, de ciento treinta y siete a ciento treinta y dos. El PSOE también pierde cinco, de ciento veintiuno a ciento dieciséis.",[E('stat',tx='137 → 132',x=25,y=60,w=420,h=200,fs=84),E('stat',tx='121 → 116',x=75,y=60,w=420,h=200,fs=84,at=1)]),
+ ("Votos: el PP, treinta y dos coma cinco por ciento. El PSOE, veintiocho coma nueve.",[E('stat',tx='32,5 %',x=25,y=60,w=380,h=200,fs=110),E('stat',tx='28,9 %',x=75,y=60,w=380,h=200,fs=110,at=1)]),
+ ("Los dos bajan. Pero el PP suma mayoría con Vox. Y el PSOE no tiene con quién llegar.",[E('stat',tx='184 CON VOX',x=25,y=60,w=420,h=200,fs=70),E('stat',tx='SIN MAYORÍA',x=75,y=60,w=420,h=200,fs=70,at=1)]),
+ ("Feijóo: «Hemos conseguido derribar el muro». Sánchez: «Volveremos a gobernar antes de lo que creen».",[E('stat',tx='«DERRIBAR EL MURO»',x=25,y=60,w=440,h=200,fs=56),E('stat',tx='«VOLVEREMOS»',x=75,y=60,w=440,h=200,fs=64,at=1)]),
+ ("¿Quién ha ganado de verdad? Comenta.",[E('big',tx='¿QUIÉN HA GANADO?',x=50,y=44,fs=96,clear=1)])],
+ '2026-11-30T19:00:00+01:00','Feijóo vs Sánchez: así les ha ido','Ministerio del Interior; Infodefensa (porcentajes); citas: Menorca.info y Telecinco (29N)','#29N #Feijoo #Sanchez',
+ portada={'titulo':'Feijóo vs *Sánchez*','who':['feijoo','sanchez'],'sello':'2023 VS 2026'})
+for k in ['slp_260_f3_negociacion','slp_261_f5_feijoo_sanchez']:print(k,'|',V[k])

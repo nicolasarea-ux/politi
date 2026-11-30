@@ -1,0 +1,197 @@
+{
+ "id": "slp_261_f5_feijoo_sanchez",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior; Infodefensa (porcentajes); citas: Menorca.info y Telecinco (29N)"
+ },
+ "caption": "Feijóo vs Sánchez: así les ha ido 👀\n\nFeijóo contra Sánchez. Así les ha ido respecto a 2023. Escaños: el PP pierde cinco, de ciento treinta y siete a ciento treinta y dos. El PSOE también pierde cinco, de ciento veintiuno a ciento dieciséis. Votos: el PP, treinta y dos coma cinco por ciento. El PSOE, veintiocho coma nueve. Los dos bajan. Pero el PP suma mayoría con Vox. Y el PSOE no tiene con quién llegar. Feijóo: «Hemos conseguido derribar el muro». Sánchez: «Volveremos a gobernar antes de lo que creen». ¿Quién ha ganado de verdad? Comenta.\n\nFuente: Ministerio del Interior; Infodefensa (porcentajes); citas: Menorca.info y Telecinco (29N)\n#elecciones #29N #espana #politica #29N #Feijoo #Sanchez",
+ "portada": {
+  "titulo": "Feijóo vs *Sánchez*",
+  "who": [
+   "feijoo",
+   "sanchez"
+  ],
+  "sello": "2023 VS 2026"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Feijóo contra Sánchez. Así les ha ido respecto a 2023.",
+     "show": [
+      {
+       "x": 50,
+       "y": 58,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "FEIJÓO",
+       "x": 25,
+       "y": 20,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "SÁNCHEZ",
+       "x": 75,
+       "y": 20,
+       "bg": "#E30613",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Escaños: el PP pierde cinco, de ciento treinta y siete a ciento treinta y dos. El PSOE también pierde cinco, de ciento veintiuno a ciento dieciséis.",
+     "show": [
+      {
+       "tx": "137 → 132",
+       "x": 25,
+       "y": 60,
+       "w": 420,
+       "h": 200,
+       "fs": 84,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "121 → 116",
+       "x": 75,
+       "y": 60,
+       "w": 420,
+       "h": 200,
+       "fs": 84,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Votos: el PP, treinta y dos coma cinco por ciento. El PSOE, veintiocho coma nueve.",
+     "show": [
+      {
+       "tx": "32,5 %",
+       "x": 25,
+       "y": 60,
+       "w": 380,
+       "h": 200,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "28,9 %",
+       "x": 75,
+       "y": 60,
+       "w": 380,
+       "h": 200,
+       "fs": 110,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Los dos bajan. Pero el PP suma mayoría con Vox. Y el PSOE no tiene con quién llegar.",
+     "show": [
+      {
+       "tx": "184 CON VOX",
+       "x": 25,
+       "y": 60,
+       "w": 420,
+       "h": 200,
+       "fs": 70,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "SIN MAYORÍA",
+       "x": 75,
+       "y": 60,
+       "w": 420,
+       "h": 200,
+       "fs": 70,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Feijóo: «Hemos conseguido derribar el muro». Sánchez: «Volveremos a gobernar antes de lo que creen».",
+     "show": [
+      {
+       "tx": "«DERRIBAR EL MURO»",
+       "x": 25,
+       "y": 60,
+       "w": 440,
+       "h": 200,
+       "fs": 56,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "«VOLVEREMOS»",
+       "x": 75,
+       "y": 60,
+       "w": 440,
+       "h": 200,
+       "fs": 64,
+       "at": 1,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Quién ha ganado de verdad? Comenta.",
+     "show": [
+      {
+       "tx": "¿QUIÉN HA GANADO?",
+       "x": 50,
+       "y": 44,
+       "fs": 96,
+       "clear": 1,
+       "k": "big",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-30T19:00:00+01:00",
+ "estilo": "f5"
+}
