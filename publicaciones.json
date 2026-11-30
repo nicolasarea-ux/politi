@@ -1929,7 +1929,6 @@
    "copy": "Los pequeños: quién sube y quién baja 👀\n\nLos partidos pequeños también se juegan mucho. Quién sube y quién baja. ERC sube cuatro y llega a once escaños. Junts baja dos. Se queda en cinco. El PNV pierde dos: tres escaños. Bildu sube uno: siete. Adelante Andalucía entra con cuatro. Y el BNG sube a tres. Y Podemos se queda fuera del Congreso. ¿Quién te ha sorprendido más? Comenta.\n\nFuente: Ministerio del Interior, resultados provisionales. Fotos: Wikimedia Commons\n#elecciones #29N #espana #politica #29N #ERC #Junts"
   },
   {
-<<<<<<< HEAD
    "id": "slp_027_tras_29n",
    "fecha": "2026-12-02T09:00",
    "estado": "pendiente",
@@ -1940,12 +1939,30 @@
    "fecha": "2026-12-01T09:00",
    "estado": "pendiente",
    "copy": "El resultado de anoche aún no es el oficial: quién cuenta tu voto, qué hace Indra y cuándo llega el escrutinio definitivo 🗳️\n¿Sabías que se cuenta a mano? Sí o no 👇\n\nFuente: Maldita.es, sobre el escrutinio electoral y el papel de Indra; LOREG.\n\n#elecciones #29N #eleccionesgenerales #recuento #escrutinio"
-=======
+  },
+  {
    "id": "slp_258_f3_senado",
    "fecha": "2026-11-30T14:30",
    "estado": "pendiente",
    "copy": "Vox no saca ni un senador 👀\n\nEl dato que casi nadie ha visto: Vox no saca ni un senador. En el Senado se eligen doscientos nueve senadores. Y el PP arrasa: ciento veintiséis, más dos con UPN. El PSOE y sus aliados, unos setenta. ERC y Bildu, nueve. ¿Por qué? En el Senado ganan casi siempre los dos partidos más votados de cada provincia. Con los que designan las comunidades, el PP tendrá mayoría absoluta también en el Senado. ¿Lo sabías? Comenta y síguenos.\n\nFuente: Ministerio del Interior, resultados provisionales (Senado, 99,36 %); Infobae (designados)\n#elecciones #29N #espana #politica #29N #Senado #Vox"
->>>>>>> c0b0477 (29N slp_258_f3_senado)
+  },
+  {
+   "id": "slp_259_f5_mapa",
+   "fecha": "2026-11-30T16:00",
+   "estado": "pendiente",
+   "copy": "PP vs PSOE: dónde gana cada uno 👀\n\nPP contra PSOE: dónde ha ganado cada uno. El PP gana en la mayoría de provincias de España. El PSOE gana en Cataluña entera, en Álava y Vizcaya, en Navarra, en Cáceres, en Las Palmas y en Melilla. En votos: el PP, treinta y dos coma cinco por ciento. El PSOE, veintiocho coma nueve. En escaños: ciento treinta y dos contra ciento dieciséis. ¿Quién ha ganado en tu provincia? Comenta.\n\nFuente: Infobae (directo 30/11) y Infodefensa (porcentajes); Ministerio del Interior, resultados provisionales\n#elecciones #29N #espana #politica #29N #mapa #PP"
+  },
+  {
+   "id": "slp_260_f3_negociacion",
+   "fecha": "2026-11-30T17:30",
+   "estado": "pendiente",
+   "copy": "PP y Vox: ¿gobierno juntos? 👀\n\nPP y Vox suman ciento ochenta y cuatro. Ahora empieza lo difícil: ponerse de acuerdo. ¿Entrará Vox en el Gobierno? De momento, nadie lo ha confirmado. Vox, preguntado por los ministerios, responde: «no estamos en la conversación de reparto de sillones ni de ministerios». Su prioridad, dice, era «echar a Sánchez de La Moncloa». Y el programa del PP marca líneas rojas: «no habrá cesiones» en Hacienda, Seguridad Social o Defensa. El calendario: escrutinio oficial del cuatro al siete de diciembre, y las Cortes, el veintitrés. ¿Gobierno de coalición o PP en solitario? Comenta.\n\nFuente: Infodefensa (30/11/2026, 09:04); La Moncloa (calendario); Ministerio del Interior\n#elecciones #29N #espana #politica #29N #PP #Vox"
+  },
+  {
+   "id": "slp_261_f5_feijoo_sanchez",
+   "fecha": "2026-11-30T19:00",
+   "estado": "pendiente",
+   "copy": "Feijóo vs Sánchez: así les ha ido 👀\n\nFeijóo contra Sánchez. Así les ha ido respecto a 2023. Escaños: el PP pierde cinco, de ciento treinta y siete a ciento treinta y dos. El PSOE también pierde cinco, de ciento veintiuno a ciento dieciséis. Votos: el PP, treinta y dos coma cinco por ciento. El PSOE, veintiocho coma nueve. Los dos bajan. Pero el PP suma mayoría con Vox. Y el PSOE no tiene con quién llegar. Feijóo: «Hemos conseguido derribar el muro». Sánchez: «Volveremos a gobernar antes de lo que creen». ¿Quién ha ganado de verdad? Comenta.\n\nFuente: Ministerio del Interior; Infodefensa (porcentajes); citas: Menorca.info y Telecinco (29N)\n#elecciones #29N #espana #politica #29N #Feijoo #Sanchez"
   }
  ]
 }
