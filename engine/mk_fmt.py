@@ -14,5 +14,5 @@ Fuente: {fuente}
 #elecciones #29N #espana #politica {tags}"""
     g={"id":id,"brand":"Politízate Hoy","formato":"minuto","tono":"normal","clauses":0,"clauseLabels":[""],"header":{"tag":"","source":fuente},
        "caption":cap,"portada":portada or {"estilo":"nueva","titulo":cover_tit},"scenes":[{"clause":0,"segments":out}],"fechaPub":fecha,"estilo":estilo}
-    json.dump(g,open(f'/home/claude/politi/guiones/{id}.json','w'),ensure_ascii=False,indent=1)
+    json.dump(g,open(f__import__('os').path.join(__import__('os').path.dirname(__file__),'..','guiones',f'{id}.json'),'w'),ensure_ascii=False,indent=1)
     return voz
