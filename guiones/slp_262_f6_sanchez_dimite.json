@@ -1,0 +1,181 @@
+{
+ "id": "slp_262_f6_sanchez_dimite",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "El País vía Infobae y El Diario Alerta (30/11/2026, 11:28); citas del 29N: Libertad Digital y Telecinco"
+ },
+ "caption": "ÚLTIMA HORA: Sánchez dimite 👀\n\nÚltima hora. Pedro Sánchez dimite como secretario general del PSOE. Lo ha anunciado esta mañana, en la reunión de la dirección del partido. Menos de un día después de perder las elecciones. El PSOE pasa a estar dirigido por una gestora. Hasta las elecciones municipales y autonómicas de mayo. Después habrá un congreso extraordinario para elegir nuevo líder. Y de momento no hay sucesor claro. Ojo: sigue siendo presidente en funciones hasta que haya nuevo Gobierno. Anoche decía: «Volveremos a gobernar antes de lo que creen». Hoy se va. ¿Te lo esperabas? Comenta.\n\nFuente: El País vía Infobae y El Diario Alerta (30/11/2026, 11:28); citas del 29N: Libertad Digital y Telecinco\n#elecciones #29N #espana #politica #Sanchez #PSOE #dimision",
+ "portada": {
+  "titulo": "Sánchez *dimite*",
+  "who": [
+   "sanchez"
+  ],
+  "sello": "ÚLTIMA HORA"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Última hora. Pedro Sánchez dimite como secretario general del PSOE.",
+     "show": [
+      {
+       "tx": "ÚLTIMA HORA",
+       "x": 50,
+       "y": 15,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PEDRO SÁNCHEZ",
+       "x": 50,
+       "y": 40,
+       "w": 520,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "SÁNCHEZ DIMITE",
+       "x": 50,
+       "y": 54,
+       "fs": 100,
+       "rot": -2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Lo ha anunciado esta mañana, en la reunión de la dirección del partido. Menos de un día después de perder las elecciones.",
+     "show": [
+      {
+       "who": "sanchez",
+       "x": 50,
+       "y": 30,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "LUNES · 11:28",
+       "x": 50,
+       "y": 50,
+       "fs": 90,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PSOE pasa a estar dirigido por una gestora. Hasta las elecciones municipales y autonómicas de mayo.",
+     "show": [
+      {
+       "tx": "GESTORA",
+       "x": 50,
+       "y": 26,
+       "fs": 130,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "HASTA MAYO DE 2027",
+       "x": 50,
+       "y": 42,
+       "fs": 80,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Después habrá un congreso extraordinario para elegir nuevo líder. Y de momento no hay sucesor claro.",
+     "show": [
+      {
+       "tx": "¿QUIÉN SERÁ EL SUCESOR?",
+       "x": 50,
+       "y": 30,
+       "fs": 84,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 50,
+       "y": 50,
+       "w": 320,
+       "at": 1,
+       "k": "por"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Ojo: sigue siendo presidente en funciones hasta que haya nuevo Gobierno.",
+     "show": [
+      {
+       "who": "sanchez",
+       "label": "PRESIDENTE EN FUNCIONES",
+       "x": 50,
+       "y": 34,
+       "w": 440,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "SIGUE EN FUNCIONES",
+       "x": 50,
+       "y": 54,
+       "fs": 90,
+       "rot": -2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Anoche decía: «Volveremos a gobernar antes de lo que creen». Hoy se va. ¿Te lo esperabas? Comenta.",
+     "show": [
+      {
+       "tx": "«VOLVEREMOS A GOBERNAR»",
+       "x": 50,
+       "y": 26,
+       "fs": 74,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "¿TE LO ESPERABAS?",
+       "x": 50,
+       "y": 44,
+       "fs": 90,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-30T12:15:00+01:00",
+ "estilo": "f6"
+}
