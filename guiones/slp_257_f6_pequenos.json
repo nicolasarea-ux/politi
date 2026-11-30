@@ -1,0 +1,197 @@
+{
+ "id": "slp_257_f6_pequenos",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ministerio del Interior, resultados provisionales. Fotos: Wikimedia Commons"
+ },
+ "caption": "Los pequeños: quién sube y quién baja 👀\n\nLos partidos pequeños también se juegan mucho. Quién sube y quién baja. ERC sube cuatro y llega a once escaños. Junts baja dos. Se queda en cinco. El PNV pierde dos: tres escaños. Bildu sube uno: siete. Adelante Andalucía entra con cuatro. Y el BNG sube a tres. Y Podemos se queda fuera del Congreso. ¿Quién te ha sorprendido más? Comenta.\n\nFuente: Ministerio del Interior, resultados provisionales. Fotos: Wikimedia Commons\n#elecciones #29N #espana #politica #29N #ERC #Junts",
+ "portada": {
+  "titulo": "Los *pequeños*",
+  "who": [
+   "rufian",
+   "puigdemont",
+   "montero"
+  ],
+  "sello": "QUIÉN SUBE Y QUIÉN BAJA"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Los partidos pequeños también se juegan mucho. Quién sube y quién baja.",
+     "show": [
+      {
+       "tx": "LOS PEQUEÑOS",
+       "x": 50,
+       "y": 17,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "rufian",
+       "x": 28,
+       "y": 44,
+       "w": 340,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "puigdemont",
+       "x": 72,
+       "y": 44,
+       "w": 340,
+       "at": 1,
+       "k": "por"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "ERC sube cuatro y llega a once escaños.",
+     "show": [
+      {
+       "who": "rufian",
+       "label": "ERC",
+       "x": 50,
+       "y": 32,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "ERC 11 (+4)",
+       "x": 50,
+       "y": 54,
+       "fs": 100,
+       "rot": -2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Junts baja dos. Se queda en cinco.",
+     "show": [
+      {
+       "who": "puigdemont",
+       "label": "JUNTS",
+       "x": 50,
+       "y": 32,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "JUNTS 5 (−2)",
+       "x": 50,
+       "y": 54,
+       "fs": 100,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PNV pierde dos: tres escaños. Bildu sube uno: siete.",
+     "show": [
+      {
+       "tx": "PNV 3 (−2)",
+       "x": 50,
+       "y": 28,
+       "fs": 100,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "BILDU 7 (+1)",
+       "x": 50,
+       "y": 44,
+       "fs": 100,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Adelante Andalucía entra con cuatro. Y el BNG sube a tres.",
+     "show": [
+      {
+       "tx": "ADELANTE ANDALUCÍA 4",
+       "x": 50,
+       "y": 28,
+       "fs": 80,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "BNG 3 (+2)",
+       "x": 50,
+       "y": 44,
+       "fs": 100,
+       "rot": 2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y Podemos se queda fuera del Congreso.",
+     "show": [
+      {
+       "who": "montero",
+       "label": "PODEMOS",
+       "x": 50,
+       "y": 32,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "PODEMOS 0",
+       "x": 50,
+       "y": 54,
+       "fs": 110,
+       "rot": -2,
+       "at": 1,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Quién te ha sorprendido más? Comenta.",
+     "show": [
+      {
+       "tx": "¿QUIÉN TE SORPRENDE?",
+       "x": 50,
+       "y": 36,
+       "fs": 84,
+       "k": "tape",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-11-30T13:00:00+01:00",
+ "estilo": "f6"
+}
