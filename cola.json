@@ -387,9 +387,9 @@
     "https://www.congreso.es/en/cem/sesiones-de-investidura",
     "https://www.estrelladigital.es/espana/elecciones-generales-29-noviembre-campana-arranca-13-voto-correo-puede-pedir-1/20261101165854452758.html"
    ],
-   "estado": "reserva",
-   "nota": "Quitado del 30-N 09:00: lo cubre slp_246_f3_que_pasa_ahora (noche electoral). Vídeo re-renderizado con cierre post-29N, listo.",
-   "fecha": "2026-11-30T09:00",
+   "estado": "programado",
+   "nota": "Programado 2-D 09:00 (pasada 30-N, ordenador sin respuesta): vídeo con cierre post-29N ya renderizado",
+   "fecha": "2026-12-02T09:00",
    "copy": "Votamos el 29-N, ¿y luego qué? Lo que pasa hasta que hay presidente, paso a paso 🏛️\n¿Quién crees que debería proponer candidato? 👇\n\nFuente: Constitución Española (arts. 99 y 101); Congreso de los Diputados; Estrella Digital (1-11).\n\n#elecciones #29N #eleccionesgenerales #investidura #congreso"
   },
   {
@@ -473,11 +473,11 @@
     "https://maldita.es/malditateexplica/20240422/preguntas-frecuentes-sobre-el-escrutinio-electoral-empieza-tres-dias-despues-de-las-elecciones-generales-se-hace-a-mano-y-se-anade-el-voto-que-llega-desde-el-extranjero*/",
     "https://maldita.es/malditobulo/20230719/indra-elecciones-recuento-votos"
    ],
-   "estado": "reserva",
-   "copy": "Quién cuenta de verdad tu voto el 29-N, qué hace Indra y cuándo llega el resultado oficial 🗳️\n¿Sabías que se cuenta a mano? 👇\n\nFuente: Maldita.es, sobre el escrutinio electoral y el papel de Indra.\n\n#elecciones #29N #eleccionesgenerales #recuento #comovotar",
-   "fecha": "2026-11-10T21:15",
+   "estado": "programado",
+   "copy": "El resultado de anoche aún no es el oficial: quién cuenta tu voto, qué hace Indra y cuándo llega el escrutinio definitivo 🗳️\n¿Sabías que se cuenta a mano? Sí o no 👇\n\nFuente: Maldita.es, sobre el escrutinio electoral y el papel de Indra; LOREG.\n\n#elecciones #29N #eleccionesgenerales #recuento #escrutinio",
+   "fecha": "2026-12-01T09:00",
    "fecha_reels": "2026-11-10T21:15",
-   "nota": "9-N: a reserva (semana de prueba: solo actualidad; vuelven la última semana antes del 29-N)"
+   "nota": "Re-renderizado 30-N con fechaPub 1-D (cierre post-29N); estilo antiguo, sin voz nueva (ordenador sin respuesta)"
   },
   {
    "id": "slp_033_urda_minuto",
