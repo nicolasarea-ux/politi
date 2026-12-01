@@ -9,9 +9,9 @@
  ],
  "header": {
   "tag": "",
-  "source": "Infobae (30-11 y 1-12-2026); El Español (1-12-2026)"
+  "source": "Telecinco y Aragón Play (1-12-2026); precedentes de 2016 y 2017: PSOE"
  },
- "caption": "El PSOE sin Sánchez: qué es una gestora 👀\n\nSánchez se va y el PSOE queda en manos de una gestora. ¿Qué es eso? Sánchez anunció que deja la secretaría general y que no recogerá su acta de diputado. La gestora es una dirección provisional. Su misión: organizar las primarias y el congreso. Y tiene un límite: no puede durar más de noventa días. Mientras, Sánchez sigue de presidente en funciones hasta que haya investidura. ¿Volverá el PSOE a ganar unas elecciones pronto? Comenta sí o no.\n\nFuente: Infobae (30-11 y 1-12-2026); El Español (1-12-2026)\n#elecciones #29N #espana #politica #PSOE #Sanchez #gestora",
+ "caption": "El PSOE sin Sánchez: qué es una gestora 👀\n\nEl PSOE elige este sábado una gestora tras la marcha de Sánchez. ¿Qué es eso? Una dirección provisional. La propone la Ejecutiva y la aprueba el Comité Federal. Tendrá noventa días para convocar un congreso extraordinario. Y ese plazo se puede prorrogar. Ya pasó en 2016: Sánchez perdió una votación en el Comité Federal y dimitió. Aquella gestora llevó al PSOE a abstenerse en la investidura de Rajoy. Y en las primarias de 2017, Sánchez volvió a ganar con el cincuenta coma dos por ciento. ¿Volverá Sánchez algún día? Comenta sí o no.\n\nFuente: Telecinco y Aragón Play (1-12-2026); precedentes de 2016 y 2017: PSOE\n#elecciones #29N #espana #politica #PSOE #Sanchez #gestora",
  "portada": {
   "titulo": "PSOE: ¿qué es una *gestora*?",
   "who": [
@@ -24,11 +24,11 @@
    "clause": 0,
    "segments": [
     {
-     "text": "Sánchez se va y el PSOE queda en manos de una gestora. ¿Qué es eso?",
+     "text": "El PSOE elige este sábado una gestora tras la marcha de Sánchez. ¿Qué es eso?",
      "show": [
       {
        "tx": "GESTORA",
-       "sub": "EL PSOE SIN LÍDER",
+       "sub": "SÁBADO 5-D (PREVISTO)",
        "x": 50,
        "y": 36,
        "w": 760,
@@ -50,60 +50,35 @@
      "hide": []
     },
     {
-     "text": "Sánchez anunció que deja la secretaría general y que no recogerá su acta de diputado.",
+     "text": "Una dirección provisional. La propone la Ejecutiva y la aprueba el Comité Federal.",
      "show": [
       {
-       "who": "sanchez",
-       "x": 50,
-       "y": 32,
-       "w": 380,
-       "k": "por",
-       "at": 0
-      },
-      {
-       "title": "SÁNCHEZ",
+       "title": "CÓMO SE ELIGE",
        "lines": [
         {
-         "a": "SECRETARÍA GENERAL",
-         "b": "DEJA",
+         "a": "PROPONE",
+         "b": "EJECUTIVA",
          "hl": 1
         },
         {
-         "a": "ACTA DE DIPUTADO",
-         "b": "NO"
+         "a": "APRUEBA",
+         "b": "COMITÉ FEDERAL"
         }
        ],
        "x": 50,
-       "y": 60,
-       "at": 3,
-       "k": "card"
-      }
-     ],
-     "hide": []
-    },
-    {
-     "text": "La gestora es una dirección provisional. Su misión: organizar las primarias y el congreso.",
-     "show": [
-      {
-       "tx": "PROVISIONAL",
-       "sub": "PRIMARIAS + CONGRESO",
-       "x": 50,
-       "y": 40,
-       "w": 820,
-       "h": 260,
-       "fs": 120,
-       "k": "stat",
+       "y": 44,
+       "k": "card",
        "at": 0
       }
      ],
      "hide": []
     },
     {
-     "text": "Y tiene un límite: no puede durar más de noventa días.",
+     "text": "Tendrá noventa días para convocar un congreso extraordinario. Y ese plazo se puede prorrogar.",
      "show": [
       {
        "tx": "90 DÍAS",
-       "sub": "MÁXIMO",
+       "sub": "PRORROGABLES",
        "x": 50,
        "y": 40,
        "w": 760,
@@ -116,31 +91,85 @@
      "hide": []
     },
     {
-     "text": "Mientras, Sánchez sigue de presidente en funciones hasta que haya investidura.",
+     "text": "Ya pasó en 2016: Sánchez perdió una votación en el Comité Federal y dimitió.",
      "show": [
       {
        "who": "sanchez",
-       "label": "EN FUNCIONES",
+       "label": "OCTUBRE 2016",
+       "x": 50,
+       "y": 34,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "DIMITE",
+       "sub": "TRAS PERDER EN EL COMITÉ",
+       "x": 50,
+       "y": 62,
+       "w": 760,
+       "h": 220,
+       "fs": 110,
+       "at": 4,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Aquella gestora llevó al PSOE a abstenerse en la investidura de Rajoy.",
+     "show": [
+      {
+       "tx": "ABSTENCIÓN",
+       "sub": "INVESTIDURA DE RAJOY",
        "x": 50,
        "y": 40,
-       "w": 420,
-       "k": "por",
+       "w": 820,
+       "h": 260,
+       "fs": 110,
+       "k": "stat",
        "at": 0
       }
      ],
      "hide": []
     },
     {
-     "text": "¿Volverá el PSOE a ganar unas elecciones pronto? Comenta sí o no.",
+     "text": "Y en las primarias de 2017, Sánchez volvió a ganar con el cincuenta coma dos por ciento.",
      "show": [
       {
-       "tx": "¿VOLVERÁ A GANAR?",
+       "who": "sanchez",
+       "label": "MAYO 2017",
+       "x": 50,
+       "y": 34,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "50,2 %",
+       "sub": "VUELVE A GANAR",
+       "x": 50,
+       "y": 62,
+       "w": 620,
+       "h": 220,
+       "fs": 130,
+       "at": 5,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Volverá Sánchez algún día? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿VOLVERÁ?",
        "sub": "SÍ O NO",
        "x": 50,
        "y": 44,
-       "w": 860,
+       "w": 760,
        "h": 260,
-       "fs": 96,
+       "fs": 130,
        "k": "stat",
        "at": 0
       }

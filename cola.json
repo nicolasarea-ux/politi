@@ -3060,17 +3060,6 @@
    "copy": "¿Y si la investidura falla? 👀\n\n¿Y si Feijóo no consigue ser investido? Pues podríamos volver a votar. Primera votación: necesita mayoría absoluta, ciento setenta y seis. Si no llega, cuarenta y ocho horas después le basta con más síes que noes. Y si falla también, empieza a correr un reloj de dos meses. Si en ese plazo nadie es investido, el Rey disuelve las Cortes y hay elecciones. Lo dice el artículo noventa y nueve de la Constitución. Ya pasó en 2019: Sánchez falló en julio y se repitieron en noviembre. ¿Habrá que repetir elecciones? Comenta sí o no.\n\nFuente: Constitución Española, art. 99; Congreso de los Diputados (investidura fallida de julio de 2019)\n#elecciones #29N #espana #politica #investidura #Feijoo #Constitucion"
   },
   {
-   "id": "slp_270_f3_gestora",
-   "tipo": "atemporal",
-   "formato": "f3",
-   "estilo": "fmt",
-   "estado": "programado",
-   "fecha": "2026-12-02T23:00",
-   "fecha_reels": "2026-12-02T23:00",
-   "nota": "atemporal",
-   "copy": "El PSOE sin Sánchez: qué es una gestora 👀\n\nSánchez se va y el PSOE queda en manos de una gestora. ¿Qué es eso? Sánchez anunció que deja la secretaría general y que no recogerá su acta de diputado. La gestora es una dirección provisional. Su misión: organizar las primarias y el congreso. Y tiene un límite: no puede durar más de noventa días. Mientras, Sánchez sigue de presidente en funciones hasta que haya investidura. ¿Volverá el PSOE a ganar unas elecciones pronto? Comenta sí o no.\n\nFuente: Infobae (30-11 y 1-12-2026); El Español (1-12-2026)\n#elecciones #29N #espana #politica #PSOE #Sanchez #gestora"
-  },
-  {
    "id": "slp_271_f6_voto_cera",
    "tipo": "atemporal",
    "formato": "f6",
@@ -3102,6 +3091,17 @@
    "fecha_reels": "2026-12-03T20:00",
    "nota": "atemporal",
    "copy": "Coalición o apoyo desde fuera: las 2 opciones 👀\n\n¿Un Gobierno de coalición PP y Vox? En democracia, el primero no llegó hasta 2020. Enero de 2020: PSOE y Unidas Podemos, con Pablo Iglesias de vicepresidente. En 2023 se repitió con Sumar. En una coalición, el socio pequeño tiene ministros. En un acuerdo de investidura, solo apoya desde fuera. Feijóo no puede gobernar solo: tiene ciento treinta y dos escaños y la mayoría está en ciento setenta y seis. Abascal, de momento, no aclara si quiere entrar en el Gobierno. ¿Prefieres coalición o apoyo desde fuera? Comenta: coalición o fuera.\n\nFuente: La Moncloa (Gobierno de coalición, 13-1-2020); Infobae (30-11-2026); resultados: Ministerio del Interior\n#elecciones #29N #espana #politica #PP #Vox #coalicion"
+  },
+  {
+   "id": "slp_270_f3_gestora",
+   "tipo": "actualidad",
+   "formato": "cine",
+   "estilo": "cine",
+   "estado": "programado",
+   "fecha": "2026-12-02T23:00",
+   "fecha_reels": "2026-12-02T23:00",
+   "nota": "atemporal",
+   "copy": "El PSOE sin Sánchez: qué es una gestora 👀\n\nEl PSOE elige este sábado una gestora tras la marcha de Sánchez. ¿Qué es eso? Una dirección provisional. La propone la Ejecutiva y la aprueba el Comité Federal. Tendrá noventa días para convocar un congreso extraordinario. Y ese plazo se puede prorrogar. Ya pasó en 2016: Sánchez perdió una votación en el Comité Federal y dimitió. Aquella gestora llevó al PSOE a abstenerse en la investidura de Rajoy. Y en las primarias de 2017, Sánchez volvió a ganar con el cincuenta coma dos por ciento. ¿Volverá Sánchez algún día? Comenta sí o no.\n\nFuente: Telecinco y Aragón Play (1-12-2026); precedentes de 2016 y 2017: PSOE\n#elecciones #29N #espana #politica #PSOE #Sanchez #gestora"
   }
  ]
 }
