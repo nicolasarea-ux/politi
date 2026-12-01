@@ -3106,8 +3106,8 @@
   {
    "id": "slp_274_f6_vox_dentro_fuera",
    "tipo": "actualidad",
-   "formato": "cine",
-   "estilo": "cine",
+   "formato": "f6",
+   "estilo": "fmt",
    "estado": "programado",
    "fecha": "2026-12-01T20:00",
    "fecha_reels": "2026-12-01T20:00",
@@ -3117,8 +3117,8 @@
   {
    "id": "slp_275_f5_abstencion",
    "tipo": "actualidad",
-   "formato": "cine",
-   "estilo": "cine",
+   "formato": "f5",
+   "estilo": "fmt",
    "estado": "programado",
    "fecha": "2026-12-01T23:00",
    "fecha_reels": "2026-12-01T23:00",

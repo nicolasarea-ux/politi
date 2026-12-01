@@ -68,22 +68,22 @@
        "at": 0
       },
       {
-       "who": "abascal",
-       "label": "VOX",
-       "x": 50,
-       "y": 34,
-       "w": 400,
-       "k": "por",
-       "at": 0
-      },
-      {
        "tx": "«NO TIENE OTRA OPCIÓN»",
        "x": 50,
-       "y": 54,
-       "fs": 74,
+       "y": 40,
+       "fs": 82,
        "rot": -2,
        "at": 12,
        "k": "tape"
+      },
+      {
+       "k": "tape",
+       "tx": "HOY, 1-D",
+       "x": 50,
+       "y": 28,
+       "fs": 70,
+       "rot": 2,
+       "at": 0
       }
      ],
      "hide": []
@@ -92,21 +92,22 @@
      "text": "Y añade: «Un cambio de ciento ochenta grados».",
      "show": [
       {
-       "who": "abascal",
-       "x": 50,
-       "y": 30,
-       "w": 400,
-       "k": "por",
-       "at": 0
-      },
-      {
        "tx": "«UN CAMBIO DE 180 GRADOS»",
        "x": 50,
-       "y": 54,
-       "fs": 70,
+       "y": 40,
+       "fs": 78,
        "rot": 2,
        "at": 1,
        "k": "tape"
+      },
+      {
+       "k": "tape",
+       "tx": "HOY, 1-D",
+       "x": 50,
+       "y": 28,
+       "fs": 70,
+       "rot": 2,
+       "at": 0
       }
      ],
      "hide": []
@@ -123,22 +124,22 @@
        "at": 0
       },
       {
-       "who": "feijoo",
-       "label": "PP",
-       "x": 50,
-       "y": 34,
-       "w": 400,
-       "k": "por",
-       "at": 0
-      },
-      {
        "tx": "«ENTENDIMIENTO CON VOX»",
        "x": 50,
-       "y": 54,
-       "fs": 72,
+       "y": 40,
+       "fs": 80,
        "rot": -2,
        "at": 8,
        "k": "tape"
+      },
+      {
+       "k": "tape",
+       "tx": "HOY, 1-D",
+       "x": 50,
+       "y": 28,
+       "fs": 70,
+       "rot": 2,
+       "at": 0
       }
      ],
      "hide": []
@@ -147,21 +148,22 @@
      "text": "¿Con qué fórmula? «Cuando se negocie se verá».",
      "show": [
       {
-       "who": "feijoo",
-       "x": 50,
-       "y": 30,
-       "w": 400,
-       "k": "por",
-       "at": 0
-      },
-      {
        "tx": "«CUANDO SE NEGOCIE SE VERÁ»",
        "x": 50,
-       "y": 54,
-       "fs": 66,
+       "y": 40,
+       "fs": 74,
        "rot": 2,
        "at": 3,
        "k": "tape"
+      },
+      {
+       "k": "tape",
+       "tx": "HOY, 1-D",
+       "x": 50,
+       "y": 28,
+       "fs": 70,
+       "rot": 2,
+       "at": 0
       }
      ],
      "hide": []
@@ -178,29 +180,22 @@
        "at": 0
       },
       {
-       "who": "feijoo",
-       "x": 30,
-       "y": 38,
-       "w": 340,
-       "k": "por",
-       "at": 0
-      },
-      {
-       "who": "abascal",
-       "x": 70,
-       "y": 38,
-       "w": 340,
-       "k": "por",
-       "at": 0
-      },
-      {
        "tx": "«TODAS LAS POSIBILIDADES»",
        "x": 50,
-       "y": 54,
-       "fs": 70,
+       "y": 40,
+       "fs": 78,
        "rot": -2,
        "at": 9,
        "k": "tape"
+      },
+      {
+       "k": "tape",
+       "tx": "HOY, 1-D",
+       "x": 50,
+       "y": 28,
+       "fs": 70,
+       "rot": 2,
+       "at": 0
       }
      ],
      "hide": []
