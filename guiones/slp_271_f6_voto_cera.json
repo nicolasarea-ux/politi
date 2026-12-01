@@ -1,0 +1,187 @@
+{
+ "id": "slp_271_f6_voto_cera",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "El Debate (30-11-2026), con datos de La Moncloa; LOREG"
+ },
+ "caption": "Los votos del 29-N que aún no se han contado 👀\n\nFaltan votos por contar del veintinueve-N. Y pueden mover algún escaño. Es el voto CERA: españoles que viven fuera. Más de dos millones setecientos mil inscritos. No se cuentan la noche electoral, sino en el escrutinio general, días después. Solo cambian algo si el último escaño de una provincia se decidió por pocos votos. Y hasta que no se publique en el BOE, el resultado no es oficial. ¿Crees que cambiará algún escaño? Comenta sí o no.\n\nFuente: El Debate (30-11-2026), con datos de La Moncloa; LOREG\n#elecciones #29N #espana #politica #votoCERA #escrutinio #resultados",
+ "portada": {
+  "titulo": "Votos *sin contar*",
+  "who": [
+   "feijoo",
+   "sanchez"
+  ],
+  "sello": "VOTO CERA"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Faltan votos por contar del veintinueve-N. Y pueden mover algún escaño.",
+     "show": [
+      {
+       "tx": "FALTAN VOTOS",
+       "x": 50,
+       "y": 16,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "2,7 M",
+       "sub": "ELECTORES EN EL EXTRANJERO",
+       "x": 50,
+       "y": 40,
+       "w": 760,
+       "h": 260,
+       "fs": 150,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Es el voto CERA: españoles que viven fuera. Más de dos millones setecientos mil inscritos.",
+     "show": [
+      {
+       "tx": "VOTO CERA",
+       "x": 50,
+       "y": 16,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "2.769.645",
+       "sub": "INSCRITOS",
+       "x": 50,
+       "y": 40,
+       "w": 820,
+       "h": 240,
+       "fs": 120,
+       "at": 3,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "No se cuentan la noche electoral, sino en el escrutinio general, días después.",
+     "show": [
+      {
+       "tx": "NO ENTRAN EL 29-N",
+       "x": 50,
+       "y": 16,
+       "fs": 86,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "ESCRUTINIO GENERAL",
+       "x": 50,
+       "y": 40,
+       "w": 860,
+       "h": 220,
+       "fs": 90,
+       "at": 6,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Solo cambian algo si el último escaño de una provincia se decidió por pocos votos.",
+     "show": [
+      {
+       "tx": "¿CAMBIA ALGO?",
+       "x": 50,
+       "y": 16,
+       "fs": 96,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "SOLO SI ES",
+       "sub": "POR POCOS VOTOS",
+       "x": 50,
+       "y": 40,
+       "w": 760,
+       "h": 240,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y hasta que no se publique en el BOE, el resultado no es oficial.",
+     "show": [
+      {
+       "tx": "OFICIAL = BOE",
+       "x": 50,
+       "y": 16,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "label": "PP 132",
+       "x": 30,
+       "y": 42,
+       "w": 320,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PSOE",
+       "x": 70,
+       "y": 42,
+       "w": 320,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Crees que cambiará algún escaño? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿CAMBIARÁ ALGO?",
+       "x": 50,
+       "y": 17,
+       "fs": 96,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "SÍ O NO",
+       "x": 50,
+       "y": 42,
+       "w": 600,
+       "h": 220,
+       "fs": 120,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-03T09:00:00+01:00",
+ "estilo": "f6"
+}

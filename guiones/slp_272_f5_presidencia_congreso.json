@@ -1,0 +1,187 @@
+{
+ "id": "slp_272_f5_presidencia_congreso",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Reglamento del Congreso, art. 37; The Objective (1-12-2026); resultados: Ministerio del Interior"
+ },
+ "caption": "23-D: la otra votación de PP y Vox 👀\n\nEl veintitrés de diciembre hay otra votación antes de la investidura. Y PP y Vox se juegan algo. Se elige la presidencia del Congreso: la tercera autoridad del Estado. En la primera votación hace falta mayoría absoluta. Si nadie la logra, se vota entre los dos más votados. Según fuentes del PP citadas por The Objective, el PP descarta ceder esa presidencia. Vox tiene cincuenta y dos escaños. Sin sus votos, el PP no suma mayoría. ¿Debe Vox tener la presidencia del Congreso? Comenta sí o no.\n\nFuente: Reglamento del Congreso, art. 37; The Objective (1-12-2026); resultados: Ministerio del Interior\n#elecciones #29N #espana #politica #Congreso #PP #Vox",
+ "portada": {
+  "titulo": "23-D: la *otra* votación",
+  "who": [
+   "feijoo",
+   "abascal"
+  ],
+  "sello": "PRESIDENCIA DEL CONGRESO"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "El veintitrés de diciembre hay otra votación antes de la investidura. Y PP y Vox se juegan algo.",
+     "show": [
+      {
+       "x": 50,
+       "y": 58,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "PP",
+       "x": 25,
+       "y": 20,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "VOX",
+       "x": 75,
+       "y": 20,
+       "bg": "#E30613",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Se elige la presidencia del Congreso: la tercera autoridad del Estado.",
+     "show": [
+      {
+       "tx": "PRESIDENCIA",
+       "sub": "DEL CONGRESO",
+       "x": 50,
+       "y": 40,
+       "w": 760,
+       "h": 220,
+       "fs": 100,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "En la primera votación hace falta mayoría absoluta. Si nadie la logra, se vota entre los dos más votados.",
+     "show": [
+      {
+       "tx": "1.ª: 176",
+       "x": 25,
+       "y": 64,
+       "w": 400,
+       "h": 190,
+       "fs": 90,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "2.ª: LOS 2 MÁS VOTADOS",
+       "x": 75,
+       "y": 64,
+       "w": 440,
+       "h": 190,
+       "fs": 56,
+       "at": 8,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Según fuentes del PP citadas por The Objective, el PP descarta ceder esa presidencia.",
+     "show": [
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "NO LA CEDE",
+       "sub": "(FUENTES DEL PP)",
+       "x": 25,
+       "y": 66,
+       "w": 420,
+       "h": 190,
+       "fs": 70,
+       "at": 4,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Vox tiene cincuenta y dos escaños. Sin sus votos, el PP no suma mayoría.",
+     "show": [
+      {
+       "who": "abascal",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "52",
+       "sub": "ESCAÑOS",
+       "x": 75,
+       "y": 66,
+       "w": 360,
+       "h": 190,
+       "fs": 110,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Debe Vox tener la presidencia del Congreso? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿PRESIDENCIA PARA VOX?",
+       "sub": "SÍ O NO",
+       "x": 50,
+       "y": 40,
+       "fs": 90,
+       "clear": 1,
+       "k": "big",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-03T14:00:00+01:00",
+ "estilo": "f5"
+}

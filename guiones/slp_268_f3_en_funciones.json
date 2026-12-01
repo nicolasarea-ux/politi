@@ -1,0 +1,167 @@
+{
+ "id": "slp_268_f3_en_funciones",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Ley 50/1997 del Gobierno, art. 21 (BOE); Infobae (1-12-2026)"
+ },
+ "caption": "Lo que Sánchez ya NO puede hacer 👀\n\nSánchez ya está en funciones. Y hay cosas que, desde hoy, la ley no le deja hacer. Lo dice la Ley del Gobierno, artículo veintiuno. No puede aprobar los Presupuestos ni mandar leyes nuevas al Congreso. Tampoco puede disolver las Cortes, convocar un referéndum ni pedir una cuestión de confianza. Solo el despacho ordinario de los asuntos públicos, salvo urgencias o interés general. Y así hasta que haya un nuevo presidente investido. ¿Te parece bien este límite? Comenta sí o no.\n\nFuente: Ley 50/1997 del Gobierno, art. 21 (BOE); Infobae (1-12-2026)\n#elecciones #29N #espana #politica #Sanchez #Gobierno #enfunciones",
+ "portada": {
+  "titulo": "Lo que ya *no puede* hacer",
+  "who": [
+   "sanchez"
+  ],
+  "sello": "EN FUNCIONES"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Sánchez ya está en funciones. Y hay cosas que, desde hoy, la ley no le deja hacer.",
+     "show": [
+      {
+       "tx": "EN FUNCIONES",
+       "x": 50,
+       "y": 36,
+       "w": 800,
+       "h": 240,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PEDRO SÁNCHEZ",
+       "x": 50,
+       "y": 66,
+       "w": 340,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Lo dice la Ley del Gobierno, artículo veintiuno.",
+     "show": [
+      {
+       "tx": "LEY 50/1997",
+       "sub": "ARTÍCULO 21",
+       "x": 50,
+       "y": 40,
+       "w": 760,
+       "h": 260,
+       "fs": 120,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "No puede aprobar los Presupuestos ni mandar leyes nuevas al Congreso.",
+     "show": [
+      {
+       "title": "NO PUEDE",
+       "lines": [
+        {
+         "a": "APROBAR PRESUPUESTOS",
+         "b": "✕",
+         "hl": 1
+        },
+        {
+         "a": "PRESENTAR LEYES",
+         "b": "✕"
+        }
+       ],
+       "x": 50,
+       "y": 44,
+       "k": "card",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Tampoco puede disolver las Cortes, convocar un referéndum ni pedir una cuestión de confianza.",
+     "show": [
+      {
+       "title": "TAMPOCO",
+       "lines": [
+        {
+         "a": "DISOLVER LAS CORTES",
+         "b": "✕",
+         "hl": 1
+        },
+        {
+         "a": "CONVOCAR REFERÉNDUM",
+         "b": "✕"
+        },
+        {
+         "a": "CUESTIÓN DE CONFIANZA",
+         "b": "✕"
+        }
+       ],
+       "x": 50,
+       "y": 44,
+       "k": "card",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Solo el despacho ordinario de los asuntos públicos, salvo urgencias o interés general.",
+     "show": [
+      {
+       "tx": "DESPACHO ORDINARIO",
+       "sub": "SALVO URGENCIA",
+       "x": 50,
+       "y": 40,
+       "w": 860,
+       "h": 240,
+       "fs": 90,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 50,
+       "y": 66,
+       "w": 300,
+       "at": 2,
+       "k": "por"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y así hasta que haya un nuevo presidente investido. ¿Te parece bien este límite? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿BIEN ESTE LÍMITE?",
+       "sub": "SÍ O NO",
+       "x": 50,
+       "y": 44,
+       "w": 860,
+       "h": 260,
+       "fs": 96,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-02T14:00:00+01:00",
+ "estilo": "f3"
+}

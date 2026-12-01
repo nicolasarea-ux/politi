@@ -1,0 +1,197 @@
+{
+ "id": "slp_273_f6_coalicion",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "La Moncloa (Gobierno de coalición, 13-1-2020); Infobae (30-11-2026); resultados: Ministerio del Interior"
+ },
+ "caption": "Coalición o apoyo desde fuera: las 2 opciones 👀\n\n¿Un Gobierno de coalición PP y Vox? En democracia, el primero no llegó hasta 2020. Enero de 2020: PSOE y Unidas Podemos, con Pablo Iglesias de vicepresidente. En 2023 se repitió con Sumar. En una coalición, el socio pequeño tiene ministros. En un acuerdo de investidura, solo apoya desde fuera. Feijóo no puede gobernar solo: tiene ciento treinta y dos escaños y la mayoría está en ciento setenta y seis. Abascal, de momento, no aclara si quiere entrar en el Gobierno. ¿Prefieres coalición o apoyo desde fuera? Comenta: coalición o fuera.\n\nFuente: La Moncloa (Gobierno de coalición, 13-1-2020); Infobae (30-11-2026); resultados: Ministerio del Interior\n#elecciones #29N #espana #politica #PP #Vox #coalicion",
+ "portada": {
+  "titulo": "¿*Coalición* PP-Vox?",
+  "who": [
+   "feijoo",
+   "abascal"
+  ],
+  "sello": "2 OPCIONES"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "¿Un Gobierno de coalición PP y Vox? En democracia, el primero no llegó hasta 2020.",
+     "show": [
+      {
+       "tx": "¿COALICIÓN?",
+       "x": 50,
+       "y": 16,
+       "fs": 110,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "label": "PP",
+       "x": 30,
+       "y": 40,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 70,
+       "y": 40,
+       "w": 380,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Enero de 2020: PSOE y Unidas Podemos, con Pablo Iglesias de vicepresidente. En 2023 se repitió con Sumar.",
+     "show": [
+      {
+       "tx": "ENERO 2020",
+       "x": 50,
+       "y": 16,
+       "fs": 110,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PSOE + UP",
+       "x": 50,
+       "y": 42,
+       "w": 440,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "En una coalición, el socio pequeño tiene ministros. En un acuerdo de investidura, solo apoya desde fuera.",
+     "show": [
+      {
+       "tx": "DENTRO O FUERA",
+       "x": 50,
+       "y": 16,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "COALICIÓN = MINISTROS",
+       "x": 50,
+       "y": 38,
+       "w": 860,
+       "h": 170,
+       "fs": 70,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "INVESTIDURA = APOYO",
+       "x": 50,
+       "y": 52,
+       "w": 860,
+       "h": 170,
+       "fs": 70,
+       "at": 10,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Feijóo no puede gobernar solo: tiene ciento treinta y dos escaños y la mayoría está en ciento setenta y seis.",
+     "show": [
+      {
+       "tx": "132 / 176",
+       "x": 50,
+       "y": 16,
+       "fs": 120,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "label": "PP 132",
+       "x": 50,
+       "y": 42,
+       "w": 440,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Abascal, de momento, no aclara si quiere entrar en el Gobierno.",
+     "show": [
+      {
+       "tx": "¿ABASCAL MINISTRO?",
+       "x": 50,
+       "y": 16,
+       "fs": 96,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX 52",
+       "x": 50,
+       "y": 42,
+       "w": 440,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Prefieres coalición o apoyo desde fuera? Comenta: coalición o fuera.",
+     "show": [
+      {
+       "tx": "¿COALICIÓN O FUERA?",
+       "x": 50,
+       "y": 17,
+       "fs": 90,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 30,
+       "y": 40,
+       "w": 340,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "x": 70,
+       "y": 40,
+       "w": 340,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-03T20:00:00+01:00",
+ "estilo": "f6"
+}

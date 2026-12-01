@@ -1,0 +1,221 @@
+{
+ "id": "slp_267_f3_cuando_gobierno",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "The Objective (1-12-2026), Infobae (1-12-2026), El Debate (30-11-2026); Constitución, art. 99"
+ },
+ "caption": "¿Cuándo habrá Gobierno? Las 3 fechas 👀\n\n¿Cuándo tendrá España nuevo Gobierno? Ya hay fechas. Y la última depende de Vox. Primero, esta semana, el escrutinio general: ahí entra el voto de los españoles en el extranjero. Segundo: el veintitrés de diciembre se constituyen las Cortes. Sánchez sigue en funciones hasta entonces y más allá: hasta que haya investidura. Y tercero: el PP habla de investidura en la primera quincena de enero. Necesita ciento setenta y seis síes, o en segunda votación más síes que noes. PP y Vox suman ciento ochenta y cuatro. ¿Habrá Gobierno antes de Reyes? Comenta sí o no.\n\nFuente: The Objective (1-12-2026), Infobae (1-12-2026), El Debate (30-11-2026); Constitución, art. 99\n#elecciones #29N #espana #politica #investidura #Feijoo #Gobierno",
+ "portada": {
+  "titulo": "¿Cuándo habrá *Gobierno*?",
+  "who": [
+   "feijoo",
+   "abascal"
+  ],
+  "sello": "LAS 3 FECHAS"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "¿Cuándo tendrá España nuevo Gobierno? Ya hay fechas. Y la última depende de Vox.",
+     "show": [
+      {
+       "tx": "¿CUÁNDO?",
+       "sub": "NUEVO GOBIERNO",
+       "x": 50,
+       "y": 38,
+       "w": 760,
+       "h": 260,
+       "fs": 140,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "label": "PP 132",
+       "x": 30,
+       "y": 66,
+       "w": 300,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX 52",
+       "x": 70,
+       "y": 66,
+       "w": 300,
+       "at": 8,
+       "k": "por"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Primero, esta semana, el escrutinio general: ahí entra el voto de los españoles en el extranjero.",
+     "show": [
+      {
+       "title": "1 · ESTA SEMANA",
+       "lines": [
+        {
+         "a": "ESCRUTINIO GENERAL",
+         "b": "",
+         "hl": 1
+        },
+        {
+         "a": "VOTO DEL EXTRANJERO",
+         "b": "2,7 M"
+        }
+       ],
+       "x": 50,
+       "y": 44,
+       "k": "card",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Segundo: el veintitrés de diciembre se constituyen las Cortes.",
+     "show": [
+      {
+       "tx": "23-D",
+       "sub": "SE CONSTITUYEN LAS CORTES",
+       "x": 50,
+       "y": 40,
+       "w": 760,
+       "h": 260,
+       "fs": 150,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Sánchez sigue en funciones hasta entonces y más allá: hasta que haya investidura.",
+     "show": [
+      {
+       "tx": "EN FUNCIONES",
+       "sub": "HASTA LA INVESTIDURA",
+       "x": 50,
+       "y": 38,
+       "w": 800,
+       "h": 240,
+       "fs": 100,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PEDRO SÁNCHEZ",
+       "x": 50,
+       "y": 66,
+       "w": 320,
+       "at": 3,
+       "k": "por"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y tercero: el PP habla de investidura en la primera quincena de enero.",
+     "show": [
+      {
+       "tx": "ENERO",
+       "sub": "INVESTIDURA (SEGÚN EL PP)",
+       "x": 50,
+       "y": 40,
+       "w": 760,
+       "h": 260,
+       "fs": 150,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 50,
+       "y": 66,
+       "w": 300,
+       "at": 5,
+       "k": "por"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Necesita ciento setenta y seis síes, o en segunda votación más síes que noes. PP y Vox suman ciento ochenta y cuatro.",
+     "show": [
+      {
+       "tx": "176",
+       "sub": "MAYORÍA ABSOLUTA",
+       "x": 30,
+       "y": 40,
+       "w": 440,
+       "h": 240,
+       "fs": 130,
+       "k": "stat",
+       "at": 0
+      },
+      {
+       "tx": "184",
+       "sub": "PP + VOX",
+       "x": 70,
+       "y": 40,
+       "w": 440,
+       "h": 240,
+       "fs": 130,
+       "at": 12,
+       "c": "#C8F53C",
+       "k": "stat"
+      },
+      {
+       "who": "feijoo",
+       "x": 30,
+       "y": 68,
+       "w": 280,
+       "at": 14,
+       "k": "por"
+      },
+      {
+       "who": "abascal",
+       "x": 70,
+       "y": 68,
+       "w": 280,
+       "at": 14,
+       "k": "por"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Habrá Gobierno antes de Reyes? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿ANTES DE REYES?",
+       "sub": "SÍ O NO",
+       "x": 50,
+       "y": 44,
+       "w": 820,
+       "h": 260,
+       "fs": 100,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-01T14:00:00+01:00",
+ "estilo": "f3"
+}
