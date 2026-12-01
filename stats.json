@@ -2,25 +2,41 @@
  "cuenta": {
   "username": "politizatehoy",
   "followers_count": 54,
-  "media_count": 259,
+  "media_count": 260,
   "id": "29046307255021601"
  },
  "reels": [
   {
+   "id": "slp_032_quien_cuenta",
+   "ig": "17977630566184347",
+   "fecha": "2026-12-01T08:01:02+0000",
+   "likes": 0,
+   "comentarios": 0,
+   "url": "https://www.instagram.com/reel/DgZgETHhg29/",
+   "titulo": "El resultado de anoche aún no es el oficial: quién cuenta tu",
+   "views": 117,
+   "reach": 113,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3862,
+   "ig_reels_video_view_total_time": 421051
+  },
+  {
    "id": "slp_266_f6_gestora",
    "ig": "18081176858720347",
    "fecha": "2026-11-30T21:20:32+0000",
-   "likes": 2,
+   "likes": 8,
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgYWxOsRx3M/",
    "titulo": "Sin Sánchez: ¿quién manda en el PSOE? 👀\n\nSin Sánchez, ¿quién",
-   "views": 162,
-   "reach": 81,
-   "saved": 0,
+   "views": 1014,
+   "reach": 792,
+   "saved": 1,
    "shares": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 8233,
-   "ig_reels_video_view_total_time": 658667
+   "total_interactions": 9,
+   "ig_reels_avg_watch_time": 17606,
+   "ig_reels_video_view_total_time": 14243948
   },
   {
    "id": "slp_265_f5_feijoo_abascal",
@@ -30,13 +46,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgYT6ZQhg6t/",
    "titulo": "Feijóo vs Abascal ante la dimisión de Sánchez 👀\n\nSánchez dim",
-   "views": 152,
-   "reach": 120,
+   "views": 156,
+   "reach": 124,
    "saved": 0,
    "shares": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 14173,
-   "ig_reels_video_view_total_time": 1715003
+   "ig_reels_avg_watch_time": 14315,
+   "ig_reels_video_view_total_time": 1789487
   },
   {
    "id": "slp_026_barrera_3",
@@ -46,13 +62,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgYGwDKv6xn/",
    "titulo": "326.045 votos y ningún escaño: qué es la barrera del 3 % y s",
-   "views": 120,
-   "reach": 115,
+   "views": 149,
+   "reach": 143,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 4843,
-   "ig_reels_video_view_total_time": 547298
+   "ig_reels_avg_watch_time": 5673,
+   "ig_reels_video_view_total_time": 794289
   },
   {
    "id": "slp_261_f5_feijoo_sanchez",
@@ -62,29 +78,29 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgX_4h_pLl-/",
    "titulo": "Feijóo vs Sánchez: así les ha ido 👀\n\nFeijóo contra Sánchez. ",
-   "views": 150,
-   "reach": 123,
+   "views": 153,
+   "reach": 126,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 10834,
-   "ig_reels_video_view_total_time": 1343475
+   "ig_reels_avg_watch_time": 10638,
+   "ig_reels_video_view_total_time": 1351094
   },
   {
    "id": "slp_260_f3_negociacion",
    "ig": "18086106983357874",
    "fecha": "2026-11-30T16:31:05+0000",
-   "likes": 11,
+   "likes": 13,
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgX1pmQhGbJ/",
    "titulo": "PP y Vox: ¿gobierno juntos? 👀\n\nPP y Vox suman ciento ochenta",
-   "views": 1259,
-   "reach": 1028,
+   "views": 1291,
+   "reach": 1059,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 11,
-   "ig_reels_avg_watch_time": 14022,
-   "ig_reels_video_view_total_time": 14274935
+   "total_interactions": 13,
+   "ig_reels_avg_watch_time": 13957,
+   "ig_reels_video_view_total_time": 14613144
   },
   {
    "id": "slp_259_f5_mapa",
@@ -94,13 +110,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXrSI3PloS/",
    "titulo": "PP vs PSOE: dónde gana cada uno 👀\n\nPP contra PSOE: dónde ha ",
-   "views": 1302,
-   "reach": 1029,
+   "views": 1331,
+   "reach": 1079,
    "saved": 4,
    "shares": 2,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 11613,
-   "ig_reels_video_view_total_time": 12042683
+   "ig_reels_avg_watch_time": 11638,
+   "ig_reels_video_view_total_time": 12557826
   },
   {
    "id": "slp_258_f3_senado",
@@ -110,13 +126,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXg_SoIaWJ/",
    "titulo": "Vox no saca ni un senador 👀\n\nEl dato que casi nadie ha visto",
-   "views": 1509,
-   "reach": 1236,
+   "views": 1526,
+   "reach": 1253,
    "saved": 3,
    "shares": 0,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 14379,
-   "ig_reels_video_view_total_time": 17671922
+   "ig_reels_avg_watch_time": 14325,
+   "ig_reels_video_view_total_time": 17820575
   },
   {
    "id": "slp_022_escanos_provincia",
@@ -138,17 +154,17 @@
    "id": "slp_257_f6_pequenos",
    "ig": "18115685327181127",
    "fecha": "2026-11-30T12:40:34+0000",
-   "likes": 5,
+   "likes": 14,
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXbQ4HP-nN/",
    "titulo": "Los pequeños: quién sube y quién baja 👀\n\nLos partidos pequeñ",
-   "views": 352,
-   "reach": 279,
+   "views": 1401,
+   "reach": 1124,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 5,
-   "ig_reels_avg_watch_time": 9797,
-   "ig_reels_video_view_total_time": 2811850
+   "total_interactions": 16,
+   "ig_reels_avg_watch_time": 10895,
+   "ig_reels_video_view_total_time": 12431851
   },
   {
    "id": "slp_264_f3_y_ahora_psoe",
@@ -158,13 +174,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXYcDlB8Pm/",
    "titulo": "¿Y ahora qué pasa con el PSOE? 👀\n\nSánchez se va. ¿Y ahora qu",
-   "views": 1432,
-   "reach": 1091,
+   "views": 1436,
+   "reach": 1095,
    "saved": 1,
    "shares": 0,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 12914,
-   "ig_reels_video_view_total_time": 14128378
+   "ig_reels_avg_watch_time": 12881,
+   "ig_reels_video_view_total_time": 14143702
   },
   {
    "id": "slp_263_f5_anoche_hoy",
@@ -174,45 +190,45 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXWHHBpEgg/",
    "titulo": "Sánchez anoche vs Sánchez hoy 👀\n\nSánchez anoche contra Sánch",
-   "views": 1654,
-   "reach": 1243,
+   "views": 1662,
+   "reach": 1253,
    "saved": 0,
    "shares": 2,
    "total_interactions": 25,
-   "ig_reels_avg_watch_time": 13213,
-   "ig_reels_video_view_total_time": 16556851
+   "ig_reels_avg_watch_time": 13218,
+   "ig_reels_video_view_total_time": 16642031
   },
   {
    "id": "slp_262_f6_sanchez_dimite",
    "ig": "18118562951037846",
    "fecha": "2026-11-30T11:35:45+0000",
-   "likes": 4,
+   "likes": 9,
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXT2OxBkZK/",
    "titulo": "ÚLTIMA HORA: Sánchez dimite 👀\n\nÚltima hora. Pedro Sánchez di",
-   "views": 327,
-   "reach": 269,
+   "views": 658,
+   "reach": 499,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 11190,
-   "ig_reels_video_view_total_time": 3010298
+   "total_interactions": 9,
+   "ig_reels_avg_watch_time": 13749,
+   "ig_reels_video_view_total_time": 6984594
   },
   {
    "id": "slp_256_f5_vox",
    "ig": "18237885355324836",
    "fecha": "2026-11-30T10:30:33+0000",
-   "likes": 19,
+   "likes": 20,
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXMYrLz1BQ/",
    "titulo": "Vox 2023 vs 2026: de 33 a 52 👀\n\nVox en 2023 contra Vox en 20",
-   "views": 1450,
-   "reach": 1133,
+   "views": 1454,
+   "reach": 1134,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 20,
-   "ig_reels_avg_watch_time": 12682,
-   "ig_reels_video_view_total_time": 14496652
+   "total_interactions": 21,
+   "ig_reels_avg_watch_time": 12696,
+   "ig_reels_video_view_total_time": 14562717
   },
   {
    "id": "?",
@@ -222,13 +238,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXCFeUt-fQ/",
    "titulo": "Resultado definitivo: cambia un escaño 👀\n\nOjo, que de madrug",
-   "views": 1347,
+   "views": 1352,
    "reach": 1136,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 16517,
-   "ig_reels_video_view_total_time": 19242778
+   "ig_reels_avg_watch_time": 16531,
+   "ig_reels_video_view_total_time": 19308756
   },
   {
    "id": "slp_255_f3_definitivo",
@@ -238,13 +254,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXCFWYBj-E/",
    "titulo": "Resultado definitivo: cambia un escaño 👀\n\nOjo, que de madrug",
-   "views": 1434,
-   "reach": 1248,
+   "views": 1438,
+   "reach": 1254,
    "saved": 0,
    "shares": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 18150,
-   "ig_reels_video_view_total_time": 22324580
+   "ig_reels_avg_watch_time": 18112,
+   "ig_reels_video_view_total_time": 22351111
   },
   {
    "id": "slp_246_f3_que_pasa_ahora",
@@ -270,13 +286,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgWOjgJBp9e/",
    "titulo": "Podemos fuera del Congreso y Montero se va 👀\n\nLa noche más d",
-   "views": 167,
-   "reach": 114,
+   "views": 168,
+   "reach": 115,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 12143,
-   "ig_reels_video_view_total_time": 1408645
+   "ig_reels_avg_watch_time": 12068,
+   "ig_reels_video_view_total_time": 1412071
   },
   {
    "id": "slp_248_f6_sondeos_realidad",
@@ -303,7 +319,7 @@
    "url": "https://www.instagram.com/reel/DgWKu7vhJJg/",
    "titulo": "Rufián: «Seríamos extraterrestres si celebramos demasiado» 👀",
    "views": 155,
-   "reach": 116,
+   "reach": 117,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
@@ -366,13 +382,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgWDFpyyOSh/",
    "titulo": "Participación del 79,58 %: +13 puntos 👀\n\nHa votado casi el o",
-   "views": 741,
+   "views": 742,
    "reach": 605,
    "saved": 0,
    "shares": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 9228,
-   "ig_reels_video_view_total_time": 5509380
+   "ig_reels_avg_watch_time": 9214,
+   "ig_reels_video_view_total_time": 5510357
   },
   {
    "id": "slp_252_f6_trump",
@@ -398,13 +414,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgV_MFZuFEH/",
    "titulo": "Abascal: «Misión cumplida, se va» 👀\n\nAbascal sale a hablar t",
-   "views": 2038,
-   "reach": 1430,
+   "views": 2040,
+   "reach": 1433,
    "saved": 0,
    "shares": 0,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 16037,
-   "ig_reels_video_view_total_time": 23174147
+   "ig_reels_avg_watch_time": 16024,
+   "ig_reels_video_view_total_time": 23203249
   },
   {
    "id": "slp_244_f5_2023_2026",
@@ -414,13 +430,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgV9MxzhHZT/",
    "titulo": "2023 vs 2026: así ha cambiado el Congreso 👀\n\n2023 contra 202",
-   "views": 1310,
-   "reach": 1092,
+   "views": 1314,
+   "reach": 1096,
    "saved": 1,
    "shares": 1,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 13341,
-   "ig_reels_video_view_total_time": 14541942
+   "ig_reels_avg_watch_time": 13318,
+   "ig_reels_video_view_total_time": 14557600
   },
   {
    "id": "slp_243_f1_resultado",
@@ -462,13 +478,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgVuuuCucUH/",
    "titulo": "Sondeo 29N vs 2023: Vox +20 👀\n\nAsí cambiaría el Congreso seg",
-   "views": 1273,
+   "views": 1274,
    "reach": 1054,
    "saved": 0,
    "shares": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 12542,
-   "ig_reels_video_view_total_time": 13896674
+   "ig_reels_avg_watch_time": 12532,
+   "ig_reels_video_view_total_time": 13898183
   },
   {
    "id": "slp_241_f1_res1",
@@ -494,13 +510,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgVq1DjM1mD/",
    "titulo": "No te fíes del primer resultado 👀\n\nA las nueve salen los pri",
-   "views": 915,
-   "reach": 750,
+   "views": 916,
+   "reach": 751,
    "saved": 1,
    "shares": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 13476,
-   "ig_reels_video_view_total_time": 10336203
+   "ig_reels_avg_watch_time": 13458,
+   "ig_reels_video_view_total_time": 10336501
   },
   {
    "id": "slp_238_f1_sondeos",
@@ -1589,22 +1605,6 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 6507,
    "ig_reels_video_view_total_time": 1190825
-  },
-  {
-   "id": "slp_174_sanchez_impuesto_banca",
-   "ig": "17899489839416049",
-   "fecha": "2026-11-22T08:00:33+0000",
-   "likes": 2,
-   "comentarios": 0,
-   "url": "https://www.instagram.com/reel/DgCU282FZRd/",
-   "titulo": "La banca, a pagar vivienda 🏠\n\nSánchez anuncia que el impuest",
-   "views": 139,
-   "reach": 127,
-   "saved": 0,
-   "shares": 2,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 5585,
-   "ig_reels_video_view_total_time": 726072
   }
  ]
 }
