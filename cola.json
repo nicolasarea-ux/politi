@@ -3094,9 +3094,9 @@
   },
   {
    "id": "slp_270_f3_gestora",
-   "tipo": "actualidad",
-   "formato": "cine",
-   "estilo": "cine",
+   "tipo": "atemporal",
+   "formato": "f3",
+   "estilo": "fmt",
    "estado": "programado",
    "fecha": "2026-12-02T23:00",
    "fecha_reels": "2026-12-02T23:00",
