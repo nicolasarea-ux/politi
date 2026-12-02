@@ -13,7 +13,7 @@
  },
  "caption": "Puigdemont pide al PSOE dejar gobernar a Feijóo 👀\n\nPuigdemont le pide al PSOE que deje gobernar a Feijóo. ¿Para qué? Para que Vox no entre en el Gobierno. Lo ha dicho en una entrevista en El País. Según él, si el PSOE quería parar a la ultraderecha, ahora puede demostrar que iba de verdad. Pero de Feijóo dice: no conozco al señor Feijóo, no me fío de él. Las cuentas: el PP tiene ciento treinta y dos escaños. Con el PSOE absteniéndose, en la segunda votación le bastaría con más síes que noes. El PSOE, de momento, lo descarta. ¿Debería abstenerse el PSOE? Comenta sí o no.\n\nFuente: El País (entrevista, 2-12-2026), vía El Español, Crónica Global, Público y The Objective; Constitución, art. 99\n#elecciones #29N #espana #politica #PSOE #Puigdemont #investidura",
  "portada": {
-  "titulo": "Puigdemont al PSOE: *abstenerse*",
+  "titulo": "Puigdemont: *abstención*",
   "who": [
    "puigdemont",
    "feijoo"
@@ -28,31 +28,21 @@
      "text": "Puigdemont le pide al PSOE que deje gobernar a Feijóo. ¿Para qué?",
      "show": [
       {
-       "tx": "PUIGDEMONT AL PSOE",
+       "tx": "¿ABSTENCIÓN?",
        "x": 50,
        "y": 16,
-       "fs": 80,
-       "rot": -2,
+       "fs": 110,
        "k": "tape",
        "at": 0
       },
       {
        "who": "puigdemont",
-       "label": "CARLES PUIGDEMONT",
+       "label": "PUIGDEMONT",
        "x": 50,
-       "y": 36,
-       "w": 460,
+       "y": 42,
+       "w": 440,
        "k": "por",
        "at": 0
-      },
-      {
-       "tx": "PIDE ABSTENCIÓN",
-       "x": 50,
-       "y": 53,
-       "fs": 90,
-       "rot": 2,
-       "at": 6,
-       "k": "tape"
       }
      ],
      "hide": []
@@ -61,31 +51,21 @@
      "text": "Para que Vox no entre en el Gobierno. Lo ha dicho en una entrevista en El País.",
      "show": [
       {
-       "tx": "OBJETIVO: VOX FUERA",
+       "tx": "VOX, FUERA",
        "x": 50,
        "y": 16,
-       "fs": 80,
-       "rot": -2,
+       "fs": 110,
        "k": "tape",
        "at": 0
       },
       {
        "who": "abascal",
-       "label": "SANTIAGO ABASCAL",
+       "label": "VOX",
        "x": 50,
-       "y": 36,
-       "w": 420,
+       "y": 42,
+       "w": 440,
        "k": "por",
        "at": 0
-      },
-      {
-       "tx": "ENTREVISTA EN EL PAÍS",
-       "x": 50,
-       "y": 53,
-       "fs": 70,
-       "rot": 2,
-       "at": 10,
-       "k": "tape"
       }
      ],
      "hide": []
@@ -94,22 +74,21 @@
      "text": "Según él, si el PSOE quería parar a la ultraderecha, ahora puede demostrar que iba de verdad.",
      "show": [
       {
-       "who": "puigdemont",
-       "label": "PUIGDEMONT",
+       "tx": "«IBA DE VERDAD»",
        "x": 50,
-       "y": 32,
-       "w": 400,
-       "k": "por",
+       "y": 16,
+       "fs": 100,
+       "k": "tape",
        "at": 0
       },
       {
-       "tx": "«IBA DE VERDAD»",
+       "who": "puigdemont",
+       "label": "PUIGDEMONT EN EL PAÍS",
        "x": 50,
-       "y": 52,
-       "fs": 100,
-       "rot": -2,
-       "at": 12,
-       "k": "tape"
+       "y": 42,
+       "w": 440,
+       "k": "por",
+       "at": 0
       }
      ],
      "hide": []
@@ -118,22 +97,21 @@
      "text": "Pero de Feijóo dice: no conozco al señor Feijóo, no me fío de él.",
      "show": [
       {
-       "who": "feijoo",
-       "label": "ALBERTO NÚÑEZ FEIJÓO",
+       "tx": "«NO ME FÍO DE ÉL»",
        "x": 50,
-       "y": 32,
-       "w": 420,
-       "k": "por",
+       "y": 16,
+       "fs": 92,
+       "k": "tape",
        "at": 0
       },
       {
-       "tx": "«NO ME FÍO DE ÉL»",
+       "who": "feijoo",
+       "label": "FEIJÓO",
        "x": 50,
-       "y": 52,
-       "fs": 95,
-       "rot": 2,
-       "at": 5,
-       "k": "tape"
+       "y": 42,
+       "w": 440,
+       "k": "por",
+       "at": 0
       }
      ],
      "hide": []
@@ -142,24 +120,32 @@
      "text": "Las cuentas: el PP tiene ciento treinta y dos escaños. Con el PSOE absteniéndose, en la segunda votación le bastaría con más síes que noes.",
      "show": [
       {
-       "tx": "132",
-       "sub": "ESCAÑOS DEL PP",
+       "tx": "PP: 132",
        "x": 50,
-       "y": 32,
-       "w": 560,
-       "h": 240,
-       "fs": 150,
-       "k": "stat",
+       "y": 16,
+       "fs": 120,
+       "k": "tape",
        "at": 0
       },
       {
-       "tx": "2.ª VOTACIÓN: MÁS SÍES QUE NOES",
+       "tx": "SI EL PSOE SE ABSTIENE",
+       "x": 50,
+       "y": 38,
+       "w": 860,
+       "h": 170,
+       "fs": 66,
+       "at": 10,
+       "k": "stat"
+      },
+      {
+       "tx": "BASTAN MÁS SÍES QUE NOES",
        "x": 50,
        "y": 52,
-       "fs": 60,
-       "rot": -2,
-       "at": 10,
-       "k": "tape"
+       "w": 860,
+       "h": 170,
+       "fs": 64,
+       "at": 17,
+       "k": "stat"
       }
      ],
      "hide": []
@@ -171,19 +157,17 @@
        "tx": "RESPUESTA DEL PSOE",
        "x": 50,
        "y": 16,
-       "fs": 80,
-       "rot": 2,
+       "fs": 90,
        "k": "tape",
        "at": 0
       },
       {
-       "tx": "DESCARTADO",
-       "sub": "DE MOMENTO",
+       "tx": "LO DESCARTA",
        "x": 50,
        "y": 40,
-       "w": 820,
-       "h": 260,
-       "fs": 120,
+       "w": 860,
+       "h": 220,
+       "fs": 100,
        "k": "stat",
        "at": 0
       }
@@ -194,14 +178,27 @@
      "text": "¿Debería abstenerse el PSOE? Comenta sí o no.",
      "show": [
       {
-       "tx": "¿ABSTENCIÓN?",
-       "sub": "SÍ O NO",
+       "tx": "¿SÍ O NO?",
        "x": 50,
-       "y": 40,
-       "w": 820,
-       "h": 260,
+       "y": 16,
        "fs": 120,
-       "k": "stat",
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "puigdemont",
+       "x": 30,
+       "y": 40,
+       "w": 340,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 70,
+       "y": 40,
+       "w": 340,
+       "k": "por",
        "at": 0
       }
      ],
