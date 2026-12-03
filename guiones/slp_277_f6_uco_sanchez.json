@@ -1,0 +1,221 @@
+{
+ "id": "slp_277_f6_uco_sanchez",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "EFE vía Infobae, The Objective, Mundiario y Telecinco (2 y 3-12-2026); Constitución, art. 102"
+ },
+ "caption": "El informe de la UCO sobre Sánchez, en 40 segundos 👀\n\nLa UCO pide investigar a Pedro Sánchez. ¿Qué dice el informe? Habla de indicios de un papel relevante y de responsabilidad en la trama del caso Leire. El informe lo tiene el juez Santiago Pedraz, de la Audiencia Nacional. Sánchez responde en un comunicado: las valoraciones son absolutamente falsas. Y añade: yo no me he reunido nunca con las personas que se refieren en ese informe. Ahora el juez decide: investigarle, no hacerlo o esperar. Y como está aforado, lo tendría que investigar el Supremo. De momento no está imputado. ¿Debería investigarle el juez? Comenta sí o no.\n\nFuente: EFE vía Infobae, The Objective, Mundiario y Telecinco (2 y 3-12-2026); Constitución, art. 102\n#elecciones #29N #espana #politica #Sanchez #UCO #casoLeire",
+ "portada": {
+  "titulo": "La UCO y *Sánchez*",
+  "who": [
+   "sanchez"
+  ],
+  "sello": "ÚLTIMA HORA"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "La UCO pide investigar a Pedro Sánchez. ¿Qué dice el informe?",
+     "show": [
+      {
+       "tx": "¿INVESTIGAR A SÁNCHEZ?",
+       "x": 50,
+       "y": 16,
+       "fs": 92,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "PEDRO SÁNCHEZ",
+       "x": 50,
+       "y": 42,
+       "w": 460,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Habla de indicios de un papel relevante y de responsabilidad en la trama del caso Leire.",
+     "show": [
+      {
+       "tx": "«PAPEL RELEVANTE»",
+       "x": 50,
+       "y": 16,
+       "fs": 100,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "CASO LEIRE",
+       "sub": "INFORME DE LA UCO",
+       "x": 50,
+       "y": 40,
+       "w": 820,
+       "h": 240,
+       "fs": 120,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El informe lo tiene el juez Santiago Pedraz, de la Audiencia Nacional.",
+     "show": [
+      {
+       "tx": "AUDIENCIA NACIONAL",
+       "x": 50,
+       "y": 16,
+       "fs": 96,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "JUEZ PEDRAZ",
+       "sub": "TIENE EL INFORME",
+       "x": 50,
+       "y": 40,
+       "w": 820,
+       "h": 240,
+       "fs": 120,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Sánchez responde en un comunicado: las valoraciones son absolutamente falsas.",
+     "show": [
+      {
+       "tx": "«ABSOLUTAMENTE FALSAS»",
+       "x": 50,
+       "y": 16,
+       "fs": 84,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "COMUNICADO DE SÁNCHEZ",
+       "x": 50,
+       "y": 42,
+       "w": 460,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y añade: yo no me he reunido nunca con las personas que se refieren en ese informe.",
+     "show": [
+      {
+       "tx": "«NO ME HE REUNIDO NUNCA»",
+       "x": 50,
+       "y": 16,
+       "fs": 80,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "label": "2-12-2026",
+       "x": 50,
+       "y": 42,
+       "w": 460,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Ahora el juez decide: investigarle, no hacerlo o esperar. Y como está aforado, lo tendría que investigar el Supremo.",
+     "show": [
+      {
+       "tx": "¿Y AHORA?",
+       "x": 50,
+       "y": 16,
+       "fs": 120,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "title": "EL JUEZ PUEDE",
+       "lines": [
+        {
+         "a": "1",
+         "b": "INVESTIGARLE"
+        },
+        {
+         "a": "2",
+         "b": "NO HACERLO"
+        },
+        {
+         "a": "3",
+         "b": "ESPERAR",
+         "hl": 1
+        }
+       ],
+       "x": 50,
+       "y": 40,
+       "k": "card",
+       "at": 0
+      },
+      {
+       "tx": "AFORADO: SUPREMO",
+       "x": 50,
+       "y": 54,
+       "w": 820,
+       "h": 150,
+       "fs": 70,
+       "at": 10,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "De momento no está imputado. ¿Debería investigarle el juez? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿SÍ O NO?",
+       "x": 50,
+       "y": 16,
+       "fs": 120,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "NO IMPUTADO",
+       "sub": "DE MOMENTO",
+       "x": 50,
+       "y": 40,
+       "w": 820,
+       "h": 240,
+       "fs": 110,
+       "k": "stat",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-03T13:00:00+01:00",
+ "estilo": "f6"
+}
