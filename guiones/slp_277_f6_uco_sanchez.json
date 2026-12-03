@@ -11,9 +11,10 @@
   "tag": "",
   "source": "EFE vía Infobae, The Objective, Mundiario y Telecinco (2 y 3-12-2026); Constitución, art. 102"
  },
- "caption": "El informe de la UCO sobre Sánchez, en 40 segundos 👀\n\nLa UCO pide investigar a Pedro Sánchez. ¿Qué dice el informe? Habla de indicios de un papel relevante y de responsabilidad en la trama del caso Leire. El informe lo tiene el juez Santiago Pedraz, de la Audiencia Nacional. Sánchez responde en un comunicado: las valoraciones son absolutamente falsas. Y añade: yo no me he reunido nunca con las personas que se refieren en ese informe. Ahora el juez decide: investigarle, no hacerlo o esperar. Y como está aforado, lo tendría que investigar el Supremo. De momento no está imputado. ¿Debería investigarle el juez? Comenta sí o no.\n\nFuente: EFE vía Infobae, The Objective, Mundiario y Telecinco (2 y 3-12-2026); Constitución, art. 102\n#elecciones #29N #espana #politica #Sanchez #UCO #casoLeire",
+ "caption": "El informe de la UCO sobre Sánchez, en 30 segundos 👀\n\nLa UCO pide investigar a Pedro Sánchez. ¿Qué dice el informe? Habla de indicios de un papel relevante y de responsabilidad en la trama del caso Leire. El informe lo tiene el juez Santiago Pedraz, de la Audiencia Nacional. Sánchez responde en un comunicado: las valoraciones son absolutamente falsas. Y añade: yo no me he reunido nunca con las personas que se refieren en ese informe. Ahora el juez decide: investigarle, no hacerlo o esperar. Y como está aforado, lo tendría que investigar el Supremo. De momento no está imputado. ¿Debería investigarle el juez? Comenta sí o no.\n\nFuente: EFE vía Infobae, The Objective, Mundiario y Telecinco (2 y 3-12-2026); Constitución, art. 102\n#elecciones #29N #espana #politica #Sanchez #UCO #casoLeire",
  "portada": {
-  "titulo": "La UCO y *Sánchez*",
+  "fs": 118,
+  "titulo": "*Informe UCO* sobre Sánchez",
   "who": [
    "sanchez"
   ],
@@ -87,9 +88,9 @@
        "sub": "TIENE EL INFORME",
        "x": 50,
        "y": 40,
-       "w": 820,
+       "w": 900,
        "h": 240,
-       "fs": 120,
+       "fs": 92,
        "k": "stat",
        "at": 0
       }
@@ -204,9 +205,9 @@
        "sub": "DE MOMENTO",
        "x": 50,
        "y": 40,
-       "w": 820,
+       "w": 900,
        "h": 240,
-       "fs": 110,
+       "fs": 88,
        "k": "stat",
        "at": 0
       }
