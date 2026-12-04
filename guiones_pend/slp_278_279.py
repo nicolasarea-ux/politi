@@ -16,7 +16,7 @@ T.append(fmt('slp_279_f6_vox_programa','f6',[
  ("Lo llama su «programa de mínimos».",[E('tape',tx='«PROGRAMA DE MÍNIMOS»',x=50,y=30,fs=78,rot=2),E('por',who='abascal',label='VOX',x=50,y=46,w=360)]),
  ("¿Y el orden? Su secretario general, Ignacio Garriga: «Primero, el programa, después el Gobierno».",[E('tape',tx='«PRIMERO, EL PROGRAMA»',x=50,y=24,fs=78,rot=-2),E('tape',tx='«DESPUÉS EL GOBIERNO»',x=50,y=44,fs=78,rot=2,at=10)]),
  ("Feijóo y Abascal ya se reunieron el miércoles. Su comunicado: «Sin cláusulas ocultas, sin medias verdades».",[E('por',who='feijoo',label='PP',x=30,y=36,w=360),E('por',who='abascal',label='VOX',x=70,y=36,w=360),E('tape',tx='«SIN CLÁUSULAS OCULTAS»',x=50,y=54,fs=70,rot=-2,at=8)]),
- ("¿Debe entrar Vox en el Gobierno de Feijóo? Comenta sí o no.",[E('tape',tx='¿VOX EN EL GOBIERNO?',x=50,y=20,fs=80,rot=2),E('por',who='abascal',label='VOX',x=50,y=42,w=460)]),
+ ("¿Debe entrar Vox en el Gobierno de Feijóo? Comenta sí o no.",[E('tape',tx='¿VOX EN EL GOBIERNO?',x=50,y=15,fs=66,rot=2),E('por',who='abascal',label='VOX',x=50,y=44,w=400)]),
 ],'2026-12-05T13:00:00+01:00','Las condiciones de Vox','Fuente: elDiario.es (30-11-2026), La Nación y Examedia (3-12-2026)','#vox #abascal #feijoo #pactos #politica',
  portada={'titulo':'Lo que *Vox* pide a Feijóo','who':['abascal'],'sello':'PACTO PP-VOX'}))
 import json;json.dump(T,open('/tmp/s/textos.json','w'),ensure_ascii=False)
