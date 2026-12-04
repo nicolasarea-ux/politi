@@ -2097,8 +2097,9 @@
   {
    "id": "slp_278_f3_fecha_investidura",
    "fecha": "2026-12-04T20:00",
-   "estado": "pendiente",
-   "copy": "Fecha para la investidura 👀\n\nYa hay fecha en el horizonte para la investidura de Feijóo. La ha puesto Pedro Rollán, presidente del Senado, este jueves en Onda Madrid. Sus palabras: «Yo confío que entre el quince-veinte de enero podamos estar en el Congreso de los Diputados». Y él mismo lo admite: «Sé que es un timing muy ambicioso». Primero, el veintitrés de diciembre se constituyen las Cortes. Después, consultas del Rey. Su frase final: «No hay ni un minuto que perder». ¿Llegará Feijóo a mediados de enero? Comenta sí o no.\n\nFuente: Fuente: Catalunya Press / Onda Madrid (3-12-2026); Real Decreto 806/2026\n#elecciones #29N #espana #politica #feijoo #investidura #senado #rollan #politica"
+   "estado": "saltado",
+   "copy": "Fecha para la investidura 👀\n\nYa hay fecha en el horizonte para la investidura de Feijóo. La ha puesto Pedro Rollán, presidente del Senado, este jueves en Onda Madrid. Sus palabras: «Yo confío que entre el quince-veinte de enero podamos estar en el Congreso de los Diputados». Y él mismo lo admite: «Sé que es un timing muy ambicioso». Primero, el veintitrés de diciembre se constituyen las Cortes. Después, consultas del Rey. Su frase final: «No hay ni un minuto que perder». ¿Llegará Feijóo a mediados de enero? Comenta sí o no.\n\nFuente: Fuente: Catalunya Press / Onda Madrid (3-12-2026); Real Decreto 806/2026\n#elecciones #29N #espana #politica #feijoo #investidura #senado #rollan #politica",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "slp_279_f6_vox_programa",
