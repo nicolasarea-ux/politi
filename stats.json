@@ -2,10 +2,26 @@
  "cuenta": {
   "username": "politizatehoy",
   "followers_count": 54,
-  "media_count": 262,
+  "media_count": 263,
   "id": "29046307255021601"
  },
  "reels": [
+  {
+   "id": "slp_277_f6_uco_sanchez",
+   "ig": "17924168319529964",
+   "fecha": "2026-12-03T12:00:47+0000",
+   "likes": 2,
+   "comentarios": 0,
+   "url": "https://www.instagram.com/reel/DgfFEa2BCc7/",
+   "titulo": "El informe de la UCO sobre Sánchez, en 30 segundos 👀\n\nLa UCO",
+   "views": 140,
+   "reach": 128,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 7559,
+   "ig_reels_video_view_total_time": 952434
+  },
   {
    "id": "slp_276_f6_puigdemont_psoe",
    "ig": "18116209526251451",
@@ -19,8 +35,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 12799,
-   "ig_reels_video_view_total_time": 1484736
+   "ig_reels_avg_watch_time": 12701,
+   "ig_reels_video_view_total_time": 1486130
   },
   {
    "id": "slp_267_f3_cuando_gobierno",
@@ -46,13 +62,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgZgETHhg29/",
    "titulo": "El resultado de anoche aún no es el oficial: quién cuenta tu",
-   "views": 119,
-   "reach": 117,
+   "views": 120,
+   "reach": 118,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3842,
-   "ig_reels_video_view_total_time": 426518
+   "ig_reels_avg_watch_time": 3827,
+   "ig_reels_video_view_total_time": 428714
   },
   {
    "id": "slp_266_f6_gestora",
@@ -62,13 +78,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgYWxOsRx3M/",
    "titulo": "Sin Sánchez: ¿quién manda en el PSOE? 👀\n\nSin Sánchez, ¿quién",
-   "views": 1191,
-   "reach": 948,
+   "views": 1194,
+   "reach": 950,
    "saved": 1,
    "shares": 0,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 16515,
-   "ig_reels_video_view_total_time": 16086214
+   "ig_reels_avg_watch_time": 16490,
+   "ig_reels_video_view_total_time": 16095106
   },
   {
    "id": "slp_265_f5_feijoo_abascal",
@@ -126,13 +142,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgX1pmQhGbJ/",
    "titulo": "PP y Vox: ¿gobierno juntos? 👀\n\nPP y Vox suman ciento ochenta",
-   "views": 1297,
-   "reach": 1064,
+   "views": 1299,
+   "reach": 1066,
    "saved": 0,
    "shares": 0,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 13912,
-   "ig_reels_video_view_total_time": 14650307
+   "ig_reels_avg_watch_time": 13892,
+   "ig_reels_video_view_total_time": 14656310
   },
   {
    "id": "slp_259_f5_mapa",
@@ -142,13 +158,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXrSI3PloS/",
    "titulo": "PP vs PSOE: dónde gana cada uno 👀\n\nPP contra PSOE: dónde ha ",
-   "views": 1341,
-   "reach": 1086,
+   "views": 1344,
+   "reach": 1088,
    "saved": 4,
    "shares": 2,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 11598,
-   "ig_reels_video_view_total_time": 12619703
+   "ig_reels_avg_watch_time": 11571,
+   "ig_reels_video_view_total_time": 12624686
   },
   {
    "id": "slp_258_f3_senado",
@@ -174,13 +190,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXdj-BiaQf/",
    "titulo": "Soria elige 2 diputados y Madrid 38: por qué tu voto no pesa",
-   "views": 122,
-   "reach": 118,
+   "views": 123,
+   "reach": 119,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4320,
-   "ig_reels_video_view_total_time": 509771
+   "ig_reels_avg_watch_time": 4291,
+   "ig_reels_video_view_total_time": 510722
   },
   {
    "id": "slp_257_f6_pequenos",
@@ -190,13 +206,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXbQ4HP-nN/",
    "titulo": "Los pequeños: quién sube y quién baja 👀\n\nLos partidos pequeñ",
-   "views": 1416,
-   "reach": 1133,
+   "views": 1417,
+   "reach": 1134,
    "saved": 0,
    "shares": 0,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 10878,
-   "ig_reels_video_view_total_time": 12509869
+   "ig_reels_avg_watch_time": 10870,
+   "ig_reels_video_view_total_time": 12511553
   },
   {
    "id": "slp_264_f3_y_ahora_psoe",
@@ -238,13 +254,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXT2OxBkZK/",
    "titulo": "ÚLTIMA HORA: Sánchez dimite 👀\n\nÚltima hora. Pedro Sánchez di",
-   "views": 677,
-   "reach": 518,
+   "views": 679,
+   "reach": 520,
    "saved": 0,
    "shares": 0,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 13788,
-   "ig_reels_video_view_total_time": 7307648
+   "ig_reels_avg_watch_time": 13824,
+   "ig_reels_video_view_total_time": 7340865
   },
   {
    "id": "slp_256_f5_vox",
@@ -254,13 +270,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXMYrLz1BQ/",
    "titulo": "Vox 2023 vs 2026: de 33 a 52 👀\n\nVox en 2023 contra Vox en 20",
-   "views": 1455,
+   "views": 1456,
    "reach": 1134,
    "saved": 1,
    "shares": 0,
    "total_interactions": 21,
-   "ig_reels_avg_watch_time": 12687,
-   "ig_reels_video_view_total_time": 14565505
+   "ig_reels_avg_watch_time": 12682,
+   "ig_reels_video_view_total_time": 14571672
   },
   {
    "id": "?",
@@ -286,13 +302,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXCFWYBj-E/",
    "titulo": "Resultado definitivo: cambia un escaño 👀\n\nOjo, que de madrug",
-   "views": 1439,
-   "reach": 1257,
+   "views": 1440,
+   "reach": 1258,
    "saved": 0,
    "shares": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 18111,
-   "ig_reels_video_view_total_time": 22367104
+   "ig_reels_avg_watch_time": 18098,
+   "ig_reels_video_view_total_time": 22369562
   },
   {
    "id": "slp_246_f3_que_pasa_ahora",
@@ -350,13 +366,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgWKu7vhJJg/",
    "titulo": "Rufián: «Seríamos extraterrestres si celebramos demasiado» 👀",
-   "views": 156,
-   "reach": 117,
+   "views": 157,
+   "reach": 118,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 11482,
-   "ig_reels_video_view_total_time": 1366363
+   "ig_reels_avg_watch_time": 11551,
+   "ig_reels_video_view_total_time": 1386131
   },
   {
    "id": "slp_247_f4_ganadores",
@@ -382,13 +398,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgWG55Zxga6/",
    "titulo": "Feijóo: «Hemos conseguido derribar el muro» 👀\n\nFeijóo sale a",
-   "views": 133,
-   "reach": 113,
+   "views": 134,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 14254,
-   "ig_reels_video_view_total_time": 1625036
+   "ig_reels_avg_watch_time": 14201,
+   "ig_reels_video_view_total_time": 1633177
   },
   {
    "id": "slp_250_f1_sanchez",
@@ -398,13 +414,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgWE_oURtIk/",
    "titulo": "Sánchez: «Volveremos a gobernar antes de lo que creen» 👀\n\nEn",
-   "views": 151,
-   "reach": 110,
+   "views": 152,
+   "reach": 111,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 55599,
-   "ig_reels_video_view_total_time": 6171541
+   "ig_reels_avg_watch_time": 55320,
+   "ig_reels_video_view_total_time": 6195913
   },
   {
    "id": "slp_245_f2_participacion_final",
@@ -430,13 +446,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgWBHNrRAiy/",
    "titulo": "Trump sobre Sánchez: «Se merece perder» 👀\n\nTrump ya ha reacc",
-   "views": 125,
-   "reach": 115,
+   "views": 126,
+   "reach": 116,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 7671,
-   "ig_reels_video_view_total_time": 905276
+   "ig_reels_avg_watch_time": 7617,
+   "ig_reels_video_view_total_time": 906469
   },
   {
    "id": "slp_249_f6_abascal",
@@ -446,13 +462,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgV_MFZuFEH/",
    "titulo": "Abascal: «Misión cumplida, se va» 👀\n\nAbascal sale a hablar t",
-   "views": 2042,
-   "reach": 1435,
+   "views": 2043,
+   "reach": 1436,
    "saved": 0,
    "shares": 0,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 16007,
-   "ig_reels_video_view_total_time": 23210668
+   "ig_reels_avg_watch_time": 15999,
+   "ig_reels_video_view_total_time": 23215270
   },
   {
    "id": "slp_244_f5_2023_2026",
@@ -622,13 +638,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgVGfTGznfb/",
    "titulo": "1977 vs 2026: así se votaba 👀\n\nLas primeras elecciones contr",
-   "views": 254,
-   "reach": 217,
+   "views": 255,
+   "reach": 219,
    "saved": 1,
    "shares": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 14108,
-   "ig_reels_video_view_total_time": 3089681
+   "ig_reels_avg_watch_time": 14185,
+   "ig_reels_video_view_total_time": 3120871
   },
   {
    "id": "slp_233_f1_participacion14",
@@ -638,13 +654,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgU-ignSF3e/",
    "titulo": "La participación sube: 45,66 % a las 14:00 👀\n\nPrimer dato de",
-   "views": 2225,
+   "views": 2227,
    "reach": 1880,
    "saved": 1,
    "shares": 0,
    "total_interactions": 18,
-   "ig_reels_avg_watch_time": 14716,
-   "ig_reels_video_view_total_time": 27608910
+   "ig_reels_avg_watch_time": 14709,
+   "ig_reels_video_view_total_time": 27609614
   },
   {
    "id": "slp_232_f3_senado",
@@ -718,13 +734,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgPw9GZt904/",
    "titulo": "Feijóo y Abascal sacaron el informe PISA en el debate. ¿Tení",
-   "views": 157,
-   "reach": 123,
+   "views": 158,
+   "reach": 124,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 9200,
-   "ig_reels_video_view_total_time": 1113248
+   "ig_reels_avg_watch_time": 9140,
+   "ig_reels_video_view_total_time": 1115128
   },
   {
    "id": "?",
@@ -798,13 +814,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgPeDwDqBgz/",
    "titulo": "Sánchez dio dos datos de pensiones en el debate. Uno cuadra ",
-   "views": 137,
-   "reach": 120,
+   "views": 138,
+   "reach": 121,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6346,
-   "ig_reels_video_view_total_time": 761532
+   "ig_reels_avg_watch_time": 6316,
+   "ig_reels_video_view_total_time": 764329
   },
   {
    "id": "?",
@@ -910,13 +926,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgPGCMthoSQ/",
    "titulo": "Feijóo dio dos cifras de vivienda en el debate. Las hemos co",
-   "views": 141,
-   "reach": 121,
+   "views": 142,
+   "reach": 122,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 12059,
-   "ig_reels_video_view_total_time": 1471256
+   "ig_reels_avg_watch_time": 11980,
+   "ig_reels_video_view_total_time": 1473627
   },
   {
    "id": "?",
@@ -926,13 +942,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgPCl2XBN4V/",
    "titulo": "Ayuso no estaba en el debate, pero salió varias veces. Y ell",
-   "views": 142,
-   "reach": 126,
+   "views": 143,
+   "reach": 127,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 9210,
-   "ig_reels_video_view_total_time": 1151264
+   "ig_reels_avg_watch_time": 9147,
+   "ig_reels_video_view_total_time": 1152645
   },
   {
    "id": "?",
@@ -1022,13 +1038,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgNsxIYha6L/",
    "titulo": "¿Con Franco se vivía mejor? Solo datos 👀\n\n¿Con Franco se viv",
-   "views": 735,
-   "reach": 631,
+   "views": 736,
+   "reach": 632,
    "saved": 4,
    "shares": 0,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 20295,
-   "ig_reels_video_view_total_time": 12867208
+   "ig_reels_avg_watch_time": 20266,
+   "ig_reels_video_view_total_time": 12869152
   },
   {
    "id": "slp_208_f4_pp_vox",
@@ -1086,13 +1102,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgNDgT5vg9F/",
    "titulo": "Puigdemont vuelve tras nueve años 👀\n\nPuigdemont vuelve a Esp",
-   "views": 134,
-   "reach": 124,
+   "views": 135,
+   "reach": 125,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 10317,
-   "ig_reels_video_view_total_time": 1310296
+   "ig_reels_avg_watch_time": 10256,
+   "ig_reels_video_view_total_time": 1312815
   },
   {
    "id": "slp_204_f1_vivienda",
@@ -1358,13 +1374,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgIVdyCDKFH/",
    "titulo": "Expediente por preguntar 👀\n\n«No voy a renunciar a mis pregun",
-   "views": 137,
-   "reach": 128,
+   "views": 138,
+   "reach": 129,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 9830,
-   "ig_reels_video_view_total_time": 1248462
+   "ig_reels_avg_watch_time": 10042,
+   "ig_reels_video_view_total_time": 1285489
   },
   {
    "id": "slp_025_donde_voto",
@@ -1422,13 +1438,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgHQt1mjNbP/",
    "titulo": "«Llegué agotado» 👀\n\nJordi Wild dice que, si hubiera entrevis",
-   "views": 1377,
-   "reach": 1223,
+   "views": 1378,
+   "reach": 1224,
    "saved": 0,
    "shares": 1,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 15065,
-   "ig_reels_video_view_total_time": 18304895
+   "ig_reels_avg_watch_time": 15057,
+   "ig_reels_video_view_total_time": 18310069
   },
   {
    "id": "slp_191_wild_feijoo",
@@ -1438,13 +1454,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgHQtyLDgqd/",
    "titulo": "«Llegué agotado» 👀\n\nJordi Wild dice que, si hubiera entrevis",
-   "views": 1390,
+   "views": 1392,
    "reach": 1194,
    "saved": 1,
    "shares": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 17255,
-   "ig_reels_video_view_total_time": 20948584
+   "ig_reels_avg_watch_time": 17265,
+   "ig_reels_video_view_total_time": 20977468
   },
   {
    "id": "slp_190_wild_sanchez",
@@ -1486,13 +1502,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgGm4zliNtG/",
    "titulo": "«Asolados por la corrupción» 👀\n\nHa entrevistado a Sánchez, F",
-   "views": 897,
-   "reach": 786,
+   "views": 898,
+   "reach": 787,
    "saved": 0,
    "shares": 0,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 16867,
-   "ig_reels_video_view_total_time": 13140065
+   "ig_reels_avg_watch_time": 16886,
+   "ig_reels_video_view_total_time": 13171857
   },
   {
    "id": "slp_188_wild_vox_derechos",
@@ -1589,22 +1605,6 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 6153,
    "ig_reels_video_view_total_time": 775292
-  },
-  {
-   "id": "slp_174_si_fueran_manana",
-   "ig": "17919904749472301",
-   "fecha": "2026-11-23T08:00:32+0000",
-   "likes": 25,
-   "comentarios": 0,
-   "url": "https://www.instagram.com/reel/DgE5p3PkUH1/",
-   "titulo": "¿Y si las elecciones fueran mañana? 👀\n\n¿Qué pasaría si las e",
-   "views": 1276,
-   "reach": 1076,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 26,
-   "ig_reels_avg_watch_time": 17954,
-   "ig_reels_video_view_total_time": 19139531
   }
  ]
 }
