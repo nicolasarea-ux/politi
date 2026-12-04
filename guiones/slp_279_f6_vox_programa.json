@@ -1,0 +1,184 @@
+{
+ "id": "slp_279_f6_vox_programa",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Fuente: elDiario.es (30-11-2026), La Nación y Examedia (3-12-2026)"
+ },
+ "caption": "Las condiciones de Vox 👀\n\nVox ya ha dicho qué quiere antes de dar su voto a Feijóo. Abascal lo resumió así: «Prioridad nacional, desregulación de la economía, remigración y rebajas fiscales». Lo llama su «programa de mínimos». ¿Y el orden? Su secretario general, Ignacio Garriga: «Primero, el programa, después el Gobierno». Feijóo y Abascal ya se reunieron el miércoles. Su comunicado: «Sin cláusulas ocultas, sin medias verdades». ¿Debe entrar Vox en el Gobierno de Feijóo? Comenta sí o no.\n\nFuente: Fuente: elDiario.es (30-11-2026), La Nación y Examedia (3-12-2026)\n#elecciones #29N #espana #politica #vox #abascal #feijoo #pactos #politica",
+ "portada": {
+  "titulo": "Lo que *Vox* pide a Feijóo",
+  "who": [
+   "abascal"
+  ],
+  "sello": "PACTO PP-VOX"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Vox ya ha dicho qué quiere antes de dar su voto a Feijóo.",
+     "show": [
+      {
+       "tx": "LO QUE PIDE VOX",
+       "x": 50,
+       "y": 16,
+       "fs": 80,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 38,
+       "w": 480,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Abascal lo resumió así: «Prioridad nacional, desregulación de la economía, remigración y rebajas fiscales».",
+     "show": [
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 34,
+       "w": 420,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«PRIORIDAD NACIONAL»",
+       "x": 50,
+       "y": 52,
+       "fs": 72,
+       "rot": -2,
+       "at": 3,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Lo llama su «programa de mínimos».",
+     "show": [
+      {
+       "tx": "«PROGRAMA DE MÍNIMOS»",
+       "x": 50,
+       "y": 30,
+       "fs": 78,
+       "rot": 2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 46,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Y el orden? Su secretario general, Ignacio Garriga: «Primero, el programa, después el Gobierno».",
+     "show": [
+      {
+       "tx": "«PRIMERO, EL PROGRAMA»",
+       "x": 50,
+       "y": 24,
+       "fs": 78,
+       "rot": -2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "tx": "«DESPUÉS EL GOBIERNO»",
+       "x": 50,
+       "y": 44,
+       "fs": 78,
+       "rot": 2,
+       "at": 10,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Feijóo y Abascal ya se reunieron el miércoles. Su comunicado: «Sin cláusulas ocultas, sin medias verdades».",
+     "show": [
+      {
+       "who": "feijoo",
+       "label": "PP",
+       "x": 30,
+       "y": 36,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 70,
+       "y": 36,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«SIN CLÁUSULAS OCULTAS»",
+       "x": 50,
+       "y": 54,
+       "fs": 70,
+       "rot": -2,
+       "at": 8,
+       "k": "tape"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Debe entrar Vox en el Gobierno de Feijóo? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿VOX EN EL GOBIERNO?",
+       "x": 50,
+       "y": 20,
+       "fs": 80,
+       "rot": 2,
+       "k": "tape",
+       "at": 0
+      },
+      {
+       "who": "abascal",
+       "label": "VOX",
+       "x": 50,
+       "y": 42,
+       "w": 460,
+       "k": "por",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-05T13:00:00+01:00",
+ "estilo": "f6"
+}
