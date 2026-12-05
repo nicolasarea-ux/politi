@@ -2,10 +2,26 @@
  "cuenta": {
   "username": "politizatehoy",
   "followers_count": 54,
-  "media_count": 263,
+  "media_count": 264,
   "id": "29046307255021601"
  },
  "reels": [
+  {
+   "id": "slp_279_f6_vox_programa",
+   "ig": "18108402689562879",
+   "fecha": "2026-12-05T13:51:46+0000",
+   "likes": 0,
+   "comentarios": 0,
+   "url": "https://www.instagram.com/reel/DgkbZoBJKcP/",
+   "titulo": "Las condiciones de Vox 👀\n\nVox ya ha dicho qué quiere antes d",
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
+  },
   {
    "id": "slp_277_f6_uco_sanchez",
    "ig": "17924168319529964",
@@ -175,7 +191,7 @@
    "url": "https://www.instagram.com/reel/DgXg_SoIaWJ/",
    "titulo": "Vox no saca ni un senador 👀\n\nEl dato que casi nadie ha visto",
    "views": 1531,
-   "reach": 1257,
+   "reach": 1259,
    "saved": 3,
    "shares": 0,
    "total_interactions": 17,
@@ -462,13 +478,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgV_MFZuFEH/",
    "titulo": "Abascal: «Misión cumplida, se va» 👀\n\nAbascal sale a hablar t",
-   "views": 2043,
-   "reach": 1436,
+   "views": 2044,
+   "reach": 1437,
    "saved": 0,
    "shares": 0,
    "total_interactions": 18,
-   "ig_reels_avg_watch_time": 15999,
-   "ig_reels_video_view_total_time": 23215270
+   "ig_reels_avg_watch_time": 15990,
+   "ig_reels_video_view_total_time": 23218166
   },
   {
    "id": "slp_244_f5_2023_2026",
@@ -606,13 +622,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgVcvMGTtQd/",
    "titulo": "Participación histórica: 68,1 % a las 18:00 👀\n\nOjo a este da",
-   "views": 228,
-   "reach": 201,
+   "views": 229,
+   "reach": 202,
    "saved": 0,
    "shares": 1,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 7491,
-   "ig_reels_video_view_total_time": 1490785
+   "ig_reels_avg_watch_time": 7471,
+   "ig_reels_video_view_total_time": 1494296
   },
   {
    "id": "slp_235_f4_recuento",
@@ -1589,22 +1605,6 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 9936,
    "ig_reels_video_view_total_time": 1699153
-  },
-  {
-   "id": "slp_176_sueldo_diputado",
-   "ig": "18029899676928535",
-   "fecha": "2026-11-23T13:00:33+0000",
-   "likes": 1,
-   "comentarios": 0,
-   "url": "https://www.instagram.com/reel/DgFb_NFkuvP/",
-   "titulo": "¿Cuánto cobra un diputado? 👀\n\n¿Cuánto cobra el diputado al q",
-   "views": 143,
-   "reach": 127,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6153,
-   "ig_reels_video_view_total_time": 775292
   }
  ]
 }
