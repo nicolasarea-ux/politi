@@ -1,0 +1,234 @@
+{
+ "id": "slp_280_f5_traspaso_reyes",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Europa Press vía Diario Siglo XXI y PressDigital (6-12-2026); El Ideal Gallego (6-12-2026)"
+ },
+ "caption": "Sánchez y Feijóo, el día de la Constitución 👀\n\nDía de la Constitución en el Congreso. Sánchez promete un traspaso de poderes «absolutamente ejemplar». Y reconoce: «A nadie le gusta perder unas elecciones». Y añade que el nuevo Gobierno encontrará «un país mucho mejor del que yo recibí en el año 2018». Feijóo, por su parte, sobre la fecha: «es muy difícil que se pueda realizar una investidura antes del día seis». Y sobre el pacto con Vox: «Vamos a tener discreción, no opacidad». La única fecha fija: el veintitrés de diciembre se constituyen las Cortes. ¿Habrá investidura de Feijóo antes de Reyes? Comenta sí o no.\n\nFuente: Europa Press vía Diario Siglo XXI y PressDigital (6-12-2026); El Ideal Gallego (6-12-2026)\n#elecciones #29N #espana #politica #feijoo #sanchez #investidura",
+ "portada": {
+  "titulo": "Traspaso «*ejemplar*» e investidura «muy difícil»",
+  "who": [
+   "feijoo",
+   "sanchez"
+  ],
+  "sello": "PP VS PSOE"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Día de la Constitución en el Congreso. Sánchez promete un traspaso de poderes «absolutamente ejemplar».",
+     "show": [
+      {
+       "x": 50,
+       "y": 58,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "PP",
+       "x": 25,
+       "y": 20,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "PSOE",
+       "x": 75,
+       "y": 20,
+       "bg": "#E30613",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "at": 2,
+       "k": "por"
+      },
+      {
+       "tx": "«ABSOLUTAMENTE EJEMPLAR»",
+       "sub": "SÁNCHEZ",
+       "x": 75,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 50,
+       "at": 9,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y reconoce: «A nadie le gusta perder unas elecciones».",
+     "show": [
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«A NADIE LE GUSTA PERDER»",
+       "sub": "SÁNCHEZ",
+       "x": 75,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 48,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y añade que el nuevo Gobierno encontrará «un país mucho mejor del que yo recibí en el año 2018».",
+     "show": [
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«MUCHO MEJOR»",
+       "sub": "QUE EN 2018",
+       "x": 75,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 64,
+       "at": 4,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Feijóo, por su parte, sobre la fecha: «es muy difícil que se pueda realizar una investidura antes del día seis».",
+     "show": [
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«MUY DIFÍCIL»",
+       "sub": "INVESTIDURA ANTES DE REYES",
+       "x": 25,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 64,
+       "at": 6,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y sobre el pacto con Vox: «Vamos a tener discreción, no opacidad».",
+     "show": [
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«DISCRECIÓN, NO OPACIDAD»",
+       "sub": "FEIJÓO, SOBRE VOX",
+       "x": 25,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 48,
+       "at": 5,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "La única fecha fija: el veintitrés de diciembre se constituyen las Cortes.",
+     "show": [
+      {
+       "tx": "23-D",
+       "sub": "CORTES",
+       "x": 25,
+       "y": 66,
+       "w": 400,
+       "h": 200,
+       "fs": 100,
+       "at": 3,
+       "k": "stat"
+      },
+      {
+       "tx": "6-E",
+       "sub": "REYES",
+       "x": 75,
+       "y": 66,
+       "w": 400,
+       "h": 200,
+       "fs": 100,
+       "at": 8,
+       "c": "#C8F53C",
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Habrá investidura de Feijóo antes de Reyes? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿INVESTIDURA ANTES DE REYES?",
+       "sub": "SÍ O NO",
+       "x": 50,
+       "y": 40,
+       "fs": 90,
+       "clear": 1,
+       "k": "big",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-07T09:00:00+01:00",
+ "estilo": "f5"
+}
