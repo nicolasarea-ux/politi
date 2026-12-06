@@ -2033,8 +2033,9 @@
   {
    "id": "slp_268_f3_en_funciones",
    "fecha": "2026-12-08T14:00",
-   "estado": "pendiente",
-   "copy": "Lo que Sánchez ya NO puede hacer 👀\n\nSánchez ya está en funciones. Y hay cosas que, desde hoy, la ley no le deja hacer. Lo dice la Ley del Gobierno, artículo veintiuno. No puede aprobar los Presupuestos ni mandar leyes nuevas al Congreso. Tampoco puede disolver las Cortes, convocar un referéndum ni pedir una cuestión de confianza. Solo el despacho ordinario de los asuntos públicos, salvo urgencias o interés general. Y así hasta que haya un nuevo presidente investido. ¿Te parece bien este límite? Comenta sí o no.\n\nFuente: Ley 50/1997 del Gobierno, art. 21 (BOE); Infobae (1-12-2026)\n#elecciones #29N #espana #politica #Sanchez #Gobierno #enfunciones"
+   "estado": "reserva",
+   "copy": "Lo que Sánchez ya NO puede hacer 👀\n\nSánchez ya está en funciones. Y hay cosas que, desde hoy, la ley no le deja hacer. Lo dice la Ley del Gobierno, artículo veintiuno. No puede aprobar los Presupuestos ni mandar leyes nuevas al Congreso. Tampoco puede disolver las Cortes, convocar un referéndum ni pedir una cuestión de confianza. Solo el despacho ordinario de los asuntos públicos, salvo urgencias o interés general. Y así hasta que haya un nuevo presidente investido. ¿Te parece bien este límite? Comenta sí o no.\n\nFuente: Ley 50/1997 del Gobierno, art. 21 (BOE); Infobae (1-12-2026)\n#elecciones #29N #espana #politica #Sanchez #Gobierno #enfunciones",
+   "nota": "a reserva 6-D: hueco de la semana para slp_280 (radar)"
   },
   {
    "id": "slp_269_f3_si_falla",

@@ -3042,7 +3042,7 @@
    "tipo": "atemporal",
    "formato": "f3",
    "estilo": "fmt",
-   "estado": "programado",
+   "estado": "reserva",
    "fecha": "2026-12-08T14:00",
    "fecha_reels": "2026-12-08T14:00",
    "nota": "atemporal",
