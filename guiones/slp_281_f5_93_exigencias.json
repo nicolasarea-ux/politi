@@ -1,0 +1,230 @@
+{
+ "id": "slp_281_f5_93_exigencias",
+ "brand": "Politízate Hoy",
+ "formato": "minuto",
+ "tono": "normal",
+ "clauses": 0,
+ "clauseLabels": [
+  ""
+ ],
+ "header": {
+  "tag": "",
+  "source": "Infobae y Mundiario (7-12-2026); The Objective y Libertad Digital (7-12-2026); Ley 50/1997 del Gobierno, art. 21 (BOE)"
+ },
+ "caption": "Las 93 exigencias de Feijóo y la respuesta de Moncloa 👀\n\nNoventa y tres exigencias: lo que el equipo de Feijóo ha mandado a Moncloa para el traspaso de poderes. Entre ellas, que el Gobierno en funciones no conceda indultos ni haga nombramientos fuera de lo ordinario. Y saber por adelantado lo que decide cada Consejo de Ministros. La respuesta de Moncloa: no atenderá «peticiones ilegales o insidiosas». Las competencias en funciones «no las establece ni el gobierno entrante ni el gobierno saliente». El PP le reprocha falta de «elegancia» por la filtración. ¿Debe Sánchez aceptar las exigencias de Feijóo? Comenta sí o no.\n\nFuente: Infobae y Mundiario (7-12-2026); The Objective y Libertad Digital (7-12-2026); Ley 50/1997 del Gobierno, art. 21 (BOE)\n#elecciones #29N #espana #politica #feijoo #sanchez #traspaso",
+ "portada": {
+  "titulo": "Las *93 exigencias* de Feijóo",
+  "who": [
+   "feijoo",
+   "sanchez"
+  ],
+  "sello": "PP VS MONCLOA"
+ },
+ "scenes": [
+  {
+   "clause": 0,
+   "segments": [
+    {
+     "text": "Noventa y tres exigencias: lo que el equipo de Feijóo ha mandado a Moncloa para el traspaso de poderes.",
+     "show": [
+      {
+       "x": 50,
+       "y": 58,
+       "keep": 1,
+       "k": "vs",
+       "at": 0
+      },
+      {
+       "tx": "PP",
+       "x": 25,
+       "y": 20,
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "tx": "MONCLOA",
+       "x": 75,
+       "y": 20,
+       "bg": "#E30613",
+       "keep": 1,
+       "k": "pill",
+       "at": 0
+      },
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "at": 2,
+       "k": "por"
+      },
+      {
+       "tx": "93",
+       "sub": "EXIGENCIAS",
+       "x": 25,
+       "y": 66,
+       "w": 400,
+       "h": 200,
+       "fs": 120,
+       "at": 0,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Entre ellas, que el Gobierno en funciones no conceda indultos ni haga nombramientos fuera de lo ordinario.",
+     "show": [
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "NO INDULTOS",
+       "sub": "NI NOMBRAMIENTOS",
+       "x": 25,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 62,
+       "at": 9,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Y saber por adelantado lo que decide cada Consejo de Ministros.",
+     "show": [
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "CADA CONSEJO",
+       "sub": "POR ADELANTADO",
+       "x": 25,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 60,
+       "at": 2,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "La respuesta de Moncloa: no atenderá «peticiones ilegales o insidiosas».",
+     "show": [
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«ILEGALES O INSIDIOSAS»",
+       "sub": "FUENTES DE MONCLOA",
+       "x": 75,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 46,
+       "at": 5,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "Las competencias en funciones «no las establece ni el gobierno entrante ni el gobierno saliente».",
+     "show": [
+      {
+       "who": "sanchez",
+       "x": 75,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«NI ENTRANTE NI SALIENTE»",
+       "sub": "MONCLOA",
+       "x": 75,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 46,
+       "at": 4,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "El PP le reprocha falta de «elegancia» por la filtración.",
+     "show": [
+      {
+       "who": "feijoo",
+       "x": 25,
+       "y": 40,
+       "w": 360,
+       "k": "por",
+       "at": 0
+      },
+      {
+       "tx": "«ELEGANCIA»",
+       "sub": "EL PP, SOBRE LA FILTRACIÓN",
+       "x": 25,
+       "y": 66,
+       "w": 440,
+       "h": 200,
+       "fs": 64,
+       "at": 4,
+       "k": "stat"
+      }
+     ],
+     "hide": []
+    },
+    {
+     "text": "¿Debe Sánchez aceptar las exigencias de Feijóo? Comenta sí o no.",
+     "show": [
+      {
+       "tx": "¿DEBE ACEPTARLAS?",
+       "sub": "SÍ O NO",
+       "x": 50,
+       "y": 40,
+       "fs": 100,
+       "clear": 1,
+       "k": "big",
+       "at": 0
+      }
+     ],
+     "hide": []
+    }
+   ]
+  }
+ ],
+ "fechaPub": "2026-12-08T14:00:00+01:00",
+ "estilo": "f5"
+}
