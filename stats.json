@@ -2,10 +2,26 @@
  "cuenta": {
   "username": "politizatehoy",
   "followers_count": 54,
-  "media_count": 265,
+  "media_count": 266,
   "id": "29046307255021601"
  },
  "reels": [
+  {
+   "id": "slp_281_f5_93_exigencias",
+   "ig": "18103720640649919",
+   "fecha": "2026-12-08T13:01:02+0000",
+   "likes": 3,
+   "comentarios": 1,
+   "url": "https://www.instagram.com/reel/DgsD-ekRpuu/",
+   "titulo": "Las 93 exigencias de Feijóo y la respuesta de Moncloa 👀\n\nNov",
+   "views": 154,
+   "reach": 133,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 12524,
+   "ig_reels_video_view_total_time": 1690798
+  },
   {
    "id": "slp_280_f5_traspaso_reyes",
    "ig": "18152969050564409",
@@ -19,8 +35,8 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 17858,
-   "ig_reels_video_view_total_time": 2232292
+   "ig_reels_avg_watch_time": 17730,
+   "ig_reels_video_view_total_time": 2234007
   },
   {
    "id": "slp_279_f6_vox_programa",
@@ -190,13 +206,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXrSI3PloS/",
    "titulo": "PP vs PSOE: dónde gana cada uno 👀\n\nPP contra PSOE: dónde ha ",
-   "views": 1344,
+   "views": 1346,
    "reach": 1088,
    "saved": 4,
    "shares": 2,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 11571,
-   "ig_reels_video_view_total_time": 12624686
+   "ig_reels_avg_watch_time": 11574,
+   "ig_reels_video_view_total_time": 12639414
   },
   {
    "id": "slp_258_f3_senado",
@@ -254,13 +270,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXYcDlB8Pm/",
    "titulo": "¿Y ahora qué pasa con el PSOE? 👀\n\nSánchez se va. ¿Y ahora qu",
-   "views": 1439,
-   "reach": 1102,
+   "views": 1440,
+   "reach": 1103,
    "saved": 1,
    "shares": 0,
    "total_interactions": 14,
-   "ig_reels_avg_watch_time": 12870,
-   "ig_reels_video_view_total_time": 14170584
+   "ig_reels_avg_watch_time": 12861,
+   "ig_reels_video_view_total_time": 14172889
   },
   {
    "id": "slp_263_f5_anoche_hoy",
@@ -270,13 +286,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgXWHHBpEgg/",
    "titulo": "Sánchez anoche vs Sánchez hoy 👀\n\nSánchez anoche contra Sánch",
-   "views": 1685,
+   "views": 1686,
    "reach": 1271,
    "saved": 0,
    "shares": 2,
    "total_interactions": 25,
-   "ig_reels_avg_watch_time": 13220,
-   "ig_reels_video_view_total_time": 16882653
+   "ig_reels_avg_watch_time": 13211,
+   "ig_reels_video_view_total_time": 16884842
   },
   {
    "id": "slp_262_f6_sanchez_dimite",
@@ -494,13 +510,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgV_MFZuFEH/",
    "titulo": "Abascal: «Misión cumplida, se va» 👀\n\nAbascal sale a hablar t",
-   "views": 2047,
-   "reach": 1440,
+   "views": 2049,
+   "reach": 1442,
    "saved": 0,
    "shares": 0,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 15974,
-   "ig_reels_video_view_total_time": 23242478
+   "ig_reels_avg_watch_time": 15954,
+   "ig_reels_video_view_total_time": 23245891
   },
   {
    "id": "slp_244_f5_2023_2026",
@@ -590,13 +606,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgVq1DjM1mD/",
    "titulo": "No te fíes del primer resultado 👀\n\nA las nueve salen los pri",
-   "views": 922,
+   "views": 923,
    "reach": 751,
    "saved": 1,
    "shares": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 13471,
-   "ig_reels_video_view_total_time": 10372843
+   "ig_reels_avg_watch_time": 13457,
+   "ig_reels_video_view_total_time": 10375874
   },
   {
    "id": "slp_238_f1_sondeos",
@@ -1230,13 +1246,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgMaTmfBspn/",
    "titulo": "Lambo vs Porsche 👀\n\nUn Lamborghini. Un Porsche. Y los dos ca",
-   "views": 170,
-   "reach": 152,
+   "views": 171,
+   "reach": 153,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 12908,
-   "ig_reels_video_view_total_time": 1987951
+   "ig_reels_avg_watch_time": 12831,
+   "ig_reels_video_view_total_time": 1988806
   },
   {
    "id": "slp_198_plex_andorra",
@@ -1262,13 +1278,13 @@
    "comentarios": 0,
    "url": "https://www.instagram.com/reel/DgLq0R-KWf1/",
    "titulo": "«Anatomía de un farsante» 👀\n\n¿Te acuerdas de cuando a Feijóo",
-   "views": 143,
-   "reach": 131,
+   "views": 144,
+   "reach": 132,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8906,
-   "ig_reels_video_view_total_time": 1166741
+   "ig_reels_avg_watch_time": 9149,
+   "ig_reels_video_view_total_time": 1207694
   },
   {
    "id": "slp_196_plex_lambo",
@@ -1589,22 +1605,6 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 6754,
    "ig_reels_video_view_total_time": 965938
-  },
-  {
-   "id": "?",
-   "ig": "18184244476435762",
-   "fecha": "2026-11-23T22:00:33+0000",
-   "likes": 1,
-   "comentarios": 0,
-   "url": "https://www.instagram.com/reel/DgGZyX_kzZk/",
-   "titulo": "3 frases, 3 mítines 👀\n\nFaltan seis días. Y en los mítines ya",
-   "views": 144,
-   "reach": 135,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 6075,
-   "ig_reels_video_view_total_time": 814170
   }
  ]
 }
