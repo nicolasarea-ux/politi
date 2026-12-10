@@ -2046,8 +2046,9 @@
   {
    "id": "slp_271_f6_voto_cera",
    "fecha": "2026-12-12T13:00",
-   "estado": "pendiente",
-   "copy": "Los votos del 29-N que aún no se han contado 👀\n\nFaltan votos por contar del veintinueve-N. Y pueden mover algún escaño. Es el voto CERA: españoles que viven fuera. Más de dos millones setecientos mil inscritos. No se cuentan la noche electoral, sino en el escrutinio general, días después. Solo cambian algo si el último escaño de una provincia se decidió por pocos votos. Y hasta que no se publique en el BOE, el resultado no es oficial. ¿Crees que cambiará algún escaño? Comenta sí o no.\n\nFuente: El Debate (30-11-2026), con datos de La Moncloa; LOREG\n#elecciones #29N #espana #politica #votoCERA #escrutinio #resultados"
+   "estado": "caducado",
+   "copy": "Los votos del 29-N que aún no se han contado 👀\n\nFaltan votos por contar del veintinueve-N. Y pueden mover algún escaño. Es el voto CERA: españoles que viven fuera. Más de dos millones setecientos mil inscritos. No se cuentan la noche electoral, sino en el escrutinio general, días después. Solo cambian algo si el último escaño de una provincia se decidió por pocos votos. Y hasta que no se publique en el BOE, el resultado no es oficial. ¿Crees que cambiará algún escaño? Comenta sí o no.\n\nFuente: El Debate (30-11-2026), con datos de La Moncloa; LOREG\n#elecciones #29N #espana #politica #votoCERA #escrutinio #resultados",
+   "nota": "10-D: desfasado (decía «faltan votos por contar»; el CERA ya se escrutó y está recurrido). Sustituido por slp_282."
   },
   {
    "id": "slp_272_f5_presidencia_congreso",
@@ -2125,6 +2126,12 @@
    "copy": "Las 93 exigencias de Feijóo y la respuesta de Moncloa 👀\n\nNoventa y tres exigencias: lo que el equipo de Feijóo ha mandado a Moncloa para el traspaso de poderes. Entre ellas, que el Gobierno en funciones no conceda indultos ni haga nombramientos fuera de lo ordinario. Y saber por adelantado lo que decide cada Consejo de Ministros. La respuesta de Moncloa: no atenderá «peticiones ilegales o insidiosas». Las competencias en funciones «no las establece ni el gobierno entrante ni el gobierno saliente». El PP le reprocha falta de «elegancia» por la filtración. ¿Debe Sánchez aceptar las exigencias de Feijóo? Comenta sí o no.\n\nFuente: Infobae y Mundiario (7-12-2026); The Objective y Libertad Digital (7-12-2026); Ley 50/1997 del Gobierno, art. 21 (BOE)\n#elecciones #29N #espana #politica #feijoo #sanchez #traspaso",
    "ig_media_id": "18103720640649919",
    "publicado_en": "2026-12-08T14:01"
+  },
+  {
+   "id": "slp_282_f5_cera_vox",
+   "fecha": "2026-12-10T14:00",
+   "estado": "pendiente",
+   "copy": "Vox recurre el voto exterior: qué pasa ahora 👀\n\nFrenadas las credenciales de los diputados del veintinueve-N. El motivo: los recursos de Vox al voto exterior. Vox ha recurrido en todas las provincias: dice que el voto exterior del PSOE casi se ha duplicado. Lo llama «desproporcionado e injustificado». Las primeras juntas, como Córdoba o A Coruña, ya lo han rechazado. Ahora decide la Junta Electoral Central, entre el viernes y el martes. Vox dice que no frenará las Cortes del veintitrés de diciembre. ¿Debe la Junta revisar el voto exterior? Comenta sí o no.\n\nFuente: EFE vía Estrella Digital y Demócrata (9-12-2026); Diario de León (9-12-2026); LOREG\n#elecciones #29N #espana #politica #votoCERA #juntaelectoral #vox #congreso"
   }
  ]
 }
