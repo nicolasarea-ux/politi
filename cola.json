@@ -3201,6 +3201,15 @@
    "fecha_reels": "2026-12-10T14:00",
    "nota": "radar 10-D: recursos de Vox al voto CERA (sustituye a slp_271)",
    "copy": "Vox recurre el voto exterior: qué pasa ahora 👀\n\nFrenadas las credenciales de los diputados del veintinueve-N. El motivo: los recursos de Vox al voto exterior. Vox ha recurrido en todas las provincias: dice que el voto exterior del PSOE casi se ha duplicado. Lo llama «desproporcionado e injustificado». Las primeras juntas, como Córdoba o A Coruña, ya lo han rechazado. Ahora decide la Junta Electoral Central, entre el viernes y el martes. Vox dice que no frenará las Cortes del veintitrés de diciembre. ¿Debe la Junta revisar el voto exterior? Comenta sí o no.\n\nFuente: EFE vía Estrella Digital y Demócrata (9-12-2026); Diario de León (9-12-2026); LOREG\n#elecciones #29N #espana #politica #votoCERA #juntaelectoral #vox #congreso"
+  },
+  {
+   "id": "slp_283_f5_jec_cera",
+   "tipo": "actualidad",
+   "formato": "vs",
+   "estilo": "f5",
+   "estado": "caducado",
+   "fecha": null,
+   "nota": "14-D: sin voz (Clipchamp no arranca en el navegador integrado desde el 13-D) y noticia del 12-D con >24 h → caducado."
   }
  ]
 }
