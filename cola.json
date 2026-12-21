@@ -3053,10 +3053,10 @@
    "tipo": "atemporal",
    "formato": "f3",
    "estilo": "fmt",
-   "estado": "reserva",
-   "fecha": "2026-12-10T14:00",
-   "fecha_reels": "2026-12-10T14:00",
-   "nota": "atemporal",
+   "estado": "programado",
+   "fecha": "2026-12-23T20:00",
+   "fecha_reels": "2026-12-23T20:00",
+   "nota": "recuperado de reserva 21-D (Clipchamp caído); cajas de texto corregidas",
    "copy": "¿Y si la investidura falla? 👀\n\n¿Y si Feijóo no consigue ser investido? Pues podríamos volver a votar. Primera votación: necesita mayoría absoluta, ciento setenta y seis. Si no llega, cuarenta y ocho horas después le basta con más síes que noes. Y si falla también, empieza a correr un reloj de dos meses. Si en ese plazo nadie es investido, el Rey disuelve las Cortes y hay elecciones. Lo dice el artículo noventa y nueve de la Constitución. Ya pasó en 2019: Sánchez falló en julio y se repitieron en noviembre. ¿Habrá que repetir elecciones? Comenta sí o no.\n\nFuente: Constitución Española, art. 99; Congreso de los Diputados (investidura fallida de julio de 2019)\n#elecciones #29N #espana #politica #investidura #Feijoo #Constitucion"
   },
   {
@@ -3075,10 +3075,10 @@
    "tipo": "atemporal",
    "formato": "f5",
    "estilo": "fmt",
-   "estado": "reserva",
-   "fecha": "2026-12-03T14:00",
-   "fecha_reels": "2026-12-03T14:00",
-   "nota": "atemporal",
+   "estado": "programado",
+   "fecha": "2026-12-21T14:00",
+   "fecha_reels": "2026-12-21T14:00",
+   "nota": "recuperado de reserva 21-D (Clipchamp caído); cajas de texto corregidas",
    "copy": "23-D: la otra votación de PP y Vox 👀\n\nEl veintitrés de diciembre hay otra votación antes de la investidura. Y PP y Vox se juegan algo. Se elige la presidencia del Congreso: la tercera autoridad del Estado. En la primera votación hace falta mayoría absoluta. Si nadie la logra, se vota entre los dos más votados. Según fuentes del PP citadas por The Objective, el PP descarta ceder esa presidencia. Vox tiene cincuenta y dos escaños. Sin sus votos, el PP no suma mayoría. ¿Debe Vox tener la presidencia del Congreso? Comenta sí o no.\n\nFuente: Reglamento del Congreso, art. 37; The Objective (1-12-2026); resultados: Ministerio del Interior\n#elecciones #29N #espana #politica #Congreso #PP #Vox"
   },
   {
