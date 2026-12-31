@@ -1,6 +1,6 @@
 {
  "cuenta": {
-  "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 28-Dec-26 05:23:41 PST. The current time is Wednesday, 30-Dec-26 19:28:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AiByhQ9-30HO5P_MASqthEa\"}}"
+  "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 28-Dec-26 05:23:41 PST. The current time is Thursday, 31-Dec-26 03:29:12 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARUCeIeVl61UFdwDhEXrIGj\"}}"
  },
  "reels": []
 }
